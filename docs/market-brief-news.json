@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T10:29:02.689Z",
+  "fetchedAt": "2026-12-02T17:18:03.373Z",
   "maProvider": "https://newsapi.org/",
   "ipoProvider": "https://newsapi.org/",
   "worldProvider": "Yahoo!ニュース RSS（国際＋経済トピックス・見出しフィルタ）",
@@ -9,127 +9,111 @@
   ],
   "ma": [
     {
-      "title": "I took Microsoft's retirement buyout at 56. It made me feel old, but I needed this break",
-      "url": "https://biztoc.com/x/67e320425e1af05d",
-      "source": "Biztoc.com",
-      "publishedAt": "2026-11-30T10:18:33Z",
-      "description": "Michael Doktorski took Microsoft's retirement buyout after 15 years at the company. Michael Doktorski Michael Doktorski left Microsoft in July after accepting the company's voluntary retirement offer. After 28 years in corporate roles, he saw the buyout as an…",
+      "title": "Elon Mush responds to SpaceX buying entire Boca Chica village in south Texas to build a spaceport and offered every resident buyout, says: We were offered eminent domain and declined to …",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/elon-mush-responds-to-spacex-buying-entire-boca-chica-village-in-south-texas-to-build-a-spaceport-and-offered-every-resident-buyout-says-we-were-offered-eminent-domain-and-declined-to-/articleshow/136341989.cms",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-01T17:12:13Z",
+      "description": "Elon Musk has responded to concerns regarding SpaceX's buyouts of homes in Boca Chica, Texas. Most residents accepted offers, while some homeowners decided to reject them. Musk confirmed that SpaceX declined to use eminent domain during the buyout process. Th…",
       "maMarket": "us"
     },
     {
-      "title": "Shalimar Paints raises ₹400 crore via QIP ahead of proposed merger",
-      "url": "https://www.business-standard.com/companies/news/shalimar-paints-raises-400-crore-via-qip-ahead-of-proposed-merger-126113000651_1.html",
+      "title": "Mehler Systems Signs Agreement to Acquire Armor Express and Expand Its US Body Armour Business",
+      "url": "https://soldiersystems.net/2026/12/01/mehler-systems-signs-agreement-to-acquire-armor-express-and-expand-its-us-body-armour-business/",
+      "source": "Soldiersystems.net",
+      "publishedAt": "2026-12-01T17:00:00Z",
+      "description": "FULDA, GERMANY and EDEN, UNITED STATES (1 December 2026) Mehler Systems has signed an agreement to acquire Armor Express, a leading US manufacturer of body armour and a major supplier to US law enforcement agencies. The acquisition will expand the group’s US …",
+      "maMarket": "us"
+    },
+    {
+      "title": "Visa Acquires BioCatch to Enhance Fraud Detection",
+      "url": "https://www.pymnts.com/news/acquiring/2026/visa-acquires-biocatch-to-enhance-fraud-detection/",
+      "source": "pymnts.com",
+      "publishedAt": "2026-12-01T16:59:37Z",
+      "description": "Visa has completed its acquisition of BioCatch and will add that company’s products to its own range of cyber, fraud, risk and security solutions, Visa said in a Tuesday (Dec. 1) press release. BioCatch’s behavioral-first, multi-signal fraud intelligence anal…",
+      "maMarket": "us"
+    },
+    {
+      "title": "Devyani International, Sapphire Foods file merger application with NCLT",
+      "url": "https://www.business-standard.com/companies/news/devyani-international-sapphire-foods-file-merger-application-with-nclt-126120101394_1.html",
       "source": "Business Standard",
-      "publishedAt": "2026-11-30T10:11:07Z",
-      "description": "Shalimar Paints Ltd has raised Rs 400 crore through a qualified institutions placement (QIP), bringing a clutch of global institutional investors onto its shareholder register as it prepares for a proposed merger with promoter Hella Infra Market Ltd (Infra.Ma…",
-      "maMarket": "us"
-    },
-    {
-      "title": "SpaceX and Tesla near merger deal: WSJ",
-      "url": "https://m.economictimes.com/tech/startups/spacex-and-tesla-near-merger-deal-wsj/articleshow/136290725.cms",
-      "source": "Economictimes.com",
-      "publishedAt": "2026-11-30T10:10:40Z",
-      "description": "Elon Musk-led SpaceX and Tesla could reach a merger agreement before the end of the year, the Wall Street Journal reported on Sunday. The two companies \"have been discussing an all-stock merger and could come to an agreement before the end of the year or soon…",
-      "maMarket": "us"
-    },
-    {
-      "title": "I took Microsoft's retirement buyout at 56. It made me feel old, but I needed this break.",
-      "url": "https://www.businessinsider.com/microsoft-retirement-buyout-career-break-retirement-big-tech-ai-vacation-2026-11",
-      "source": "Business Insider",
-      "publishedAt": "2026-11-30T10:03:01Z",
-      "description": "After 15 years at Microsoft, Michael Doktorski accepted a retirement buyout at 56. Now he's enjoying a career break and weighing his next move.",
+      "publishedAt": "2026-12-01T16:59:03Z",
+      "description": "The companies have filed a joint first motion application before the NCLT's Chandigarh Bench after securing CCI approval and clearance from the stock exchanges for the merger",
       "maMarket": "us"
     }
   ],
   "ipo": [
     {
-      "title": "Protesters Storm Anthropic’s San Francisco HQ as Fears of Self-Improving AI Grow",
-      "url": "https://www.naturalnews.com/2026-11-30-protesters-storm-anthropic-hq-fears-ai-grow.html",
-      "source": "Naturalnews.com",
-      "publishedAt": "2026-11-30T06:00:00Z",
-      "description": "Around 100 people braved rain and gusty wind outside Anthropic’s San Francisco headquarters on Nov. 19, the same day the artificial intelligence (AI) lab completed its initial public offering (IPO), to denounce the company’s pursuit of increasingly powerful A…",
-      "ipoMarket": "us"
-    },
-    {
-      "title": "Microchip to spin off data center unit as PMC Solutions, eyes IPO",
-      "url": "https://cryptobriefing.com/microchip-spin-off-pmc-solutions-ipo/",
-      "source": "Crypto Briefing",
-      "publishedAt": "2026-11-29T21:37:15Z",
-      "description": "Microchip's spin-off strategy could enhance operational agility and market focus, potentially driving growth while maintaining control. The post Microchip to spin off data center unit as PMC Solutions, eyes IPO appeared first on Crypto Briefing.",
-      "ipoMarket": "us"
-    },
-    {
-      "title": "‘Indians were seen as techies, not CEOs’: Indian-American entrepreneur recalls being replaced before IPO",
-      "url": "https://timesofindia.indiatimes.com/world/us/indians-were-seen-as-techies-not-ceos-indian-american-entrepreneur-recalls-being-replaced-before-ipo/articleshow/136265543.cms",
+      "title": "OpenAI struggles to close $20 billion funding round after Anthropic's record IPO; investor says: They do not deserve to be...",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/openai-struggles-to-close-20-billion-funding-round-after-anthropics-record-ipo-investor-says-they-do-not-deserve-to-be-/articleshow/136335160.cms",
       "source": "The Times of India",
-      "publishedAt": "2026-11-29T11:33:51Z",
-      "description": "Kanwal Rekhi shares his journey as an entrepreneur in the tech industry, reflecting on biases faced by Indian leaders and the challenges before his company's IPO.",
+      "publishedAt": "2026-12-01T14:06:16Z",
+      "description": "OpenAI is struggling to close a scaled-back $20 billion funding round at a $1.25 trillion valuation, reports the Financial Times. Investors are wary after Anthropic's record IPO at a $1.5 trillion valuation and OpenAI's $13.5 billion quarterly loss, against A…",
       "ipoMarket": "us"
     },
     {
-      "title": "Amazon Stock Is Up 6% in November While the Nasdaq Is Down 5%. History Says What Followed the Other 7 Times",
-      "url": "https://biztoc.com/x/05f68f9ff6a13980",
-      "source": "Biztoc.com",
-      "publishedAt": "2026-11-29T11:03:27Z",
-      "description": "Seven times since its 1997 initial public offering (IPO), Amazon (NASDAQ:AMZN) stock has risen at least 4% in a month when the Nasdaq Composite (NASDAQINDEX:^IXIC) dropped 5% or more. A year later, the shares were higher every time. November 2026 might be the…",
+      "title": "Anthropic’s record IPO puts Amazon, Alphabet, Nvidia and Microsoft in the spotlight",
+      "url": "https://cryptobriefing.com/anthropic-ipo-amazon-alphabet-nvidia-microsoft/",
+      "source": "Crypto Briefing",
+      "publishedAt": "2026-12-01T03:07:19Z",
+      "description": "Anthropic's IPO highlights the growing influence of AI investments, impacting tech giants' valuations and shaping future cloud and chip markets. The post Anthropic’s record IPO puts Amazon, Alphabet, Nvidia and Microsoft in the spotlight appeared first on Cry…",
       "ipoMarket": "us"
     }
   ],
   "world": [
     {
-      "title": "中国 日本人のビザ免除を2年延長",
-      "url": "https://news.yahoo.co.jp/pickup/6604706?source=rss",
+      "title": "訪中の金氏 身体情報漏えい警戒か",
+      "url": "https://news.yahoo.co.jp/pickup/6604826?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-01T09:54:12.000Z",
+      "publishedAt": "2026-12-02T10:07:33.000Z",
       "description": ""
     },
     {
-      "title": "金正恩氏が北京到着 国賓として",
-      "url": "https://news.yahoo.co.jp/pickup/6604685?source=rss",
+      "title": "韓国で外国人巡る議論が過熱 背景",
+      "url": "https://news.yahoo.co.jp/pickup/6604827?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-01T07:18:08.000Z",
+      "publishedAt": "2026-12-02T09:59:00.000Z",
       "description": ""
     },
     {
-      "title": "米で死刑差し止め 配信を一時計画",
-      "url": "https://news.yahoo.co.jp/pickup/6604664?source=rss",
+      "title": "アフリカ初の「少女像」除幕中止",
+      "url": "https://news.yahoo.co.jp/pickup/6604808?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-01T03:19:16.000Z",
+      "publishedAt": "2026-12-02T08:50:45.000Z",
       "description": ""
     },
     {
-      "title": "核禁条約 初の再検討会議が開幕",
-      "url": "https://news.yahoo.co.jp/pickup/6604635?source=rss",
+      "title": "ウの戦域拡大に苦言 欧州ジレンマ",
+      "url": "https://news.yahoo.co.jp/pickup/6604773?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-30T23:46:38.000Z",
+      "publishedAt": "2026-12-02T04:55:43.000Z",
       "description": ""
     },
     {
-      "title": "外国人政策の厳格化 欧米の今",
-      "url": "https://news.yahoo.co.jp/pickup/6604589?source=rss",
+      "title": "米国の人口2026年に減少か 分析",
+      "url": "https://news.yahoo.co.jp/pickup/6604782?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-30T09:46:00.000Z",
+      "publishedAt": "2026-12-02T04:35:45.000Z",
       "description": ""
     },
     {
-      "title": "韓国の中学校に男侵入 2人を刺傷",
-      "url": "https://news.yahoo.co.jp/pickup/6604575?source=rss",
+      "title": "正恩氏が国賓訪中 踏み込んだ中国",
+      "url": "https://news.yahoo.co.jp/pickup/6604784?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-30T08:31:19.000Z",
+      "publishedAt": "2026-12-02T04:31:53.000Z",
       "description": ""
     },
     {
-      "title": "投稿物議の大阪総領事 中国に帰国",
-      "url": "https://news.yahoo.co.jp/pickup/6604563?source=rss",
+      "title": "フアンCEO 米議会で疑惑を否定",
+      "url": "https://news.yahoo.co.jp/pickup/6604749?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-30T07:31:25.000Z",
+      "publishedAt": "2026-12-02T00:00:09.000Z",
       "description": ""
     },
     {
-      "title": "韓国の少子化 急回復の一方問題も",
-      "url": "https://news.yahoo.co.jp/pickup/6604533?source=rss",
+      "title": "欧州 日本製エコカー締め出し圧力",
+      "url": "https://news.yahoo.co.jp/pickup/6604722?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-30T04:55:03.000Z",
+      "publishedAt": "2026-12-01T12:41:31.000Z",
       "description": ""
     }
   ]
