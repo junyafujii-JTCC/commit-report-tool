@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T21:23:34.543Z",
+  "fetchedAt": "2026-12-04T10:57:48.059Z",
   "maProvider": "https://newsapi.org/",
   "ipoProvider": "https://newsapi.org/",
   "worldProvider": "Yahoo!ニュース RSS（国際＋経済トピックス・見出しフィルタ）",
@@ -9,39 +9,47 @@
   ],
   "ma": [
     {
-      "title": "Martech firm Zeta Global is making a $725 million deal as it looks to 'build the pipes' for the agentic internet",
-      "url": "https://biztoc.com/x/cb5155b115af651f",
+      "title": "New Waterford owners promise sustainability and fan voice",
+      "url": "https://www.rte.ie/sport/soccer/2026/1203/1601555-new-waterford-owners-promise-sustainability-and-fan-voice/",
+      "source": "RTE",
+      "publishedAt": "2026-12-03T10:50:14Z",
+      "description": "Waterford FC have confirmed a takeover by a new ownership group led by William Fitzgerald, a California-based local who has promised to build a sustainable future and give fans a voice in the club.",
+      "maMarket": "us"
+    },
+    {
+      "title": "Can a SpaceX-Tesla merger help Elon Musk achieve the impossible?",
+      "url": "https://www.dw.com/en/can-a-spacex-tesla-merger-help-elon-musk-achieve-the-impossible/a-79937088",
+      "source": "DW (English)",
+      "publishedAt": "2026-12-03T10:49:00Z",
+      "description": "A plan to merge SpaceX and Tesla is reportedly moving toward a potential year-end deadline. Any deal is set to face fierce shareholder opposition and regulatory hurdles — and not just in the US.",
+      "maMarket": "us"
+    },
+    {
+      "title": "Gold Fields Ups Northern Star Bid, Synergies Deemed 'Not Unique' - Gold Fields (NYSE:GFI), NORTHERN STAR RES…",
+      "url": "https://biztoc.com/x/9d5127ec6a5ee00c",
       "source": "Biztoc.com",
-      "publishedAt": "2026-12-02T21:09:44Z",
-      "description": "David Steinberg's Zeta Global is making its largest-ever acquisition. Astrida Valigorsky/Getty Images Martech company Zeta Global is making its largest-ever acquisition. It's agreed to acquire the data platform Tealium in a deal valued at up to $725 million. …",
+      "publishedAt": "2026-12-03T10:21:29Z",
+      "description": "Gold Fields raises cash offer in revised A$38.5B takeover bid for Northern Star Resources after September rejection.",
       "maMarket": "us"
     },
     {
-      "title": "1,700-Mile 2013 BMW K1600 GTL",
-      "url": "https://bringatrailer.com/listing/2013-bmw-k1600-gtl-4/",
-      "source": "Bringatrailer.com",
-      "publishedAt": "2026-12-02T20:57:03Z",
-      "description": "This 2013 BMW K1600 GTL is a Dark Graphite Metallic example that has been registered in New York from new through its 2026 acquisition by the selling dealer, and it now indicates 1,700 miles. Powered by a liquid-cooled 1,649cc DOHC inline-six paired with a si…",
-      "maMarket": "us"
-    },
-    {
-      "title": "Yellow Wood Partners Completes Acquisition of Nestlé's Holistic Health Platform",
-      "url": "https://smb.theleesvilleleader.com/article/Yellow-Wood-Partners-Completes-Acquisition-of-Nestles-Holistic-Health-Platform/6b10091abde2404dafe23b9e",
-      "source": "Theleesvilleleader.com",
-      "publishedAt": "2026-12-02T20:45:05Z",
-      "description": "Yellow Wood Partners Completes Acquisition of Nestlé's Holistic Health Platformtheleesvilleleader.com",
-      "maMarket": "us"
-    },
-    {
-      "title": "Destination XL Details FullBeauty’s Challenging Financials as Potential Merger Looms",
-      "url": "https://wwd.com/menswear-news/mens-retail-business/destination-xl-fullbeauty-merger-shareholders-1239476437/",
-      "source": "WWD",
-      "publishedAt": "2026-12-02T20:33:50Z",
-      "description": "Destination XL urges shareholders to oppose FullBeauty merger, citing financial struggles, increased debt, and declining sales ahead of Dec. 21 vote.",
+      "title": "Nvidia chose China over US to secure approval for $7 billion Mellanox deal",
+      "url": "https://timesofindia.indiatimes.com/world/us/nvidia-chose-china-over-us-to-secure-approval-for-7-billion-mellanox-deal/articleshow/136411171.cms",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-03T09:15:36Z",
+      "description": "NEW DELHI: Nvidia agreed not to move critical technology to the United States to secure China's approval for its $7 billion acquisition of Israeli",
       "maMarket": "us"
     }
   ],
   "ipo": [
+    {
+      "title": "Magnetar goes public at Visteon with buyback demands and a $312 value case",
+      "url": "https://www.valuewalk.com/magnetar-visteon-letter-buybacks-leverage/",
+      "source": "ValueWalk",
+      "publishedAt": "2026-12-03T08:08:39Z",
+      "description": "The hedge fund says its math points to $201 a share at today's multiple and up to $312 with a re-rating, against the $83 reference price. The post Magnetar goes public at Visteon with buyback demands and a $312 value case appeared first on ValueWalk.",
+      "ipoMarket": "us"
+    },
     {
       "title": "Two top execs leave Vedanta’s US company CopperTech after IPO delay",
       "url": "https://www.livemint.com/companies/news/vedanta-coppertech-leadership-exits-after-delayed-us-ipo-11796147373279.html",
@@ -69,6 +77,48 @@
   ],
   "world": [
     {
+      "title": "ロシア核研究施設で火災 5人死亡",
+      "url": "https://news.yahoo.co.jp/pickup/6605055?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-04T10:22:50.000Z",
+      "description": ""
+    },
+    {
+      "title": "タイで娘殺され19年 時効撤廃訴え",
+      "url": "https://news.yahoo.co.jp/pickup/6605050?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-04T09:29:31.000Z",
+      "description": ""
+    },
+    {
+      "title": "核禁条約の「政治宣言」草案判明",
+      "url": "https://news.yahoo.co.jp/pickup/6605021?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-04T03:54:09.000Z",
+      "description": ""
+    },
+    {
+      "title": "中国がショートドラマ規制へ なぜ",
+      "url": "https://news.yahoo.co.jp/pickup/6605014?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-04T03:43:30.000Z",
+      "description": ""
+    },
+    {
+      "title": "米 ロシア政府系テレビ記者を拘束",
+      "url": "https://news.yahoo.co.jp/pickup/6604991?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-04T00:23:56.000Z",
+      "description": ""
+    },
+    {
+      "title": "フアン氏 中国に半導体密輸あった",
+      "url": "https://news.yahoo.co.jp/pickup/6604981?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-03T22:52:20.000Z",
+      "description": ""
+    },
+    {
       "title": "露軍へ偽装勧誘相次ぐ 東南アジア",
       "url": "https://news.yahoo.co.jp/pickup/6604959?source=rss",
       "source": "Yahoo!ニュース",
@@ -80,55 +130,6 @@
       "url": "https://news.yahoo.co.jp/pickup/6604941?source=rss",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-03T09:14:07.000Z",
-      "description": ""
-    },
-    {
-      "title": "ネパール災害 不明3915人死亡認定",
-      "url": "https://news.yahoo.co.jp/pickup/6604940?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03T08:34:34.000Z",
-      "description": ""
-    },
-    {
-      "title": "北朝鮮テコンドー 無形文化遺産に",
-      "url": "https://news.yahoo.co.jp/pickup/6604916?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03T05:19:07.000Z",
-      "description": ""
-    },
-    {
-      "title": "露がウ各地に大規模攻撃 24人死亡",
-      "url": "https://news.yahoo.co.jp/pickup/6604913?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03T05:04:46.000Z",
-      "description": ""
-    },
-    {
-      "title": "ノーベル賞委員長 事実上の解任",
-      "url": "https://news.yahoo.co.jp/pickup/6604881?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03T01:37:41.000Z",
-      "description": ""
-    },
-    {
-      "title": "拘束記者「目的外の活動」露当局",
-      "url": "https://news.yahoo.co.jp/pickup/6604866?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-02T23:38:50.000Z",
-      "description": ""
-    },
-    {
-      "title": "日銀が追加利上げの公算 1.5%に",
-      "url": "https://news.yahoo.co.jp/pickup/6604860?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-02T22:41:57.000Z",
-      "description": ""
-    },
-    {
-      "title": "韓国で外国人巡る議論が過熱 背景",
-      "url": "https://news.yahoo.co.jp/pickup/6604827?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-02T09:59:00.000Z",
       "description": ""
     }
   ]
