@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T10:57:48.059Z",
+  "fetchedAt": "2026-12-05T03:27:27.121Z",
   "maProvider": "https://newsapi.org/",
   "ipoProvider": "https://newsapi.org/",
   "worldProvider": "Yahoo!ニュース RSS（国際＋経済トピックス・見出しフィルタ）",
@@ -9,39 +9,47 @@
   ],
   "ma": [
     {
-      "title": "New Waterford owners promise sustainability and fan voice",
-      "url": "https://www.rte.ie/sport/soccer/2026/1203/1601555-new-waterford-owners-promise-sustainability-and-fan-voice/",
-      "source": "RTE",
-      "publishedAt": "2026-12-03T10:50:14Z",
-      "description": "Waterford FC have confirmed a takeover by a new ownership group led by William Fitzgerald, a California-based local who has promised to build a sustainable future and give fans a voice in the club.",
+      "title": "Tesla-SpaceX merger: How Elon Musk plans to combine electric cars, rockets, robotics and AI",
+      "url": "https://www.livemint.com/companies/tesla-spacex-merger-how-elon-musk-plans-to-combine-electric-cars-rockets-robotics-and-ai-11796350572138.html",
+      "source": "Livemint",
+      "publishedAt": "2026-12-04T02:58:02Z",
+      "description": "If completed, the tie-up between SpaceX and Tesla would be the largest corporate merger in history.",
       "maMarket": "us"
     },
     {
-      "title": "Can a SpaceX-Tesla merger help Elon Musk achieve the impossible?",
-      "url": "https://www.dw.com/en/can-a-spacex-tesla-merger-help-elon-musk-achieve-the-impossible/a-79937088",
-      "source": "DW (English)",
-      "publishedAt": "2026-12-03T10:49:00Z",
-      "description": "A plan to merge SpaceX and Tesla is reportedly moving toward a potential year-end deadline. Any deal is set to face fierce shareholder opposition and regulatory hurdles — and not just in the US.",
+      "title": "unstuck 0.6.1",
+      "url": "https://pypi.org/project/unstuck/0.6.1/",
+      "source": "Pypi.org",
+      "publishedAt": "2026-12-04T02:30:28Z",
+      "description": "Human takeover for AI browser agents: when your agent gets stuck, a human takes over the live browser and hands it back.",
       "maMarket": "us"
     },
     {
-      "title": "Gold Fields Ups Northern Star Bid, Synergies Deemed 'Not Unique' - Gold Fields (NYSE:GFI), NORTHERN STAR RES…",
-      "url": "https://biztoc.com/x/9d5127ec6a5ee00c",
+      "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+      "url": "https://biztoc.com/x/671d0586ed5279cd",
       "source": "Biztoc.com",
-      "publishedAt": "2026-12-03T10:21:29Z",
-      "description": "Gold Fields raises cash offer in revised A$38.5B takeover bid for Northern Star Resources after September rejection.",
+      "publishedAt": "2026-12-04T01:50:18Z",
+      "description": "Tesla Board Chair Robyn Denholm said on Thursday that the automaker hasn't yet come to terms on a merger agreement with SpaceX, and told investors at the annual shareholders meeting that she's leading the company's special committee in the negotiations. If ap…",
       "maMarket": "us"
     },
     {
-      "title": "Nvidia chose China over US to secure approval for $7 billion Mellanox deal",
-      "url": "https://timesofindia.indiatimes.com/world/us/nvidia-chose-china-over-us-to-secure-approval-for-7-billion-mellanox-deal/articleshow/136411171.cms",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-03T09:15:36Z",
-      "description": "NEW DELHI: Nvidia agreed not to move critical technology to the United States to secure China's approval for its $7 billion acquisition of Israeli",
+      "title": "No agreement yet on Tesla-SpaceX merger, says Robyn Denholm as Musk's $3.5 trillion deal remains uncertain",
+      "url": "https://m.economictimes.com/news/company/corporate-trends/no-agreement-yet-on-tesla-spacex-merger-says-robyn-denholm-as-musks-3-5-trillion-deal-remains-uncertain/articleshow/136437205.cms",
+      "source": "Economictimes.com",
+      "publishedAt": "2026-12-04T01:14:13Z",
+      "description": "Tesla's board chair Robyn Denholm stated that discussions about a merger with SpaceX are ongoing. The company has not yet reached a decision despite making progress on various complex issues. Elon Musk, who oversees both companies, has stated that he recused …",
       "maMarket": "us"
     }
   ],
   "ipo": [
+    {
+      "title": "Anthropic rises 8%, closing above $111.50 debut price",
+      "url": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-03T21:40:08Z",
+      "description": "The company completed the biggest IPO on record in November, but trading has been off to a volatile start.",
+      "ipoMarket": "us"
+    },
     {
       "title": "Magnetar goes public at Visteon with buyback demands and a $312 value case",
       "url": "https://www.valuewalk.com/magnetar-visteon-letter-buybacks-leverage/",
@@ -49,87 +57,63 @@
       "publishedAt": "2026-12-03T08:08:39Z",
       "description": "The hedge fund says its math points to $201 a share at today's multiple and up to $312 with a re-rating, against the $83 reference price. The post Magnetar goes public at Visteon with buyback demands and a $312 value case appeared first on ValueWalk.",
       "ipoMarket": "us"
-    },
-    {
-      "title": "Two top execs leave Vedanta’s US company CopperTech after IPO delay",
-      "url": "https://www.livemint.com/companies/news/vedanta-coppertech-leadership-exits-after-delayed-us-ipo-11796147373279.html",
-      "source": "Livemint",
-      "publishedAt": "2026-12-02T05:29:51Z",
-      "description": "CopperTech Metals has lost its CEO and the head of its key Zambian asset in quick succession, months after postponing its $429 million US IPO. The company has yet to name their successors.",
-      "ipoMarket": "us"
-    },
-    {
-      "title": "Sundar Pichai remembers Warren Buffett: What Google's 2004 IPO letter revealed about his influence",
-      "url": "https://timesofindia.indiatimes.com/etimes/trending/sundar-pichai-remembers-warren-buffett-what-googles-2004-ipo-letter-revealed-about-his-influence/articleshow/136355737.cms",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-02T02:48:15Z",
-      "description": "In the wake of Warren Buffett’s demise, Sundar Pichai, CEO of Google, reflected on the significant impact Buffett had on the technology sector. Google’s co-founders, Larry Page and Sergey Brin, acknowledged that Buffett’s writings greatly influenced their cor…",
-      "ipoMarket": "us"
-    },
-    {
-      "title": "Dangote Makes History With Africa's Biggest Debut After Record IPO",
-      "url": "https://biztoc.com/x/5cdfc95131915d4e",
-      "source": "Biztoc.com",
-      "publishedAt": "2026-12-02T01:55:28Z",
-      "description": "Africa’s richest man, Aliko Dangote, is considering a secondary listing of his mega refinery in the US within two to three years of completing an initial public offering in Nigeria. The refinery, Dangote Petroleum Refinery and Petrochemicals FZE, may be liste…",
-      "ipoMarket": "us"
     }
   ],
   "world": [
     {
-      "title": "ロシア核研究施設で火災 5人死亡",
-      "url": "https://news.yahoo.co.jp/pickup/6605055?source=rss",
+      "title": "フアン氏 議会で138回記憶にない",
+      "url": "https://news.yahoo.co.jp/pickup/6605105?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04T10:22:50.000Z",
+      "publishedAt": "2026-12-05T02:49:48.000Z",
       "description": ""
     },
     {
-      "title": "タイで娘殺され19年 時効撤廃訴え",
-      "url": "https://news.yahoo.co.jp/pickup/6605050?source=rss",
+      "title": "プーチン氏 米開催G20出席見送り",
+      "url": "https://news.yahoo.co.jp/pickup/6605104?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04T09:29:31.000Z",
+      "publishedAt": "2026-12-05T02:15:39.000Z",
       "description": ""
     },
     {
-      "title": "核禁条約の「政治宣言」草案判明",
-      "url": "https://news.yahoo.co.jp/pickup/6605021?source=rss",
+      "title": "核禁条約の再検討会議 宣言採択",
+      "url": "https://news.yahoo.co.jp/pickup/6605102?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04T03:54:09.000Z",
+      "publishedAt": "2026-12-05T01:37:28.000Z",
       "description": ""
     },
     {
-      "title": "中国がショートドラマ規制へ なぜ",
-      "url": "https://news.yahoo.co.jp/pickup/6605014?source=rss",
+      "title": "香港政府 日本歌手の出演巡り圧力",
+      "url": "https://news.yahoo.co.jp/pickup/6605097?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04T03:43:30.000Z",
+      "publishedAt": "2026-12-05T00:51:08.000Z",
       "description": ""
     },
     {
-      "title": "米 ロシア政府系テレビ記者を拘束",
-      "url": "https://news.yahoo.co.jp/pickup/6604991?source=rss",
+      "title": "米戦闘機 ホルムズ海峡付近で墜落",
+      "url": "https://news.yahoo.co.jp/pickup/6605099?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04T00:23:56.000Z",
+      "publishedAt": "2026-12-05T00:39:15.000Z",
       "description": ""
     },
     {
-      "title": "フアン氏 中国に半導体密輸あった",
-      "url": "https://news.yahoo.co.jp/pickup/6604981?source=rss",
+      "title": "米11月雇用6000人減 予想下回る",
+      "url": "https://news.yahoo.co.jp/pickup/6605074?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03T22:52:20.000Z",
+      "publishedAt": "2026-12-04T14:08:22.000Z",
       "description": ""
     },
     {
-      "title": "露軍へ偽装勧誘相次ぐ 東南アジア",
-      "url": "https://news.yahoo.co.jp/pickup/6604959?source=rss",
+      "title": "ロシア核研究施設で爆発 5人死亡",
+      "url": "https://news.yahoo.co.jp/pickup/6605066?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03T11:40:32.000Z",
+      "publishedAt": "2026-12-04T13:06:10.000Z",
       "description": ""
     },
     {
-      "title": "インドネシアにレアアース新鉱床",
-      "url": "https://news.yahoo.co.jp/pickup/6604941?source=rss",
+      "title": "尹氏に懲役23年 平壌へ無人機投入",
+      "url": "https://news.yahoo.co.jp/pickup/6605058?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-03T09:14:07.000Z",
+      "publishedAt": "2026-12-04T11:20:21.000Z",
       "description": ""
     }
   ]
