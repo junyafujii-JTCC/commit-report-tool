@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T03:27:27.121Z",
+  "fetchedAt": "2026-12-06T03:04:17.711Z",
   "maProvider": "https://newsapi.org/",
   "ipoProvider": "https://newsapi.org/",
   "worldProvider": "Yahoo!ニュース RSS（国際＋経済トピックス・見出しフィルタ）",
@@ -9,76 +9,128 @@
   ],
   "ma": [
     {
-      "title": "Tesla-SpaceX merger: How Elon Musk plans to combine electric cars, rockets, robotics and AI",
-      "url": "https://www.livemint.com/companies/tesla-spacex-merger-how-elon-musk-plans-to-combine-electric-cars-rockets-robotics-and-ai-11796350572138.html",
+      "title": "資生堂が中国子会社「資生堂化粧品製造」上海工場で生産終了 - 不景気com",
+      "url": "https://www.fukeiki.com/2026/12/shiseido-shanghai-close.html",
+      "source": "Fukeiki.com",
+      "publishedAt": "2026-12-04T07:59:00Z",
+      "description": "東証プライム上場の化粧品大手「資生堂」は、92.6%出資子会社「資生堂化粧品製造...",
+      "maMarket": "jp"
+    },
+    {
+      "title": "Trump touts taking over Venezuela, says he sent ‘special forces’ while Biden sent envoys",
+      "url": "https://nypost.com/2026/12/04/us-news/trump-touts-taking-over-venezuela-says-he-sent-special-forces-while-biden-sent-envoys/",
+      "source": "New York Post",
+      "publishedAt": "2026-12-05T02:51:26Z",
+      "description": "President Trump highlighted several of his second-term national security and foreign policy achievements, including the US takeover of Venezuela, during a speech at the Ronald Reagan Presidential Library in California Friday.",
+      "maMarket": "us"
+    },
+    {
+      "title": "How Timberwolves’ supporting cast has thrived without Anthony Edwards",
+      "url": "https://clutchpoints.com/nba/minnesota-timberwolves/timberwolves-supporting-cast-thrived-without-anthony-edwards",
+      "source": "ClutchPoints",
+      "publishedAt": "2026-12-05T02:26:22Z",
+      "description": "MINNEAPOLIS — Coming into this season, an area of concern for some regarding the Minnesota Timberwolves was their bench depth. After unloading frontcourt members Julius Randle and Naz Reid in the offseason to acquire guard LaMelo Ball, Minnesota was slated to…",
+      "maMarket": "us"
+    },
+    {
+      "title": "8th Pay Commission: Pensioners seek 20% interim relief and 50% DR merger before revised pension payouts in 2027",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-pensioners-seek-20-interim-relief-and-50-dr-merger-before-revised-pension-payouts-in-2027-11796436505950.html",
       "source": "Livemint",
-      "publishedAt": "2026-12-04T02:58:02Z",
-      "description": "If completed, the tie-up between SpaceX and Tesla would be the largest corporate merger in history.",
+      "publishedAt": "2026-12-05T02:24:33Z",
+      "description": "Central government pensioners have sought 20% interim pension relief and a 50% dearness relief merger ahead of the 8th Pay Commission's implementation. Here's what the FCPA has demanded and how much additional pension retirees could receive.",
       "maMarket": "us"
     },
     {
-      "title": "unstuck 0.6.1",
-      "url": "https://pypi.org/project/unstuck/0.6.1/",
-      "source": "Pypi.org",
-      "publishedAt": "2026-12-04T02:30:28Z",
-      "description": "Human takeover for AI browser agents: when your agent gets stuck, a human takes over the live browser and hands it back.",
-      "maMarket": "us"
-    },
-    {
-      "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
-      "url": "https://biztoc.com/x/671d0586ed5279cd",
-      "source": "Biztoc.com",
-      "publishedAt": "2026-12-04T01:50:18Z",
-      "description": "Tesla Board Chair Robyn Denholm said on Thursday that the automaker hasn't yet come to terms on a merger agreement with SpaceX, and told investors at the annual shareholders meeting that she's leading the company's special committee in the negotiations. If ap…",
-      "maMarket": "us"
-    },
-    {
-      "title": "No agreement yet on Tesla-SpaceX merger, says Robyn Denholm as Musk's $3.5 trillion deal remains uncertain",
-      "url": "https://m.economictimes.com/news/company/corporate-trends/no-agreement-yet-on-tesla-spacex-merger-says-robyn-denholm-as-musks-3-5-trillion-deal-remains-uncertain/articleshow/136437205.cms",
-      "source": "Economictimes.com",
-      "publishedAt": "2026-12-04T01:14:13Z",
-      "description": "Tesla's board chair Robyn Denholm stated that discussions about a merger with SpaceX are ongoing. The company has not yet reached a decision despite making progress on various complex issues. Elon Musk, who oversees both companies, has stated that he recused …",
+      "title": "Dynacare fires back after Manitoba premier says company 'sucks' amid labour dispute",
+      "url": "https://www.cbc.ca/news/canada/manitoba/dynacare-sucks-company-unfair-attacks-kinew-9.7446547",
+      "source": "CBC News",
+      "publishedAt": "2026-12-05T01:45:09Z",
+      "description": "Dynacare is firing back at Manitoba Premier Wab Kinew for repeatedly saying the company \"sucks\" amid a labour dispute with its lab employees.",
       "maMarket": "us"
     }
   ],
   "ipo": [
     {
-      "title": "Anthropic rises 8%, closing above $111.50 debut price",
-      "url": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
+      "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
+      "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
       "source": "CNBC",
-      "publishedAt": "2026-12-03T21:40:08Z",
-      "description": "The company completed the biggest IPO on record in November, but trading has been off to a volatile start.",
+      "publishedAt": "2026-12-04T20:12:02Z",
+      "description": "Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.",
       "ipoMarket": "us"
     },
     {
-      "title": "Magnetar goes public at Visteon with buyback demands and a $312 value case",
-      "url": "https://www.valuewalk.com/magnetar-visteon-letter-buybacks-leverage/",
-      "source": "ValueWalk",
-      "publishedAt": "2026-12-03T08:08:39Z",
-      "description": "The hedge fund says its math points to $201 a share at today's multiple and up to $312 with a re-rating, against the $83 reference price. The post Magnetar goes public at Visteon with buyback demands and a $312 value case appeared first on ValueWalk.",
+      "title": "Kazakh billionaire charged with $4bn fraud by SEC",
+      "url": "https://biztoc.com/x/7e779e4737c4b019",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-04T19:43:39Z",
+      "description": "Wall Street regulators allege Timur Turlov’s Freedom Holding ‘failed to execute trades for millions of shares of US IPO securities’",
+      "ipoMarket": "us"
+    },
+    {
+      "title": "OpenAI Annualized Revenue Stalls at $50 Billion Ahead of Potential IPO",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-annualized-revenue-stalls-50-billion-dollars-before-potential-ipo/",
+      "source": "pymnts.com",
+      "publishedAt": "2026-12-04T15:47:13Z",
+      "description": "OpenAI’s annualized revenue remained flat at roughly $50 billion at the close of November, despite the company’s efforts to increase its sales ahead of its potential initial public offering, The Wall Street Journal reported Thursday (Dec. 3), citing unnamed s…",
+      "ipoMarket": "us"
+    },
+    {
+      "title": "Blackstone private credit fund redemption requests dip in fourth quarter",
+      "url": "https://m.economictimes.com/markets/us-stocks/news/blackstone-private-credit-fund-redemption-requests-dip-in-fourth-quarter/articleshow/136458201.cms",
+      "source": "Economictimes.com",
+      "publishedAt": "2026-12-04T14:56:19Z",
+      "description": "The Securities and Exchange Commission has charged The Nasdaq Stock Market for not following its listing rules. Nasdaq allegedly mishandled over 50 applications for initial public offerings from companies with high risk of volatility. Some of these companies …",
       "ipoMarket": "us"
     }
   ],
   "world": [
     {
-      "title": "フアン氏 議会で138回記憶にない",
-      "url": "https://news.yahoo.co.jp/pickup/6605105?source=rss",
+      "title": "ホルムズ海峡でタンカー5隻が爆発",
+      "url": "https://news.yahoo.co.jp/pickup/6605219?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05T02:49:48.000Z",
+      "publishedAt": "2026-12-06T02:40:01.000Z",
       "description": ""
     },
     {
-      "title": "プーチン氏 米開催G20出席見送り",
-      "url": "https://news.yahoo.co.jp/pickup/6605104?source=rss",
+      "title": "米国防長官 日本の防衛費増額期待",
+      "url": "https://news.yahoo.co.jp/pickup/6605202?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05T02:15:39.000Z",
+      "publishedAt": "2026-12-05T23:32:45.000Z",
       "description": ""
     },
     {
-      "title": "核禁条約の再検討会議 宣言採択",
-      "url": "https://news.yahoo.co.jp/pickup/6605102?source=rss",
+      "title": "元少佐の銃殺刑を執行 アメリカ軍",
+      "url": "https://news.yahoo.co.jp/pickup/6605196?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05T01:37:28.000Z",
+      "publishedAt": "2026-12-05T23:03:10.000Z",
+      "description": ""
+    },
+    {
+      "title": "ウ侵攻で露兵60万人超死亡 英推計",
+      "url": "https://news.yahoo.co.jp/pickup/6605184?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-05T14:09:34.000Z",
+      "description": ""
+    },
+    {
+      "title": "米機墜落は別米機の誤射 イラン軍",
+      "url": "https://news.yahoo.co.jp/pickup/6605149?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-05T09:21:21.000Z",
+      "description": ""
+    },
+    {
+      "title": "日本語文書の真偽で露が英仏非難",
+      "url": "https://news.yahoo.co.jp/pickup/6605122?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-05T06:00:06.000Z",
+      "description": ""
+    },
+    {
+      "title": "トンネルで車両火災26人死亡 中国",
+      "url": "https://news.yahoo.co.jp/pickup/6605121?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-05T05:31:28.000Z",
       "description": ""
     },
     {
@@ -86,34 +138,6 @@
       "url": "https://news.yahoo.co.jp/pickup/6605097?source=rss",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-05T00:51:08.000Z",
-      "description": ""
-    },
-    {
-      "title": "米戦闘機 ホルムズ海峡付近で墜落",
-      "url": "https://news.yahoo.co.jp/pickup/6605099?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05T00:39:15.000Z",
-      "description": ""
-    },
-    {
-      "title": "米11月雇用6000人減 予想下回る",
-      "url": "https://news.yahoo.co.jp/pickup/6605074?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04T14:08:22.000Z",
-      "description": ""
-    },
-    {
-      "title": "ロシア核研究施設で爆発 5人死亡",
-      "url": "https://news.yahoo.co.jp/pickup/6605066?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04T13:06:10.000Z",
-      "description": ""
-    },
-    {
-      "title": "尹氏に懲役23年 平壌へ無人機投入",
-      "url": "https://news.yahoo.co.jp/pickup/6605058?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-04T11:20:21.000Z",
       "description": ""
     }
   ]
