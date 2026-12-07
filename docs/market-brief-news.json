@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T03:04:17.711Z",
+  "fetchedAt": "2026-12-07T03:07:26.139Z",
   "maProvider": "https://newsapi.org/",
   "ipoProvider": "https://newsapi.org/",
   "worldProvider": "Yahoo!ニュース RSS（国際＋経済トピックス・見出しフィルタ）",
@@ -17,35 +17,35 @@
       "maMarket": "jp"
     },
     {
-      "title": "Trump touts taking over Venezuela, says he sent ‘special forces’ while Biden sent envoys",
-      "url": "https://nypost.com/2026/12/04/us-news/trump-touts-taking-over-venezuela-says-he-sent-special-forces-while-biden-sent-envoys/",
-      "source": "New York Post",
-      "publishedAt": "2026-12-05T02:51:26Z",
-      "description": "President Trump highlighted several of his second-term national security and foreign policy achievements, including the US takeover of Venezuela, during a speech at the Ronald Reagan Presidential Library in California Friday.",
+      "title": "cezzis-oauth 0.0.28",
+      "url": "https://pypi.org/project/cezzis-oauth/0.0.28/",
+      "source": "Pypi.org",
+      "publishedAt": "2026-12-06T03:01:48Z",
+      "description": "A lightweight, production-ready Python library for OAuth 2.0 authentication. Provides both **token acquisition** and **JWT verification** with enterprise-grade features including automatic token caching, refresh management, JWKS-based verification, and scope …",
       "maMarket": "us"
     },
     {
-      "title": "How Timberwolves’ supporting cast has thrived without Anthony Edwards",
-      "url": "https://clutchpoints.com/nba/minnesota-timberwolves/timberwolves-supporting-cast-thrived-without-anthony-edwards",
-      "source": "ClutchPoints",
-      "publishedAt": "2026-12-05T02:26:22Z",
-      "description": "MINNEAPOLIS — Coming into this season, an area of concern for some regarding the Minnesota Timberwolves was their bench depth. After unloading frontcourt members Julius Randle and Naz Reid in the offseason to acquire guard LaMelo Ball, Minnesota was slated to…",
+      "title": "Tesla Said Little About a SpaceX Merger. Bettors Still Give It 90% Odds, Gene Munster Says",
+      "url": "https://biztoc.com/x/cd8e15f9e4da22c8",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-06T03:00:34Z",
+      "description": "Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below. Quick Read - Elon Musk says Optimus robots could eventually generate 80% of Tesla's revenue, with Cybercabs contributing another 15%—a radical shift from the …",
       "maMarket": "us"
     },
     {
-      "title": "8th Pay Commission: Pensioners seek 20% interim relief and 50% DR merger before revised pension payouts in 2027",
-      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-pensioners-seek-20-interim-relief-and-50-dr-merger-before-revised-pension-payouts-in-2027-11796436505950.html",
-      "source": "Livemint",
-      "publishedAt": "2026-12-05T02:24:33Z",
-      "description": "Central government pensioners have sought 20% interim pension relief and a 50% dearness relief merger ahead of the 8th Pay Commission's implementation. Here's what the FCPA has demanded and how much additional pension retirees could receive.",
+      "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
+      "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-06T02:02:16Z",
+      "description": "Renewed clashes force families from their homes with many fleeing to neighbouring Burundi.",
       "maMarket": "us"
     },
     {
-      "title": "Dynacare fires back after Manitoba premier says company 'sucks' amid labour dispute",
-      "url": "https://www.cbc.ca/news/canada/manitoba/dynacare-sucks-company-unfair-attacks-kinew-9.7446547",
-      "source": "CBC News",
-      "publishedAt": "2026-12-05T01:45:09Z",
-      "description": "Dynacare is firing back at Manitoba Premier Wab Kinew for repeatedly saying the company \"sucks\" amid a labour dispute with its lab employees.",
+      "title": "NFL insider has the wildest idea for the league to consider",
+      "url": "https://awfulannouncing.com/ringer/tom-pelissero-has-the-wildest-idea-ever-conceived-for-the-nfl.html",
+      "source": "Awful Announcing",
+      "publishedAt": "2026-12-06T02:00:28Z",
+      "description": "Tom Pelissero has been a breakout star this season since his move from the NFL Network to Netflix and The Ringer. After serving at NFL Network and being caught up in the network’s merger with ESPN, he has grown into a lead role in breaking news and sharing ne…",
       "maMarket": "us"
     }
   ],
@@ -75,8 +75,8 @@
       "ipoMarket": "us"
     },
     {
-      "title": "Blackstone private credit fund redemption requests dip in fourth quarter",
-      "url": "https://m.economictimes.com/markets/us-stocks/news/blackstone-private-credit-fund-redemption-requests-dip-in-fourth-quarter/articleshow/136458201.cms",
+      "title": "Nasdaq to pay $8million to settle US SEC charges over microcap IPO applications",
+      "url": "https://m.economictimes.com/markets/us-stocks/news/nasdaq-to-pay-8million-to-settle-us-sec-charges-over-microcap-ipo-applications/articleshow/136458201.cms",
       "source": "Economictimes.com",
       "publishedAt": "2026-12-04T14:56:19Z",
       "description": "The Securities and Exchange Commission has charged The Nasdaq Stock Market for not following its listing rules. Nasdaq allegedly mishandled over 50 applications for initial public offerings from companies with high risk of volatility. Some of these companies …",
@@ -85,59 +85,66 @@
   ],
   "world": [
     {
-      "title": "ホルムズ海峡でタンカー5隻が爆発",
-      "url": "https://news.yahoo.co.jp/pickup/6605219?source=rss",
+      "title": "世界の武器収益最高に 日本23%増",
+      "url": "https://news.yahoo.co.jp/pickup/6605335?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06T02:40:01.000Z",
+      "publishedAt": "2026-12-07T02:12:36.000Z",
       "description": ""
     },
     {
-      "title": "米国防長官 日本の防衛費増額期待",
-      "url": "https://news.yahoo.co.jp/pickup/6605202?source=rss",
+      "title": "トランプ氏 FRBに大幅利下げ要求",
+      "url": "https://news.yahoo.co.jp/pickup/6605323?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05T23:32:45.000Z",
+      "publishedAt": "2026-12-06T23:44:26.000Z",
       "description": ""
     },
     {
-      "title": "元少佐の銃殺刑を執行 アメリカ軍",
-      "url": "https://news.yahoo.co.jp/pickup/6605196?source=rss",
+      "title": "墜落機は別米機が誤って捕捉 米軍",
+      "url": "https://news.yahoo.co.jp/pickup/6605315?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05T23:03:10.000Z",
+      "publishedAt": "2026-12-06T22:53:37.000Z",
       "description": ""
     },
     {
-      "title": "ウ侵攻で露兵60万人超死亡 英推計",
-      "url": "https://news.yahoo.co.jp/pickup/6605184?source=rss",
+      "title": "イスラエル 新政権の樹立合意",
+      "url": "https://news.yahoo.co.jp/pickup/6605306?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05T14:09:34.000Z",
+      "publishedAt": "2026-12-06T21:14:17.000Z",
       "description": ""
     },
     {
-      "title": "米機墜落は別米機の誤射 イラン軍",
-      "url": "https://news.yahoo.co.jp/pickup/6605149?source=rss",
+      "title": "露兵70万人死亡推計 露外相認めず",
+      "url": "https://news.yahoo.co.jp/pickup/6605296?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05T09:21:21.000Z",
+      "publishedAt": "2026-12-06T13:20:23.000Z",
       "description": ""
     },
     {
-      "title": "日本語文書の真偽で露が英仏非難",
-      "url": "https://news.yahoo.co.jp/pickup/6605122?source=rss",
+      "title": "米 日本の防衛費規模に不満伝達",
+      "url": "https://news.yahoo.co.jp/pickup/6605294?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05T06:00:06.000Z",
+      "publishedAt": "2026-12-06T12:59:25.000Z",
       "description": ""
     },
     {
-      "title": "トンネルで車両火災26人死亡 中国",
-      "url": "https://news.yahoo.co.jp/pickup/6605121?source=rss",
+      "title": "半導体対中密輸か 台湾NVIDIA社員",
+      "url": "https://news.yahoo.co.jp/pickup/6605295?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05T05:31:28.000Z",
+      "publishedAt": "2026-12-06T12:56:12.000Z",
       "description": ""
     },
     {
-      "title": "香港政府 日本歌手の出演巡り圧力",
-      "url": "https://news.yahoo.co.jp/pickup/6605097?source=rss",
+      "title": "九份観光で不明の邦人か 遺体発見",
+      "url": "https://news.yahoo.co.jp/pickup/6605277?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-05T00:51:08.000Z",
+      "publishedAt": "2026-12-06T11:00:04.000Z",
+      "description": ""
+    },
+    {
+      "title": "日銀 1.5%程度に今月利上げへ",
+      "url": "https://news.yahoo.co.jp/pickup/6605253?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-06T07:08:57.000Z",
       "description": ""
     }
   ]
