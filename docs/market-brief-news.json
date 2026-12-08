@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T03:07:26.139Z",
+  "fetchedAt": "2026-12-08T07:27:22.617Z",
   "maProvider": "https://newsapi.org/",
   "ipoProvider": "https://newsapi.org/",
   "worldProvider": "Yahoo!ニュース RSS（国際＋経済トピックス・見出しフィルタ）",
@@ -9,6 +9,22 @@
   ],
   "ma": [
     {
+      "title": "In Red (インレッド) 2027年 1月・2月合併号増刊 《付録》 MOOMIN 2大付録！【1】スティンキーのもこもこボア巾着ショルダー 【2】2027年カレンダー",
+      "url": "https://kikra.ldblog.jp/archives/5956285.html",
+      "source": "Ldblog.jp",
+      "publishedAt": "2026-12-06T07:38:57Z",
+      "description": "発売日：2026年12月7日 宝島社 In Red (インレッド) 2027年 1月・2月合併号増刊 1,960円（税込） 《付録》 MOOMIN [ムーミン] 2大付録！ 【1】スティンキーのもこもこボア巾着ショルダー 【2】2027年カレンダー",
+      "maMarket": "jp"
+    },
+    {
+      "title": "Zydus Life to buy global rights to Richter's proposed copy of blood disorder drug Nplate",
+      "url": "https://www.thehindubusinessline.com/companies/zydus-life-to-buy-global-rights-to-richters-proposed-copy-of-blood-disorder-drug-nplate/article71786120.ece",
+      "source": "BusinessLine",
+      "publishedAt": "2026-12-07T07:20:22Z",
+      "description": "Zydus Lifesciences to acquire worldwide RGB-17 rights, a Richter biosimilar of Nplate for immune thrombocytopenia, boosting its global biosimilars portfolio.",
+      "maMarket": "us"
+    },
+    {
       "title": "資生堂が中国子会社「資生堂化粧品製造」上海工場で生産終了 - 不景気com",
       "url": "https://www.fukeiki.com/2026/12/shiseido-shanghai-close.html",
       "source": "Fukeiki.com",
@@ -17,39 +33,63 @@
       "maMarket": "jp"
     },
     {
-      "title": "cezzis-oauth 0.0.28",
-      "url": "https://pypi.org/project/cezzis-oauth/0.0.28/",
-      "source": "Pypi.org",
-      "publishedAt": "2026-12-06T03:01:48Z",
-      "description": "A lightweight, production-ready Python library for OAuth 2.0 authentication. Provides both **token acquisition** and **JWT verification** with enterprise-grade features including automatic token caching, refresh management, JWKS-based verification, and scope …",
+      "title": "Zydus Life to buy global rights to Richter's proposed copy of blood disorder drug Nplate",
+      "url": "https://m.economictimes.com/industry/healthcare/biotech/pharmaceuticals/zydus-life-to-buy-global-rights-to-richters-proposed-copy-of-blood-disorder-drug-nplate/articleshow/136518468.cms",
+      "source": "Economictimes.com",
+      "publishedAt": "2026-12-07T07:17:52Z",
+      "description": "Zydus Lifesciences has announced the acquisition of worldwide rights to RGB-17, a proposed biosimilar of Nplate. This strategic move will further strengthen Zydus' global biosimilars portfolio, which already includes several complex medicines. RGB-17 is being…",
       "maMarket": "us"
     },
     {
-      "title": "Tesla Said Little About a SpaceX Merger. Bettors Still Give It 90% Odds, Gene Munster Says",
-      "url": "https://biztoc.com/x/cd8e15f9e4da22c8",
-      "source": "Biztoc.com",
-      "publishedAt": "2026-12-06T03:00:34Z",
-      "description": "Benzinga and Yahoo Finance LLC may earn commission or revenue on some items through the links below. Quick Read - Elon Musk says Optimus robots could eventually generate 80% of Tesla's revenue, with Cybercabs contributing another 15%—a radical shift from the …",
+      "title": "Egis to acquire Chuangxing Circuit Design, rounding out memory controller IC capabilities",
+      "url": "https://www.digitimes.com/news/a20261207PD228/egis-technology-ic-memory-controller-design-security.html",
+      "source": "Digitimes",
+      "publishedAt": "2026-12-07T07:17:43Z",
+      "description": "Egis Technology announced that its board of directors, alongside that of Chuangxing Circuit Design, has approved a deal for Egis to acquire Chuangxing through a share swap and a cash purchase, rounding out Egis's memory controller IC capabilities.",
       "maMarket": "us"
     },
     {
-      "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
-      "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira",
-      "source": "Al Jazeera English",
-      "publishedAt": "2026-12-06T02:02:16Z",
-      "description": "Renewed clashes force families from their homes with many fleeing to neighbouring Burundi.",
-      "maMarket": "us"
-    },
-    {
-      "title": "NFL insider has the wildest idea for the league to consider",
-      "url": "https://awfulannouncing.com/ringer/tom-pelissero-has-the-wildest-idea-ever-conceived-for-the-nfl.html",
-      "source": "Awful Announcing",
-      "publishedAt": "2026-12-06T02:00:28Z",
-      "description": "Tom Pelissero has been a breakout star this season since his move from the NFL Network to Netflix and The Ringer. After serving at NFL Network and being caught up in the network’s merger with ESPN, he has grown into a lead role in breaking news and sharing ne…",
+      "title": "Veteran CBS News Reporter Announces Exit After 20+ Years, Reveals Next Move",
+      "url": "https://www.comingsoon.net/tv/news/2238964-cbs-news-miami-jim-defede-leaving-after-20-years-next-move",
+      "source": "ComingSoon.net",
+      "publishedAt": "2026-12-07T07:10:21Z",
+      "description": "The host of Facing South Florida has announced his exit from CBS News Miami after over 20 years. He confirmed his last episode on Sunday after accepting a buyout from CBS’s owner, Skydance. CBS’ Jim DeFede announces exit after almost 21 years Jim DeFede annou…",
       "maMarket": "us"
     }
   ],
   "ipo": [
+    {
+      "title": "「WHIホールディングス」に新規上場の承認取消、今年3社目 - 不景気com",
+      "url": "https://www.fukeiki.com/2026/12/whi-hd-no-listing.html",
+      "source": "Fukeiki.com",
+      "publishedAt": "2026-12-07T05:58:51Z",
+      "description": "東京証券取引所は、12月15日付で東証プライム市場に新規上場を予定していた企業向...",
+      "ipoMarket": "jp"
+    },
+    {
+      "title": "This Recent IPO Could Soar By 198%, According to Wall Street (Hint: It’s Not SpaceX or Anthropic)",
+      "url": "https://biztoc.com/x/16d13367e37a496d",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-06T23:25:01Z",
+      "description": "This has been a busy year for IPOs. Although Space Exploration Technologies (NASDAQ:SPCX) and Anthropic (NASDAQ:ANT) have grabbed most of the attention, there have been other notable ones. For instance, Kailera Therapeutics (NASDAQ:KLRA) beat the record for t…",
+      "ipoMarket": "us"
+    },
+    {
+      "title": "OpenAI Wants Workers Focused on Revenue Growth Ahead of IPO",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/open-ai-wants-workers-focused-on-revenue-growth-ahead-of-ipo/",
+      "source": "pymnts.com",
+      "publishedAt": "2026-12-06T22:18:27Z",
+      "description": "OpenAI reportedly wants its employees focusing on ways to increase short-term revenue instead of expanding its user base. That’s according to a report Friday (Dec. 4) by Bloomberg News, citing a company memo viewed by the news outlet which covers a plan to st…",
+      "ipoMarket": "us"
+    },
+    {
+      "title": "As OpenAI prepares for IPO, President Greg Brockman tells employees: Our most important business metric will be …",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/as-openai-prepares-for-ipo-president-greg-brockman-tells-employees-our-most-important-business-metric-will-be-/articleshow/136505365.cms",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-06T16:54:39Z",
+      "description": "OpenAI's President Greg Brockman recently shared with staff that the upcoming IPO in 2027 will steer the company's focus towards maximizing top-line revenue. Emphasizing the need for greater efficiency, OpenAI plans to transition to time-discounted revenue mo…",
+      "ipoMarket": "us"
+    },
     {
       "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
       "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
@@ -57,94 +97,70 @@
       "publishedAt": "2026-12-04T20:12:02Z",
       "description": "Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.",
       "ipoMarket": "us"
-    },
-    {
-      "title": "Kazakh billionaire charged with $4bn fraud by SEC",
-      "url": "https://biztoc.com/x/7e779e4737c4b019",
-      "source": "Biztoc.com",
-      "publishedAt": "2026-12-04T19:43:39Z",
-      "description": "Wall Street regulators allege Timur Turlov’s Freedom Holding ‘failed to execute trades for millions of shares of US IPO securities’",
-      "ipoMarket": "us"
-    },
-    {
-      "title": "OpenAI Annualized Revenue Stalls at $50 Billion Ahead of Potential IPO",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-annualized-revenue-stalls-50-billion-dollars-before-potential-ipo/",
-      "source": "pymnts.com",
-      "publishedAt": "2026-12-04T15:47:13Z",
-      "description": "OpenAI’s annualized revenue remained flat at roughly $50 billion at the close of November, despite the company’s efforts to increase its sales ahead of its potential initial public offering, The Wall Street Journal reported Thursday (Dec. 3), citing unnamed s…",
-      "ipoMarket": "us"
-    },
-    {
-      "title": "Nasdaq to pay $8million to settle US SEC charges over microcap IPO applications",
-      "url": "https://m.economictimes.com/markets/us-stocks/news/nasdaq-to-pay-8million-to-settle-us-sec-charges-over-microcap-ipo-applications/articleshow/136458201.cms",
-      "source": "Economictimes.com",
-      "publishedAt": "2026-12-04T14:56:19Z",
-      "description": "The Securities and Exchange Commission has charged The Nasdaq Stock Market for not following its listing rules. Nasdaq allegedly mishandled over 50 applications for initial public offerings from companies with high risk of volatility. Some of these companies …",
-      "ipoMarket": "us"
     }
   ],
   "world": [
     {
-      "title": "世界の武器収益最高に 日本23%増",
-      "url": "https://news.yahoo.co.jp/pickup/6605335?source=rss",
+      "title": "NY中国系移民殺害の罪で少年起訴",
+      "url": "https://news.yahoo.co.jp/pickup/6605459?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-07T02:12:36.000Z",
+      "publishedAt": "2026-12-08T02:47:28.000Z",
       "description": ""
     },
     {
-      "title": "トランプ氏 FRBに大幅利下げ要求",
-      "url": "https://news.yahoo.co.jp/pickup/6605323?source=rss",
+      "title": "野球賭博 MLB元守護神に有罪評決",
+      "url": "https://news.yahoo.co.jp/pickup/6605450?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06T23:44:26.000Z",
+      "publishedAt": "2026-12-08T02:28:05.000Z",
       "description": ""
     },
     {
-      "title": "墜落機は別米機が誤って捕捉 米軍",
-      "url": "https://news.yahoo.co.jp/pickup/6605315?source=rss",
+      "title": "ロンドン中心部にバンクシー新作",
+      "url": "https://news.yahoo.co.jp/pickup/6605449?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06T22:53:37.000Z",
+      "publishedAt": "2026-12-08T01:38:55.000Z",
       "description": ""
     },
     {
-      "title": "イスラエル 新政権の樹立合意",
-      "url": "https://news.yahoo.co.jp/pickup/6605306?source=rss",
+      "title": "ICC 制裁解除の交渉へ協議団設置",
+      "url": "https://news.yahoo.co.jp/pickup/6605439?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06T21:14:17.000Z",
+      "publishedAt": "2026-12-07T23:52:52.000Z",
       "description": ""
     },
     {
-      "title": "露兵70万人死亡推計 露外相認めず",
-      "url": "https://news.yahoo.co.jp/pickup/6605296?source=rss",
+      "title": "米誌「パワフルな女性」高市氏1位",
+      "url": "https://news.yahoo.co.jp/pickup/6605438?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06T13:20:23.000Z",
+      "publishedAt": "2026-12-07T23:52:52.000Z",
       "description": ""
     },
     {
-      "title": "米 日本の防衛費規模に不満伝達",
-      "url": "https://news.yahoo.co.jp/pickup/6605294?source=rss",
+      "title": "ガザ豪雨 テント浸水など10万張り",
+      "url": "https://news.yahoo.co.jp/pickup/6605433?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06T12:59:25.000Z",
+      "publishedAt": "2026-12-07T23:16:58.000Z",
       "description": ""
     },
     {
-      "title": "半導体対中密輸か 台湾NVIDIA社員",
-      "url": "https://news.yahoo.co.jp/pickup/6605295?source=rss",
+      "title": "米大統領 真珠湾攻撃「忘れない」",
+      "url": "https://news.yahoo.co.jp/pickup/6605436?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06T12:56:12.000Z",
+      "publishedAt": "2026-12-07T23:08:01.000Z",
       "description": ""
     },
     {
-      "title": "九份観光で不明の邦人か 遺体発見",
-      "url": "https://news.yahoo.co.jp/pickup/6605277?source=rss",
+      "title": "中国 反日教育ないと小池氏に反論",
+      "url": "https://news.yahoo.co.jp/pickup/6605411?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06T11:00:04.000Z",
+      "publishedAt": "2026-12-07T12:49:22.000Z",
       "description": ""
     },
     {
-      "title": "日銀 1.5%程度に今月利上げへ",
-      "url": "https://news.yahoo.co.jp/pickup/6605253?source=rss",
+      "title": "焼き肉など 円安で「国産シフト」",
+      "url": "https://news.yahoo.co.jp/pickup/6605401?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-06T07:08:57.000Z",
+      "publishedAt": "2026-12-07T11:12:22.000Z",
       "description": ""
     }
   ]
