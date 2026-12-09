@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T07:27:22.617Z",
+  "fetchedAt": "2026-12-09T06:31:23.913Z",
   "maProvider": "https://newsapi.org/",
   "ipoProvider": "https://newsapi.org/",
   "worldProvider": "Yahoo!ニュース RSS（国際＋経済トピックス・見出しフィルタ）",
@@ -17,11 +17,11 @@
       "maMarket": "jp"
     },
     {
-      "title": "Zydus Life to buy global rights to Richter's proposed copy of blood disorder drug Nplate",
-      "url": "https://www.thehindubusinessline.com/companies/zydus-life-to-buy-global-rights-to-richters-proposed-copy-of-blood-disorder-drug-nplate/article71786120.ece",
-      "source": "BusinessLine",
-      "publishedAt": "2026-12-07T07:20:22Z",
-      "description": "Zydus Lifesciences to acquire worldwide RGB-17 rights, a Richter biosimilar of Nplate for immune thrombocytopenia, boosting its global biosimilars portfolio.",
+      "title": "skyinsar added to PyPI",
+      "url": "https://pypi.org/project/skyinsar/",
+      "source": "Pypi.org",
+      "publishedAt": "2026-12-08T06:30:45Z",
+      "description": "Orbit-derived acquisition geometry and direct HDF5 stack builder for CDSE openEO Sentinel-1 interferograms in MintPy",
       "maMarket": "us"
     },
     {
@@ -33,27 +33,27 @@
       "maMarket": "jp"
     },
     {
-      "title": "Zydus Life to buy global rights to Richter's proposed copy of blood disorder drug Nplate",
-      "url": "https://m.economictimes.com/industry/healthcare/biotech/pharmaceuticals/zydus-life-to-buy-global-rights-to-richters-proposed-copy-of-blood-disorder-drug-nplate/articleshow/136518468.cms",
-      "source": "Economictimes.com",
-      "publishedAt": "2026-12-07T07:17:52Z",
-      "description": "Zydus Lifesciences has announced the acquisition of worldwide rights to RGB-17, a proposed biosimilar of Nplate. This strategic move will further strengthen Zydus' global biosimilars portfolio, which already includes several complex medicines. RGB-17 is being…",
+      "title": "New York Times Clinches Deal to Acquire Letterboxd For $330 Million",
+      "url": "https://biztoc.com/x/009cd2ccbcfac43b",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-08T06:28:36Z",
+      "description": "The New York Times Company has entered into an agreement to acquire Letterboxd from Canadian private equity firm Tiny Ltd. in a $330 million cash deal expected to close in the first quarter of 2027. The site will be free to access with paid subscription optio…",
       "maMarket": "us"
     },
     {
-      "title": "Egis to acquire Chuangxing Circuit Design, rounding out memory controller IC capabilities",
-      "url": "https://www.digitimes.com/news/a20261207PD228/egis-technology-ic-memory-controller-design-security.html",
-      "source": "Digitimes",
-      "publishedAt": "2026-12-07T07:17:43Z",
-      "description": "Egis Technology announced that its board of directors, alongside that of Chuangxing Circuit Design, has approved a deal for Egis to acquire Chuangxing through a share swap and a cash purchase, rounding out Egis's memory controller IC capabilities.",
+      "title": "Nvidia’s secret deal with Beijing kept critical tech out of America, Congress learns",
+      "url": "https://www.naturalnews.com/2026-12-08-nvidia-beijing-tech-america-congress.html",
+      "source": "Naturalnews.com",
+      "publishedAt": "2026-12-08T06:00:00Z",
+      "description": "Nvidia secretly agreed in 2020 to not relocate critical technology to the United States to secure China’s approval for its Mellanox acquisition. The hidden clause prevented Nvidia from onshoring key networking gear, which Chinese firms later used to work arou…",
       "maMarket": "us"
     },
     {
-      "title": "Veteran CBS News Reporter Announces Exit After 20+ Years, Reveals Next Move",
-      "url": "https://www.comingsoon.net/tv/news/2238964-cbs-news-miami-jim-defede-leaving-after-20-years-next-move",
-      "source": "ComingSoon.net",
-      "publishedAt": "2026-12-07T07:10:21Z",
-      "description": "The host of Facing South Florida has announced his exit from CBS News Miami after over 20 years. He confirmed his last episode on Sunday after accepting a buyout from CBS’s owner, Skydance. CBS’ Jim DeFede announces exit after almost 21 years Jim DeFede annou…",
+      "title": "Billion Dollar Boy’s AI Innovation Demystifies Influencer-Brand Matchmaking",
+      "url": "https://www.adweek.com/agencies/billion-dollar-boys-ai-innovation-demystifies-influencer-brand-matchmaking/",
+      "source": "Adweek",
+      "publishedAt": "2026-12-08T06:00:00Z",
+      "description": "The shop had its first acquisition, Creator Authority, as it grew gross profits 14% year-over-year.",
       "maMarket": "us"
     }
   ],
@@ -67,100 +67,77 @@
       "ipoMarket": "jp"
     },
     {
+      "title": "Bullish Stock Rebounds Over 8% From 52-Week Low as Crypto Recovers and Investors Eye Equiniti Tokenization Bet",
+      "url": "https://www.ibtimes.com.au/bullish-shares-rebound-crypto-prices-recover-1879997",
+      "source": "Ibtimes.com.au",
+      "publishedAt": "2026-12-07T15:29:27Z",
+      "description": "Bullish shares rose 8.6% as Bitcoin recovered from last week's sell-off, but the crypto exchange operator remains well below its IPO price amid deal and market risks.",
+      "ipoMarket": "us"
+    },
+    {
       "title": "This Recent IPO Could Soar By 198%, According to Wall Street (Hint: It’s Not SpaceX or Anthropic)",
       "url": "https://biztoc.com/x/16d13367e37a496d",
       "source": "Biztoc.com",
       "publishedAt": "2026-12-06T23:25:01Z",
       "description": "This has been a busy year for IPOs. Although Space Exploration Technologies (NASDAQ:SPCX) and Anthropic (NASDAQ:ANT) have grabbed most of the attention, there have been other notable ones. For instance, Kailera Therapeutics (NASDAQ:KLRA) beat the record for t…",
       "ipoMarket": "us"
-    },
-    {
-      "title": "OpenAI Wants Workers Focused on Revenue Growth Ahead of IPO",
-      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/open-ai-wants-workers-focused-on-revenue-growth-ahead-of-ipo/",
-      "source": "pymnts.com",
-      "publishedAt": "2026-12-06T22:18:27Z",
-      "description": "OpenAI reportedly wants its employees focusing on ways to increase short-term revenue instead of expanding its user base. That’s according to a report Friday (Dec. 4) by Bloomberg News, citing a company memo viewed by the news outlet which covers a plan to st…",
-      "ipoMarket": "us"
-    },
-    {
-      "title": "As OpenAI prepares for IPO, President Greg Brockman tells employees: Our most important business metric will be …",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/as-openai-prepares-for-ipo-president-greg-brockman-tells-employees-our-most-important-business-metric-will-be-/articleshow/136505365.cms",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-06T16:54:39Z",
-      "description": "OpenAI's President Greg Brockman recently shared with staff that the upcoming IPO in 2027 will steer the company's focus towards maximizing top-line revenue. Emphasizing the need for greater efficiency, OpenAI plans to transition to time-discounted revenue mo…",
-      "ipoMarket": "us"
-    },
-    {
-      "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
-      "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-04T20:12:02Z",
-      "description": "Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.",
-      "ipoMarket": "us"
     }
   ],
   "world": [
+    {
+      "title": "米中接近 強まる台湾の「疑米論」",
+      "url": "https://news.yahoo.co.jp/pickup/6605568?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-09T05:42:40.000Z",
+      "description": ""
+    },
+    {
+      "title": "北海道のミサイル配備巡り露抗議",
+      "url": "https://news.yahoo.co.jp/pickup/6605576?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-09T03:25:46.000Z",
+      "description": ""
+    },
+    {
+      "title": "フーシ派 サウジ高層ビルに攻撃か",
+      "url": "https://news.yahoo.co.jp/pickup/6605556?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-09T02:07:41.000Z",
+      "description": ""
+    },
+    {
+      "title": "イランGDP 1年で25%減ると米試算",
+      "url": "https://news.yahoo.co.jp/pickup/6605554?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-09T01:24:13.000Z",
+      "description": ""
+    },
+    {
+      "title": "露拘束の記者の不服申し立て 棄却",
+      "url": "https://news.yahoo.co.jp/pickup/6605533?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-08T21:38:21.000Z",
+      "description": ""
+    },
+    {
+      "title": "ニパウイルス疑い2人死亡 インド",
+      "url": "https://news.yahoo.co.jp/pickup/6605527?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-08T14:40:38.000Z",
+      "description": ""
+    },
+    {
+      "title": "ドイツに「極右の州首相」誕生",
+      "url": "https://news.yahoo.co.jp/pickup/6605515?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-08T12:38:10.000Z",
+      "description": ""
+    },
     {
       "title": "NY中国系移民殺害の罪で少年起訴",
       "url": "https://news.yahoo.co.jp/pickup/6605459?source=rss",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-08T02:47:28.000Z",
-      "description": ""
-    },
-    {
-      "title": "野球賭博 MLB元守護神に有罪評決",
-      "url": "https://news.yahoo.co.jp/pickup/6605450?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-08T02:28:05.000Z",
-      "description": ""
-    },
-    {
-      "title": "ロンドン中心部にバンクシー新作",
-      "url": "https://news.yahoo.co.jp/pickup/6605449?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-08T01:38:55.000Z",
-      "description": ""
-    },
-    {
-      "title": "ICC 制裁解除の交渉へ協議団設置",
-      "url": "https://news.yahoo.co.jp/pickup/6605439?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-07T23:52:52.000Z",
-      "description": ""
-    },
-    {
-      "title": "米誌「パワフルな女性」高市氏1位",
-      "url": "https://news.yahoo.co.jp/pickup/6605438?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-07T23:52:52.000Z",
-      "description": ""
-    },
-    {
-      "title": "ガザ豪雨 テント浸水など10万張り",
-      "url": "https://news.yahoo.co.jp/pickup/6605433?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-07T23:16:58.000Z",
-      "description": ""
-    },
-    {
-      "title": "米大統領 真珠湾攻撃「忘れない」",
-      "url": "https://news.yahoo.co.jp/pickup/6605436?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-07T23:08:01.000Z",
-      "description": ""
-    },
-    {
-      "title": "中国 反日教育ないと小池氏に反論",
-      "url": "https://news.yahoo.co.jp/pickup/6605411?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-07T12:49:22.000Z",
-      "description": ""
-    },
-    {
-      "title": "焼き肉など 円安で「国産シフト」",
-      "url": "https://news.yahoo.co.jp/pickup/6605401?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-07T11:12:22.000Z",
       "description": ""
     }
   ]
