@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T06:31:23.913Z",
+  "fetchedAt": "2026-12-10T10:14:14.623Z",
   "maProvider": "https://newsapi.org/",
   "ipoProvider": "https://newsapi.org/",
   "worldProvider": "Yahoo!ニュース RSS（国際＋経済トピックス・見出しフィルタ）",
@@ -17,11 +17,11 @@
       "maMarket": "jp"
     },
     {
-      "title": "skyinsar added to PyPI",
-      "url": "https://pypi.org/project/skyinsar/",
-      "source": "Pypi.org",
-      "publishedAt": "2026-12-08T06:30:45Z",
-      "description": "Orbit-derived acquisition geometry and direct HDF5 stack builder for CDSE openEO Sentinel-1 interferograms in MintPy",
+      "title": "Verizon’s latest acquisition adds momentum to US telecom consolidation",
+      "url": "https://www.techmonitor.ai/comment/verizon-latest-acquisition-us-telecom-consolidation/",
+      "source": "Techmonitor.ai",
+      "publishedAt": "2026-12-09T10:05:23Z",
+      "description": "The US telecom market is narrowing, with Verizon’s Fidium deal the latest sign that major carriers are buying their way to fibre dominance.",
       "maMarket": "us"
     },
     {
@@ -33,111 +33,126 @@
       "maMarket": "jp"
     },
     {
-      "title": "New York Times Clinches Deal to Acquire Letterboxd For $330 Million",
-      "url": "https://biztoc.com/x/009cd2ccbcfac43b",
+      "title": "After failed deal, UVG Bancshares seeks new acquisition partner for Houston’s first Vietnamese-owned bank - The Business Journals",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc25ubDdLLXlXdlBoVURuU08yeTdWdVpXczFTblhGOWRDMURySDdmT2NNcEEwNG9XRTdjRWZ2a1RKZ2d3dDdmMVB2OFRqX3lzUlNVdTd4YjRlQWNMRFBvY0QzZi1KdWRic0ZFX1FrRG9vT2R2X1VIZWNtX3hlMzlWZWp2UXdwbk1yLTBVNVpVN2Q2cTNQR2xGY01SclhVRlZieFJ4eEZkWF8?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jD50pb7H_DupI_Gyxg-7h-lTxeCWl-vWqWzgJweUcQd7PCQ0BNbbeZdQOVD_cb63PaunOdzBlOjgBd70e62wB11owF7ifV_",
+      "source": "Google News",
+      "publishedAt": "2026-12-09T10:00:00Z",
+      "description": "After failed deal, UVG Bancshares seeks new acquisition partner for Houston’s first Vietnamese-owned bank The Business Journals",
+      "maMarket": "us"
+    },
+    {
+      "title": "Stock Looks Stretched On Cash Flow Value",
+      "url": "https://biztoc.com/x/e2213bc55fd181cd",
       "source": "Biztoc.com",
-      "publishedAt": "2026-12-08T06:28:36Z",
-      "description": "The New York Times Company has entered into an agreement to acquire Letterboxd from Canadian private equity firm Tiny Ltd. in a $330 million cash deal expected to close in the first quarter of 2027. The site will be free to access with paid subscription optio…",
+      "publishedAt": "2026-12-09T09:46:10Z",
+      "description": "Manchester United has delivered strong share price gains over the past few years, and fresh takeover speculation has pushed the story back into the spotlight. With expectations now heavily influenced by potential deal values, the key issue is whether the curr…",
       "maMarket": "us"
     },
     {
-      "title": "Nvidia’s secret deal with Beijing kept critical tech out of America, Congress learns",
-      "url": "https://www.naturalnews.com/2026-12-08-nvidia-beijing-tech-america-congress.html",
-      "source": "Naturalnews.com",
-      "publishedAt": "2026-12-08T06:00:00Z",
-      "description": "Nvidia secretly agreed in 2020 to not relocate critical technology to the United States to secure China’s approval for its Mellanox acquisition. The hidden clause prevented Nvidia from onshoring key networking gear, which Chinese firms later used to work arou…",
-      "maMarket": "us"
-    },
-    {
-      "title": "Billion Dollar Boy’s AI Innovation Demystifies Influencer-Brand Matchmaking",
-      "url": "https://www.adweek.com/agencies/billion-dollar-boys-ai-innovation-demystifies-influencer-brand-matchmaking/",
-      "source": "Adweek",
-      "publishedAt": "2026-12-08T06:00:00Z",
-      "description": "The shop had its first acquisition, Creator Authority, as it grew gross profits 14% year-over-year.",
+      "title": "Samsung to buy Modexus Solutions for US$14.5bil in AI data centre push",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/09/samsung-to-buy-modexus-solutions-for-us-14-5bil-in-ai-data-centre-push-2",
+      "source": "Free Malaysia Today",
+      "publishedAt": "2026-12-09T09:25:40Z",
+      "description": "The acquisition is expected to expand Samsung’s global presence in AI data centre cooling, heating, ventilation and air conditioning solutions by leveraging Modexus’s extensive cooling technologies.",
       "maMarket": "us"
     }
   ],
   "ipo": [
     {
-      "title": "「WHIホールディングス」に新規上場の承認取消、今年3社目 - 不景気com",
-      "url": "https://www.fukeiki.com/2026/12/whi-hd-no-listing.html",
+      "title": "乳児頭蓋矯正器具「Berry」に新規上場の承認取消、今年4社目 - 不景気com",
+      "url": "https://www.fukeiki.com/2026/12/berry-no-listing.html",
       "source": "Fukeiki.com",
-      "publishedAt": "2026-12-07T05:58:51Z",
-      "description": "東京証券取引所は、12月15日付で東証プライム市場に新規上場を予定していた企業向...",
+      "publishedAt": "2026-12-09T07:36:33Z",
+      "description": "東京証券取引所は、12月18日付で東証グロース市場に新規上場を予定していた乳児用...",
       "ipoMarket": "jp"
     },
     {
-      "title": "Bullish Stock Rebounds Over 8% From 52-Week Low as Crypto Recovers and Investors Eye Equiniti Tokenization Bet",
-      "url": "https://www.ibtimes.com.au/bullish-shares-rebound-crypto-prices-recover-1879997",
-      "source": "Ibtimes.com.au",
-      "publishedAt": "2026-12-07T15:29:27Z",
-      "description": "Bullish shares rose 8.6% as Bitcoin recovered from last week's sell-off, but the crypto exchange operator remains well below its IPO price amid deal and market risks.",
+      "title": "Read All of ADWEEK’s OpenAI Coverage from 2026",
+      "url": "https://www.adweek.com/media/read-all-of-adweeks-openai-coverage-from-2026/",
+      "source": "Adweek",
+      "publishedAt": "2026-12-09T09:16:57Z",
+      "description": "ADWEEK's 2026 coverage of OpenAI's ad push, from the first pilot to Madison Avenue deals, executive hires and an IPO filing.",
       "ipoMarket": "us"
     },
     {
-      "title": "This Recent IPO Could Soar By 198%, According to Wall Street (Hint: It’s Not SpaceX or Anthropic)",
-      "url": "https://biztoc.com/x/16d13367e37a496d",
-      "source": "Biztoc.com",
-      "publishedAt": "2026-12-06T23:25:01Z",
-      "description": "This has been a busy year for IPOs. Although Space Exploration Technologies (NASDAQ:SPCX) and Anthropic (NASDAQ:ANT) have grabbed most of the attention, there have been other notable ones. For instance, Kailera Therapeutics (NASDAQ:KLRA) beat the record for t…",
+      "title": "OpenAI’s ‘leader in waiting’ Greg Brockman on going public: 2027 is ‘most likely’",
+      "url": "https://fortune.com/2026/12/08/openai-greg-brockman-leader-in-waiting-ipo-2027-most-likely-simple-business/",
+      "source": "Fortune",
+      "publishedAt": "2026-12-09T00:33:32Z",
+      "description": "The frontier lab’s cofounder called it a “very simple business” as he addressed its financials and said he talks with Sam Altman six times a day.",
+      "ipoMarket": "us"
+    },
+    {
+      "title": "Anthropic gobbles up even more NYC office space fresh off its blockbuster IPO",
+      "url": "https://nypost.com/2026/12/08/real-estate/anthropic-leases-up-even-more-nyc-office-space/",
+      "source": "New York Post",
+      "publishedAt": "2026-12-08T18:40:27Z",
+      "description": "The newly public AI titan adds 40,000 square feet facing the tower it took over this summer.",
       "ipoMarket": "us"
     }
   ],
   "world": [
     {
-      "title": "米中接近 強まる台湾の「疑米論」",
-      "url": "https://news.yahoo.co.jp/pickup/6605568?source=rss",
+      "title": "北 10日も2発以上ミサイル発射か",
+      "url": "https://news.yahoo.co.jp/pickup/6605749?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-09T05:42:40.000Z",
+      "publishedAt": "2026-12-10T10:06:47.000Z",
       "description": ""
     },
     {
-      "title": "北海道のミサイル配備巡り露抗議",
-      "url": "https://news.yahoo.co.jp/pickup/6605576?source=rss",
+      "title": "デジタルユーロ導入へEU政治合意",
+      "url": "https://news.yahoo.co.jp/pickup/6605728?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-09T03:25:46.000Z",
+      "publishedAt": "2026-12-10T08:02:13.000Z",
       "description": ""
     },
     {
-      "title": "フーシ派 サウジ高層ビルに攻撃か",
-      "url": "https://news.yahoo.co.jp/pickup/6605556?source=rss",
+      "title": "イスラエル新政権発足秒読み 焦点",
+      "url": "https://news.yahoo.co.jp/pickup/6605701?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-09T02:07:41.000Z",
+      "publishedAt": "2026-12-10T04:41:49.000Z",
       "description": ""
     },
     {
-      "title": "イランGDP 1年で25%減ると米試算",
-      "url": "https://news.yahoo.co.jp/pickup/6605554?source=rss",
+      "title": "ウ大統領は恩知らずな発言 米長官",
+      "url": "https://news.yahoo.co.jp/pickup/6605695?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-09T01:24:13.000Z",
+      "publishedAt": "2026-12-10T03:17:21.000Z",
       "description": ""
     },
     {
-      "title": "露拘束の記者の不服申し立て 棄却",
-      "url": "https://news.yahoo.co.jp/pickup/6605533?source=rss",
+      "title": "巨額汚職で異例の死刑執行 中国",
+      "url": "https://news.yahoo.co.jp/pickup/6605684?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-08T21:38:21.000Z",
+      "publishedAt": "2026-12-10T02:32:05.000Z",
       "description": ""
     },
     {
-      "title": "ニパウイルス疑い2人死亡 インド",
-      "url": "https://news.yahoo.co.jp/pickup/6605527?source=rss",
+      "title": "ダイアナ元妃ドレス11億円 米競売",
+      "url": "https://news.yahoo.co.jp/pickup/6605660?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-08T14:40:38.000Z",
+      "publishedAt": "2026-12-09T23:09:28.000Z",
       "description": ""
     },
     {
-      "title": "ドイツに「極右の州首相」誕生",
-      "url": "https://news.yahoo.co.jp/pickup/6605515?source=rss",
+      "title": "露拘束記者 パパは元気だと伝えて",
+      "url": "https://news.yahoo.co.jp/pickup/6605659?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-08T12:38:10.000Z",
+      "publishedAt": "2026-12-09T22:47:18.000Z",
       "description": ""
     },
     {
-      "title": "NY中国系移民殺害の罪で少年起訴",
-      "url": "https://news.yahoo.co.jp/pickup/6605459?source=rss",
+      "title": "米FRBが0.25%利上げ 今年2回目",
+      "url": "https://news.yahoo.co.jp/pickup/6605653?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-08T02:47:28.000Z",
+      "publishedAt": "2026-12-09T21:11:34.000Z",
+      "description": ""
+    },
+    {
+      "title": "道新記者 3/13まで勾留延長決定",
+      "url": "https://news.yahoo.co.jp/pickup/6605651?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-09T15:41:51.000Z",
       "description": ""
     }
   ]
