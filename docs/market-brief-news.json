@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T11:45:08.174Z",
+  "fetchedAt": "2026-12-13T09:29:21.723Z",
   "maProvider": "https://newsapi.org/",
   "ipoProvider": "https://newsapi.org/",
   "worldProvider": "Yahoo!ニュース RSS（国際＋経済トピックス・見出しフィルタ）",
@@ -17,35 +17,35 @@
       "maMarket": "jp"
     },
     {
-      "title": "Stock Futures Fall As AI Spending Concerns Rattle Markets — PANW, ORCL, GME, RBLX In Focus",
-      "url": "https://biztoc.com/x/9f679c63bf7a0808",
+      "title": "RBI's draft NBFC ownership rules: What they mean for investors and trusts",
+      "url": "https://www.business-standard.com/industry/news/rbi-s-draft-nbfc-ownership-rules-what-they-mean-for-investors-and-trusts-126121200454_1.html",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-12T08:56:52Z",
+      "description": "The RBI's proposed NBFC ownership rules seek continued scrutiny of major shareholders, beneficial owners and trustees, with implications for acquisitions, corporate governance and business succession",
+      "maMarket": "us"
+    },
+    {
+      "title": "Planning With 600 Million New Shares?",
+      "url": "https://biztoc.com/x/fecd1ddb3deaf207",
       "source": "Biztoc.com",
-      "publishedAt": "2026-12-11T11:25:47Z",
-      "description": "GameStop plunged nearly 14% after the company filed to sell up to 600 million additional shares as it weighs its proposed acquisition of eBay - Roblox gained more than 2% after bullish analyst calls. - Palo Alto Networks CEO Nikesh Arora said AI-driven cybera…",
+      "publishedAt": "2026-12-12T07:57:22Z",
+      "description": "GameStop (NYSE:GME) has filed to issue up to 600 million new shares to investors. - The retailer plans to use the proceeds to fund the cash portion of a proposed acquisition of eBay. - The prospective equity raise would significantly enlarge GameStop's share …",
       "maMarket": "us"
     },
     {
-      "title": "‘Sent Me a Nice Text’ — Tom Pelissero Reveals the 2 NFL Coaches Who Offered Him Advice After Surprise ESPN Firing",
-      "url": "https://www.profootballnetwork.com/tom-pelissero-2-nfl-coaches-advice-espn/",
-      "source": "Pro Football Network",
-      "publishedAt": "2026-12-11T11:01:07Z",
-      "description": "NFL insider Tom Pelissero was one of the most high-profile figures let go during ESPN’s restructuring in July. Pelissero, who was a longtime NFL Network employee, had moved to ESPN as part of the network’s acquisition of the channel.",
+      "title": "Lego owner set to take over UK theme park giant",
+      "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo",
+      "source": "BBC News",
+      "publishedAt": "2026-12-12T07:25:38Z",
+      "description": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
       "maMarket": "us"
     },
     {
-      "title": "Wall Street was shocked by the implosion of the SpaceX-Tesla merger — but securities lawyers weren’t",
-      "url": "https://nypost.com/2026/12/11/business/wall-street-shocked-spacex-tesla-merger-implosion-but-securities-lawyers-werent/",
-      "source": "New York Post",
-      "publishedAt": "2026-12-11T11:00:00Z",
-      "description": "The legal eagles who advise corporate titans on board machinations saw this one coming a mile away.",
-      "maMarket": "us"
-    },
-    {
-      "title": "New WRC team hires ERC champion as manager",
-      "url": "https://www.motorsport.com/wrc/news/new-wrc-team-hires-champion-driver-as-manager/10882178/",
-      "source": "Motorsport.com",
-      "publishedAt": "2026-12-11T10:58:21Z",
-      "description": "New World Rally Championship constructor Project Rally One has added further experience to its squad by hiring former driver Simon Jean-Joseph as its new team manager.The acquisition of the two-time European rally champion and former WRC driver has been descr…",
+      "title": "Microsoft buyout to 60,000 employees: Speaking onstage at an event in San Francisco, Microsoft’s executive vice president of Copilot Jacob Andreou, sends a 'culture message' to company's employees",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-buyout-to-60000-employees-speaking-onstage-at-an-event-in-san-francisco-microsofts-executive-vice-president-of-copilot-jacob-andreou-sends-a-culture-message-to-companys-employees/articleshow/136673466.cms",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-12T05:42:35Z",
+      "description": "Microsoft Copilot chief Jacob Andreou said building the assistant requires employees to commit fully, adding that staff who do not want that pace can choose to leave through the company’s buyout programme. The October offer included 60,000 employees, includin…",
       "maMarket": "us"
     }
   ],
@@ -59,93 +59,100 @@
       "ipoMarket": "jp"
     },
     {
+      "title": "From record IPO to Nasdaq 100: Anthropic to join tech heavy index on December 21",
+      "url": "https://timesofindia.indiatimes.com/business/international-business/from-record-ipo-to-nasdaq-100-anthropic-to-join-tech-heavy-index-on-december-21/articleshow/136675546.cms",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-12T08:07:03Z",
+      "description": "Anthropic’s December 21 addition to the Nasdaq 100 places it alongside General Motors, Hilton Worldwide, Kimberly-Clark and Medline. The change may lead funds tracking the index to buy shares, increasing trading around inclusion. Anthropic debuted November 19…",
+      "ipoMarket": "us"
+    },
+    {
+      "title": "Plaid Targets IPO as Soon as Early 2027 at $15 Billion-Plus Valuation",
+      "url": "https://biztoc.com/x/3c28c45070f940be",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-11T12:39:38Z",
+      "description": "Plaid’s getting ready to go public. The FinTech is aiming for an initial public offering as soon as early 2027, The Wall Street Journal reported Thursday (Dec. 10). It could seek a valuation of around $15 billion or more. That’s above its 2021 peak of more th…",
+      "ipoMarket": "us"
+    },
+    {
+      "title": "Plaid Targets IPO as Soon as Early 2027 at $15 Billion-Plus Valuation",
+      "url": "https://www.pymnts.com/news/investment-tracker/ipo/2026/plaid-targets-ipo-as-soon-as-early-2027-at-15-billion-plus-valuation/",
+      "source": "pymnts.com",
+      "publishedAt": "2026-12-11T11:54:54Z",
+      "description": "Plaid’s getting ready to go public. The FinTech is aiming for an initial public offering as soon as early 2027, The Wall Street Journal reported Thursday (Dec. 10). It could seek a valuation of around $15 billion or more. That’s above its 2021 peak of more th…",
+      "ipoMarket": "us"
+    },
+    {
       "title": "DeepSeek IPO: AI pioneer eyes $250 billion valuation, likely to file papers by Feb 2027",
       "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/deepseek-ipo-ai-pioneer-eyes-250-billion-valuation-likely-to-file-papers-by-feb-2027/ipo-ready/slideshow/136652338.cms",
       "source": "Economictimes.com",
       "publishedAt": "2026-12-11T10:48:20Z",
       "description": "Chinese AI trailblazer DeepSeek is eyeing a valuation of $250 billion through its initial public offering, according to a report by Reuters. The report stated that the company is likely to file documents for its Shanghai debut by early February next year. ​IP…",
       "ipoMarket": "us"
-    },
-    {
-      "title": "DeepSeek's big IPO bet: Chinese AI startup targets $250 billion valuation by next year",
-      "url": "https://timesofindia.indiatimes.com/business/international-business/deepseeks-big-ipo-bet-chinese-ai-startup-targets-250-billion-valuation-by-next-year/articleshow/136644411.cms",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-11T06:34:43Z",
-      "description": "DeepSeek is gearing up for an initial public offering in Shanghai, potentially reaching a staggering valuation of $250 billion. The tech startup intends to file its IPO application by February 6 this year, reflecting skyrocketing investor enthusiasm, even ami…",
-      "ipoMarket": "us"
-    },
-    {
-      "title": "Relative Value in IPO Pricing: ICR Capital President & Chairman Don Duffy, Live from Nasdaq",
-      "url": "https://biztoc.com/x/c4a0c361b72809a9",
-      "source": "Biztoc.com",
-      "publishedAt": "2026-12-10T22:49:13Z",
-      "description": "IPO Edge hosted a fireside chat at Nasdaq MarketSite on Dec. 8 with Don Duffy, President and Chairman of the Board at ICR Capital. The in-person interview was joined by Editor-in-Chief John Jannarone and they discussed why companies must offer investors attra…",
-      "ipoMarket": "us"
-    },
-    {
-      "title": "OpenAI is hiring for its IPO team. The pay: $325,000.",
-      "url": "https://www.businessinsider.com/openai-hires-investor-relations-staff-ahead-of-ipo-2026-12",
-      "source": "Business Insider",
-      "publishedAt": "2026-12-10T19:23:11Z",
-      "description": "OpenAI is hiring investor relations staff under CFO Sarah Friar and team head Jane Penner as it readies for an IPO expected in 2027.",
-      "ipoMarket": "us"
     }
   ],
   "world": [
     {
-      "title": "セルビアの工場で爆発 600人負傷",
-      "url": "https://news.yahoo.co.jp/pickup/6605990?source=rss",
+      "title": "NYで中国系移民死亡 全米で抗議",
+      "url": "https://news.yahoo.co.jp/pickup/6606095?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-12T09:50:35.000Z",
+      "publishedAt": "2026-12-13T08:08:59.000Z",
       "description": ""
     },
     {
-      "title": "コンゴのエボラ感染者1.3万人超",
-      "url": "https://news.yahoo.co.jp/pickup/6605981?source=rss",
+      "title": "米副大統領 グローバリズムは終焉",
+      "url": "https://news.yahoo.co.jp/pickup/6606092?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-12T08:21:56.000Z",
+      "publishedAt": "2026-12-13T07:37:19.000Z",
       "description": ""
     },
     {
-      "title": "キーウ車爆発 ウ軍将官ら4人死亡",
-      "url": "https://news.yahoo.co.jp/pickup/6605937?source=rss",
+      "title": "露大統領 オンラインでG20参加へ",
+      "url": "https://news.yahoo.co.jp/pickup/6606090?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-12T02:15:39.000Z",
+      "publishedAt": "2026-12-13T07:24:05.000Z",
       "description": ""
     },
     {
-      "title": "北斎版画が4.7億円で落札 パリ",
-      "url": "https://news.yahoo.co.jp/pickup/6605935?source=rss",
+      "title": "南京事件式典 演説で日本批判が増",
+      "url": "https://news.yahoo.co.jp/pickup/6606087?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-12T01:17:22.000Z",
+      "publishedAt": "2026-12-13T06:44:49.000Z",
       "description": ""
     },
     {
-      "title": "米露首脳 年末年始のウ停戦で一致",
-      "url": "https://news.yahoo.co.jp/pickup/6605920?source=rss",
+      "title": "米中間選挙 下院の全議席が確定",
+      "url": "https://news.yahoo.co.jp/pickup/6606069?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11T23:09:30.000Z",
+      "publishedAt": "2026-12-13T03:54:57.000Z",
       "description": ""
     },
     {
-      "title": "パンチくん死ぬ 世界各国で速報",
-      "url": "https://news.yahoo.co.jp/pickup/6605903?source=rss",
+      "title": "トランプ氏 ウ大統領に訪露要求か",
+      "url": "https://news.yahoo.co.jp/pickup/6606057?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11T13:48:25.000Z",
+      "publishedAt": "2026-12-13T01:35:45.000Z",
       "description": ""
     },
     {
-      "title": "イスラエルに新政権 中東への影響",
-      "url": "https://news.yahoo.co.jp/pickup/6605860?source=rss",
+      "title": "イスラエル 新政権へ大規模デモ",
+      "url": "https://news.yahoo.co.jp/pickup/6606054?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11T07:56:48.000Z",
+      "publishedAt": "2026-12-13T00:59:10.000Z",
       "description": ""
     },
     {
-      "title": "イラク政府「GTA6」の販売を禁止",
-      "url": "https://news.yahoo.co.jp/pickup/6605844?source=rss",
+      "title": "北朝鮮 日本のミサイル配備に警告",
+      "url": "https://news.yahoo.co.jp/pickup/6606039?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-11T06:17:26.000Z",
+      "publishedAt": "2026-12-12T22:48:18.000Z",
+      "description": ""
+    },
+    {
+      "title": "米国産ジャガイモ病害 別型が発生",
+      "url": "https://news.yahoo.co.jp/pickup/6606011?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-12T12:43:30.000Z",
       "description": ""
     }
   ]
