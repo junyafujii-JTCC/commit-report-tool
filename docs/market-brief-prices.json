@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-13T09:29:21.906Z",
+  "fetchedAt": "2026-12-14T09:53:55.058Z",
   "baseDateRequested": "2026-01-01",
-  "rangeTo": "2026-12-12",
+  "rangeTo": "2026-12-13",
   "closeLatestNote": "終値の最新日は東京カレンダーの前日まで（当日バーは含めず、前営業日の終値が最新）",
   "indexBaseValue": 100,
   "sources": {
