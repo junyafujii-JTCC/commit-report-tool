@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T15:57:06.457Z",
+  "fetchedAt": "2026-12-16T09:43:32.594Z",
   "maProvider": "https://newsapi.org/",
   "ipoProvider": "https://newsapi.org/",
   "worldProvider": "Yahoo!ニュース RSS（国際＋経済トピックス・見出しフィルタ）",
@@ -9,35 +9,35 @@
   ],
   "ma": [
     {
-      "title": "Angels Remake Front Office Ahead of Stan Kroenke Takeover",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_f05f1e9d-fcbc-4af1-8679-c353a0bff906",
-      "source": "Yahoo Entertainment",
-      "publishedAt": "2026-12-14T15:49:14Z",
-      "description": "Several organizational moves precede an expected sale closing in January.",
+      "title": "AstraZeneca to buy US obesity drug maker for over $10bn",
+      "url": "https://punchng.com/astrazeneca-to-buy-us-obesity-drug-maker-for-over-10bn/",
+      "source": "The Punch",
+      "publishedAt": "2026-12-15T09:39:08Z",
+      "description": "AstraZeneca agrees to buy US biotech Rhythm for about $10.1bn in cash, adding rare obesity treatments to its portfolio, with up to $1.1bn more possible. Read More: https://punchng.com/astrazeneca-to-buy-us-obesity-drug-maker-for-over-10bn/",
       "maMarket": "us"
     },
     {
-      "title": "'Most Christians want peace with Israel': Lebanese Christian speaks out",
-      "url": "https://www.israelnationalnews.com/flashes/700376",
-      "source": "Israelnationalnews.com",
-      "publishedAt": "2026-12-14T15:38:21Z",
-      "description": "A Lebanese Christian appeals to Israel to confront Hezbollah, expressing fears of a renewed takeover and calling for peace between the countries.",
+      "title": "'Formal takeover': Prashant Kishor targets JD(U) over Sanjay Jha's elevation; gives advice to Bihar Congress",
+      "url": "https://timesofindia.indiatimes.com/india/formal-takeover-prashant-kishor-targets-jdu-over-sanjay-jhas-elevation-gives-advice-to-bihar-congress/articleshow/136753123.cms",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-15T09:37:05Z",
+      "description": "Prashant Kishor alleged Jha’s appointment as JD(U) president completed the party’s takeover by the BJP. He said Amit Shah long influenced JD(U), calling it a BJP subsidiary after Jha’s appointment. Kishor said Jan Suraaj aligned with Bihar’s interests and que…",
       "maMarket": "us"
     },
     {
-      "title": "'Project Vellum': Inside Meta's effort to train AI on millions of books — without paying the authors",
-      "url": "https://biztoc.com/x/39abbb11bcab1010",
+      "title": "South Korea’s central bank buys 350 kg of gold, raising reserves to 104.75 tonnes in the first increase since 2013",
+      "url": "https://www.livemint.com/money/personal-finance/south-korea-s-central-bank-buys-350-kg-of-gold-raising-reserves-to-104-75-tonnes-in-the-first-increase-since-2013-11797323634693.html",
+      "source": "Livemint",
+      "publishedAt": "2026-12-15T08:50:54Z",
+      "description": "South Korea’s central bank has purchased 350 kg of domestically produced gold, raising its reserves to 104.75 tonnes. The acquisition marks the Bank of Korea’s first increase in gold holdings since 2013 amid growing global central bank demand.",
+      "maMarket": "us"
+    },
+    {
+      "title": "AstraZeneca agrees to buy Rhythm for $11.2B",
+      "url": "https://biztoc.com/x/09700e0d4d9f6d0d",
       "source": "Biztoc.com",
-      "publishedAt": "2026-12-14T15:37:22Z",
-      "description": "Mark Zuckerberg Finn Gomez/Getty Images POLITICO's new investigation details Meta's \"Project Vellum,\" industrial-scale purchases of books to scan for AI training. Meta laid out an aggressive strategy to acquire and scan up to 20 million books within months, p…",
-      "maMarket": "us"
-    },
-    {
-      "title": "Kistos Completes Acquisition of 30 Percent Abbey-Baker Gas Stake",
-      "url": "https://www.rigzone.com/news/kistos_completes_acquisition_of_30_percent_abbeybaker_gas_stake-14-dec-2026-185309-article/",
-      "source": "Rigzone",
-      "publishedAt": "2026-12-14T15:28:42Z",
-      "description": "'Coming soon after we completed the increase in our interests across the Balder Area in Norway, this is another value-accretive acquisition that will support low-cost production growth for the Group into the 2030s'.",
+      "publishedAt": "2026-12-15T08:10:16Z",
+      "description": "AstraZeneca PLC revealed on Tuesday that it reached an agreement to acquire US-based obesity drugmaker Rhythm ​Pharmaceuticals Inc. for up to $11.2 billion.The company said it will buy all of Rhythm's...",
       "maMarket": "us"
     }
   ],
@@ -49,6 +49,14 @@
       "publishedAt": "2026-12-09T07:36:33Z",
       "description": "東京証券取引所は、12月18日付で東証グロース市場に新規上場を予定していた乳児用...",
       "ipoMarket": "jp"
+    },
+    {
+      "title": "Virtusa taps Kotak to lead India IPO at potential $7 billion valuation",
+      "url": "https://www.livemint.com/companies/news/virtusa-picks-kotak-to-lead-india-ipo-7-billion-valuation-11797316876932.html",
+      "source": "Livemint",
+      "publishedAt": "2026-12-15T08:17:11Z",
+      "description": "The Massachusetts-based IT services firm, which has about 47,000 employees worldwide, is preparing for a 2027 listing as it weighs the jurisdiction for its holding company.",
+      "ipoMarket": "us"
     },
     {
       "title": "SpaceX Stock Climbs Back Above IPO Price After Tesla Merger Collapse And $100 Billion Lock-Up Expiry Shock",
@@ -73,36 +81,56 @@
       "publishedAt": "2026-12-14T12:15:41Z",
       "description": "Investing.com - Twenty-two buy ratings and zero sell recommendations greeted Anthropic on Monday as IPO underwriters ended their quiet period and flooded the AI maker with bullish initiations. Morgan Stanley led the pack, naming ANT its top pick with an Overw…",
       "ipoMarket": "us"
-    },
-    {
-      "title": "Anthropic draws bullish Wall Street ratings after IPO",
-      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/14/wall-street-bullish-on-anthropic-as-analysts-initiate-coverage-after-ipo",
-      "source": "Free Malaysia Today",
-      "publishedAt": "2026-12-14T10:05:25Z",
-      "description": "IPO underwriters Morgan Stanley, Jefferies, Barclays and TD Cowen started coverage with 'buy'- equivalent ratings.",
-      "ipoMarket": "us"
     }
   ],
   "world": [
     {
-      "title": "G20初日 異例の「フルオープン」",
-      "url": "https://news.yahoo.co.jp/pickup/6606382?source=rss",
+      "title": "G20宣言「気候変動」に言及なし",
+      "url": "https://news.yahoo.co.jp/pickup/6606458?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-15T14:29:17.000Z",
+      "publishedAt": "2026-12-16T07:57:50.000Z",
       "description": ""
     },
     {
-      "title": "露とウ最大規模の捕虜交換へ 報道",
-      "url": "https://news.yahoo.co.jp/pickup/6606381?source=rss",
+      "title": "米大統領 台湾巡り習氏に理解示す",
+      "url": "https://news.yahoo.co.jp/pickup/6606439?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-15T14:18:45.000Z",
+      "publishedAt": "2026-12-16T05:12:40.000Z",
       "description": ""
     },
     {
-      "title": "国連事務総長 紛争の増加に警鐘",
-      "url": "https://news.yahoo.co.jp/pickup/6606374?source=rss",
+      "title": "G20 米大統領の歓待で日中に差は",
+      "url": "https://news.yahoo.co.jp/pickup/6606435?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-15T13:29:04.000Z",
+      "publishedAt": "2026-12-16T04:47:29.000Z",
+      "description": ""
+    },
+    {
+      "title": "米中会談「貿易戦争」巡り議論か",
+      "url": "https://news.yahoo.co.jp/pickup/6606434?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-16T04:40:28.000Z",
+      "description": ""
+    },
+    {
+      "title": "ウ大統領 戦争終結するなら退任も",
+      "url": "https://news.yahoo.co.jp/pickup/6606427?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-16T03:06:35.000Z",
+      "description": ""
+    },
+    {
+      "title": "G20閉幕 トランプ氏「成功」も溝",
+      "url": "https://news.yahoo.co.jp/pickup/6606403?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-15T23:47:57.000Z",
+      "description": ""
+    },
+    {
+      "title": "露とウ捕虜交換 初日各500人解放",
+      "url": "https://news.yahoo.co.jp/pickup/6606390?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-15T21:39:31.000Z",
       "description": ""
     },
     {
@@ -110,34 +138,6 @@
       "url": "https://news.yahoo.co.jp/pickup/6606373?source=rss",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-15T13:20:39.000Z",
-      "description": ""
-    },
-    {
-      "title": "「トランプ色」のG20 議論の焦点",
-      "url": "https://news.yahoo.co.jp/pickup/6606360?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-15T11:52:18.000Z",
-      "description": ""
-    },
-    {
-      "title": "NYの中国人殺害 被告が無罪主張",
-      "url": "https://news.yahoo.co.jp/pickup/6606330?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-15T07:19:58.000Z",
-      "description": ""
-    },
-    {
-      "title": "中国の地震「建物が一瞬で倒壊」",
-      "url": "https://news.yahoo.co.jp/pickup/6606318?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-15T04:51:26.000Z",
-      "description": ""
-    },
-    {
-      "title": "高市首相が習主席と握手 G20",
-      "url": "https://news.yahoo.co.jp/pickup/6606286?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-15T00:00:48.000Z",
       "description": ""
     }
   ]
