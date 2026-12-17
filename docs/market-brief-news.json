@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T09:43:32.594Z",
+  "fetchedAt": "2026-12-17T02:06:36.632Z",
   "maProvider": "https://newsapi.org/",
   "ipoProvider": "https://newsapi.org/",
   "worldProvider": "Yahoo!ニュース RSS（国際＋経済トピックス・見出しフィルタ）",
@@ -9,81 +9,108 @@
   ],
   "ma": [
     {
-      "title": "AstraZeneca to buy US obesity drug maker for over $10bn",
-      "url": "https://punchng.com/astrazeneca-to-buy-us-obesity-drug-maker-for-over-10bn/",
-      "source": "The Punch",
-      "publishedAt": "2026-12-15T09:39:08Z",
-      "description": "AstraZeneca agrees to buy US biotech Rhythm for about $10.1bn in cash, adding rare obesity treatments to its portfolio, with up to $1.1bn more possible. Read More: https://punchng.com/astrazeneca-to-buy-us-obesity-drug-maker-for-over-10bn/",
+      "title": "49ers fans drive up Chargers ticket prices by $200 ahead of ‘Levi's South' takeover",
+      "url": "https://www.sfchronicle.com/sports/49ers/article/49ers-fans-spike-chargers-ticket-prices-200-22583005.php",
+      "source": "San Francisco Chronicle",
+      "publishedAt": "2026-12-16T01:55:57Z",
+      "description": "San Francisco 49ers fans are expected to flood SoFi Stadium for Thursday night's game against the Los Angeles Chargers, with the get-in price $200 above average for this year.",
       "maMarket": "us"
     },
     {
-      "title": "'Formal takeover': Prashant Kishor targets JD(U) over Sanjay Jha's elevation; gives advice to Bihar Congress",
-      "url": "https://timesofindia.indiatimes.com/india/formal-takeover-prashant-kishor-targets-jdu-over-sanjay-jhas-elevation-gives-advice-to-bihar-congress/articleshow/136753123.cms",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-15T09:37:05Z",
-      "description": "Prashant Kishor alleged Jha’s appointment as JD(U) president completed the party’s takeover by the BJP. He said Amit Shah long influenced JD(U), calling it a BJP subsidiary after Jha’s appointment. Kishor said Jan Suraaj aligned with Bihar’s interests and que…",
+      "title": "First-Year Digital Marketing Agency Benchmarks: The Reality of 2026 — Ritner Digital",
+      "url": "https://www.ritnerdigital.com/blog/what-does-a-successful-first-year-digital-marketing-agency-actually-look-like-i-had-over-a-million-google-impressions-and-one-client-for-most-of-2026",
+      "source": "Ritnerdigital.com",
+      "publishedAt": "2026-12-16T01:37:36Z",
+      "description": "What does a successful first-year marketing agency look like? Compare real 2026 agency results, SEO performance, client acquisition and revenue challenges.",
       "maMarket": "us"
     },
     {
-      "title": "South Korea’s central bank buys 350 kg of gold, raising reserves to 104.75 tonnes in the first increase since 2013",
-      "url": "https://www.livemint.com/money/personal-finance/south-korea-s-central-bank-buys-350-kg-of-gold-raising-reserves-to-104-75-tonnes-in-the-first-increase-since-2013-11797323634693.html",
-      "source": "Livemint",
-      "publishedAt": "2026-12-15T08:50:54Z",
-      "description": "South Korea’s central bank has purchased 350 kg of domestically produced gold, raising its reserves to 104.75 tonnes. The acquisition marks the Bank of Korea’s first increase in gold holdings since 2013 amid growing global central bank demand.",
+      "title": "Asia Metal Industries invests NT$200 million in Thailand land, factory to serve CCL customers",
+      "url": "https://www.digitimes.com/news/a20261216PD200/asia-ccl-pcb-investment-bangkok.html",
+      "source": "Digitimes",
+      "publishedAt": "2026-12-16T01:37:02Z",
+      "description": "Asia Metal Industries (AMI), a manufacturer of upstream impregnation equipment for copper-clad laminate (CCL), has approved an investment of no more than NT$200 million (approx. US$6.04 million) to acquire land and factory facilities in Thailand's Chonburi In…",
       "maMarket": "us"
     },
     {
-      "title": "AstraZeneca agrees to buy Rhythm for $11.2B",
-      "url": "https://biztoc.com/x/09700e0d4d9f6d0d",
-      "source": "Biztoc.com",
-      "publishedAt": "2026-12-15T08:10:16Z",
-      "description": "AstraZeneca PLC revealed on Tuesday that it reached an agreement to acquire US-based obesity drugmaker Rhythm ​Pharmaceuticals Inc. for up to $11.2 billion.The company said it will buy all of Rhythm's...",
+      "title": "Thanks to the 49ers visiting SoFi Stadium, it's a lot more expensive to attend a Charges game",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thanks-to-the-49ers-visiting-sofi-stadium-its-a-lot-more-expensive-to-attend-a-charges-game",
+      "source": "NBCSports.com",
+      "publishedAt": "2026-12-16T00:52:18Z",
+      "description": "The Rams avoided the annual takeover of SoFi Stadium by 49ers fans, thanks to the Rams' ability to export the game to Australia.",
       "maMarket": "us"
     }
   ],
   "ipo": [
     {
-      "title": "乳児頭蓋矯正器具「Berry」に新規上場の承認取消、今年4社目 - 不景気com",
-      "url": "https://www.fukeiki.com/2026/12/berry-no-listing.html",
-      "source": "Fukeiki.com",
-      "publishedAt": "2026-12-09T07:36:33Z",
-      "description": "東京証券取引所は、12月18日付で東証グロース市場に新規上場を予定していた乳児用...",
-      "ipoMarket": "jp"
-    },
-    {
-      "title": "Virtusa taps Kotak to lead India IPO at potential $7 billion valuation",
-      "url": "https://www.livemint.com/companies/news/virtusa-picks-kotak-to-lead-india-ipo-7-billion-valuation-11797316876932.html",
-      "source": "Livemint",
-      "publishedAt": "2026-12-15T08:17:11Z",
-      "description": "The Massachusetts-based IT services firm, which has about 47,000 employees worldwide, is preparing for a 2027 listing as it weighs the jurisdiction for its holding company.",
+      "title": "Anthropic Just Had the Biggest IPO in History, Yet Its 43-Year-Old CEO Says He Doesn’t ‘Know How’ AI Works",
+      "url": "https://www.entrepreneur.com/business-news/anthropic-just-had-the-biggest-ipo-in-history-yet-its-43-year-old-ceo-says-he-doesnt-know-how-ai-works",
+      "source": "Entrepreneur",
+      "publishedAt": "2026-12-15T17:12:09Z",
+      "description": "Anthropic just went public in the biggest IPO in history. Yet Dario Amodei, its 43-year-old CEO, admits to not knowing how AI works.",
       "ipoMarket": "us"
     },
     {
-      "title": "SpaceX Stock Climbs Back Above IPO Price After Tesla Merger Collapse And $100 Billion Lock-Up Expiry Shock",
-      "url": "https://www.ibtimes.com.au/spacex-shares-rise-after-tesla-merger-talks-end-1880477",
+      "title": "Anthropic Stock Climbs As First IPO Lock-Up Period Expires",
+      "url": "https://www.investors.com/news/technology/anthropic-stock-ipo-lock-up-expiration/",
+      "source": "Investor's Business Daily",
+      "publishedAt": "2026-12-15T15:12:02Z",
+      "description": "Anthropic stock rose amid the expiration of its first lock-up period following its initial public offering in November.",
+      "ipoMarket": "us"
+    },
+    {
+      "title": "Veradermics Stock Jumps 12% With No News As Hair-Loss Drug Maker Extends Stunning Rally 750% Above IPO Price",
+      "url": "https://www.ibtimes.com.au/veradermics-shares-jump-hair-loss-drug-rally-1880541",
       "source": "Ibtimes.com.au",
-      "publishedAt": "2026-12-14T15:16:33Z",
-      "description": "SpaceX shares rose 1.83% in early trading, recovering above their IPO price as investors assessed the end of Tesla merger talks and the expiry of major lock-up restrictions.",
+      "publishedAt": "2026-12-15T14:55:19Z",
+      "description": "Veradermics shares rose more than 12% in early trading, extending a major rally driven by optimism over its experimental hair-loss treatment and bullish analyst coverage.",
       "ipoMarket": "us"
     },
     {
-      "title": "Anthropic stock falls ahead of lockup release as OpenAI closes the gap - Yahoo Finance",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiygFBVV95cUxPMzU0MTB2bDJOS3RBb0ljb0FYYnRYMjRkRnpYUUdJX2NEVjl0d3VSUTNNN3A2SzF5S2Z0QzBRUmJPRERzdlVXOWlTZldJX0Vwd2VwOEF4eGRKT1BfS0xkUkpmZVVyU0hiTnp3TWlWazl6ckhKdmc3XzJzNlQybU9lZzZka3cxOGtEbGd6ZWp0cUFIQVdCMnNYTFJxRFl0dUZLTjY2OFhKZVBGdFc5TTFEd091WkpSTXJxV2tkOGV5LUtFX0QtZVJwdmpR?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDvcgR5UpDh9bJny5qF5Ca-8JzgLGO_S33gxg2hZ4oIl5S_kOAWI4SlcrbrF6wqH5NNm1uxh32ekvlXPn_T2TFzZ-dYuAHw",
-      "source": "Google News",
-      "publishedAt": "2026-12-14T13:04:00Z",
-      "description": "<ol><li>Anthropic stock falls ahead of lockup release as OpenAI closes the gap Yahoo Finance </li><li>Wall Street bullish on Anthropic as analysts initiate coverage after IPO Reuters </li><li>Anthropic Scores Fresh Wave of Buy Ratings as Research Curbs En…",
-      "ipoMarket": "us"
-    },
-    {
-      "title": "Wall Street goes all-in on Anthropic as IPO quiet period ends",
-      "url": "https://biztoc.com/x/4f32e9088dce2cd8",
-      "source": "Biztoc.com",
-      "publishedAt": "2026-12-14T12:15:41Z",
-      "description": "Investing.com - Twenty-two buy ratings and zero sell recommendations greeted Anthropic on Monday as IPO underwriters ended their quiet period and flooded the AI maker with bullish initiations. Morgan Stanley led the pack, naming ANT its top pick with an Overw…",
+      "title": "Yatra Finally Has a Buyer, but at Well Below Its IPO Price",
+      "url": "https://skift.com/2026/12/15/yatra-finally-has-a-buyer-but-at-well-below-its-ipo-price/",
+      "source": "Skift",
+      "publishedAt": "2026-12-15T10:29:17Z",
+      "description": "The deal ends seven years of false starts, from a collapsed Ebix merger to an Ixigo stake report Yatra dismissed as rumor. Ixigo is paying well below Yatra's IPO price for a strong corporate travel business with a weak MICE arm.",
       "ipoMarket": "us"
     }
   ],
   "world": [
+    {
+      "title": "イスラエルが国連軍誤射 4人死亡",
+      "url": "https://news.yahoo.co.jp/pickup/6606523?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-17T00:52:02.000Z",
+      "description": ""
+    },
+    {
+      "title": "極端な10年 グテレス氏最後の会見",
+      "url": "https://news.yahoo.co.jp/pickup/6606520?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-16T23:39:55.000Z",
+      "description": ""
+    },
+    {
+      "title": "バンクシーが新作公開 ウェールズ",
+      "url": "https://news.yahoo.co.jp/pickup/6606508?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-16T21:40:41.000Z",
+      "description": ""
+    },
+    {
+      "title": "G20 米大統領の「G2」演出目立つ",
+      "url": "https://news.yahoo.co.jp/pickup/6606499?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-16T13:44:19.000Z",
+      "description": ""
+    },
+    {
+      "title": "世界で341人拘束 報道の自由は",
+      "url": "https://news.yahoo.co.jp/pickup/6606497?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-16T13:15:19.000Z",
+      "description": ""
+    },
     {
       "title": "G20宣言「気候変動」に言及なし",
       "url": "https://news.yahoo.co.jp/pickup/6606458?source=rss",
@@ -99,45 +126,10 @@
       "description": ""
     },
     {
-      "title": "G20 米大統領の歓待で日中に差は",
-      "url": "https://news.yahoo.co.jp/pickup/6606435?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-16T04:47:29.000Z",
-      "description": ""
-    },
-    {
-      "title": "米中会談「貿易戦争」巡り議論か",
-      "url": "https://news.yahoo.co.jp/pickup/6606434?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-16T04:40:28.000Z",
-      "description": ""
-    },
-    {
       "title": "ウ大統領 戦争終結するなら退任も",
       "url": "https://news.yahoo.co.jp/pickup/6606427?source=rss",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-16T03:06:35.000Z",
-      "description": ""
-    },
-    {
-      "title": "G20閉幕 トランプ氏「成功」も溝",
-      "url": "https://news.yahoo.co.jp/pickup/6606403?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-15T23:47:57.000Z",
-      "description": ""
-    },
-    {
-      "title": "露とウ捕虜交換 初日各500人解放",
-      "url": "https://news.yahoo.co.jp/pickup/6606390?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-15T21:39:31.000Z",
-      "description": ""
-    },
-    {
-      "title": "バフェット氏 長年の従業員に遺産",
-      "url": "https://news.yahoo.co.jp/pickup/6606373?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-15T13:20:39.000Z",
       "description": ""
     }
   ]
