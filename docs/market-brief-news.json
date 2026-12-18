@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T02:06:36.632Z",
+  "fetchedAt": "2026-12-18T01:17:35.844Z",
   "maProvider": "https://newsapi.org/",
   "ipoProvider": "https://newsapi.org/",
   "worldProvider": "Yahoo!ニュース RSS（国際＋経済トピックス・見出しフィルタ）",
@@ -9,127 +9,126 @@
   ],
   "ma": [
     {
-      "title": "49ers fans drive up Chargers ticket prices by $200 ahead of ‘Levi's South' takeover",
-      "url": "https://www.sfchronicle.com/sports/49ers/article/49ers-fans-spike-chargers-ticket-prices-200-22583005.php",
-      "source": "San Francisco Chronicle",
-      "publishedAt": "2026-12-16T01:55:57Z",
-      "description": "San Francisco 49ers fans are expected to flood SoFi Stadium for Thursday night's game against the Los Angeles Chargers, with the get-in price $200 above average for this year.",
+      "title": "Minnesota pastor refuses to back down after nearly a year of weekly anti-ICE harassment outside church",
+      "url": "https://www.foxnews.com/culture/minnesota-pastor-refuses-back-down-after-nearly-year-weekly-anti-ice-harassment-outside-church",
+      "source": "Fox News",
+      "publishedAt": "2026-12-17T01:00:09Z",
+      "description": "Cities Church Pastor Jonathan Parnell says weekly anti-ICE protests have forced new security measures and left children fearing another takeover.",
       "maMarket": "us"
     },
     {
-      "title": "First-Year Digital Marketing Agency Benchmarks: The Reality of 2026 — Ritner Digital",
-      "url": "https://www.ritnerdigital.com/blog/what-does-a-successful-first-year-digital-marketing-agency-actually-look-like-i-had-over-a-million-google-impressions-and-one-client-for-most-of-2026",
-      "source": "Ritnerdigital.com",
-      "publishedAt": "2026-12-16T01:37:36Z",
-      "description": "What does a successful first-year marketing agency look like? Compare real 2026 agency results, SEO performance, client acquisition and revenue challenges.",
+      "title": "Same number, different operator? Telcos find the switching costs too high.",
+      "url": "https://www.livemint.com/industry/same-number-different-operator-telcos-find-the-switching-costs-too-high-11797412983061.html",
+      "source": "Livemint",
+      "publishedAt": "2026-12-17T00:30:44Z",
+      "description": "Between January and October 2026, 154.1 million mobile number portability requests were filed, including 16.43 million in October alone.",
       "maMarket": "us"
     },
     {
-      "title": "Asia Metal Industries invests NT$200 million in Thailand land, factory to serve CCL customers",
-      "url": "https://www.digitimes.com/news/a20261216PD200/asia-ccl-pcb-investment-bangkok.html",
-      "source": "Digitimes",
-      "publishedAt": "2026-12-16T01:37:02Z",
-      "description": "Asia Metal Industries (AMI), a manufacturer of upstream impregnation equipment for copper-clad laminate (CCL), has approved an investment of no more than NT$200 million (approx. US$6.04 million) to acquire land and factory facilities in Thailand's Chonburi In…",
+      "title": "Conectiv Expands Licensing and Manufacturing-on-Demand Capabilities Through Acquisition of Allied Vaughn",
+      "url": "https://biztoc.com/x/9a12d0d84f2c0cab",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-17T00:08:04Z",
+      "description": "MEMPHIS, Tenn., Dec. 16, 2026 /PRNewswire/ -- Conectiv today announced the acquisition of Allied Vaughn, a leader in content licensing, manufacturing-on-demand (MOD), and content management services. The acquisition is the latest step in Conectiv's strategy t…",
       "maMarket": "us"
     },
     {
-      "title": "Thanks to the 49ers visiting SoFi Stadium, it's a lot more expensive to attend a Charges game",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thanks-to-the-49ers-visiting-sofi-stadium-its-a-lot-more-expensive-to-attend-a-charges-game",
-      "source": "NBCSports.com",
-      "publishedAt": "2026-12-16T00:52:18Z",
-      "description": "The Rams avoided the annual takeover of SoFi Stadium by 49ers fans, thanks to the Rams' ability to export the game to Australia.",
+      "title": "Bankers risk irrelevance without digital skills — CIBN",
+      "url": "https://punchng.com/bankers-risk-irrelevance-without-digital-skills-cibn/",
+      "source": "The Punch",
+      "publishedAt": "2026-12-17T00:07:18Z",
+      "description": "Bankers who fail to acquire digital and fintech skills risk irrelevance, Dr Femi Awoyomi told a CIBN Ogun State Branch webinar on automation and AI. Read More: https://punchng.com/bankers-risk-irrelevance-without-digital-skills-cibn/",
       "maMarket": "us"
     }
   ],
   "ipo": [
     {
-      "title": "Anthropic Just Had the Biggest IPO in History, Yet Its 43-Year-Old CEO Says He Doesn’t ‘Know How’ AI Works",
-      "url": "https://www.entrepreneur.com/business-news/anthropic-just-had-the-biggest-ipo-in-history-yet-its-43-year-old-ceo-says-he-doesnt-know-how-ai-works",
-      "source": "Entrepreneur",
-      "publishedAt": "2026-12-15T17:12:09Z",
-      "description": "Anthropic just went public in the biggest IPO in history. Yet Dario Amodei, its 43-year-old CEO, admits to not knowing how AI works.",
+      "title": "OpenAI Weighs February Filing to Launch Spring IPO",
+      "url": "https://www.pymnts.com/news/investment-tracker/ipo/2026/openai-weighs-february-filing-launch-spring-ipo/",
+      "source": "pymnts.com",
+      "publishedAt": "2026-12-16T21:19:16Z",
+      "description": "Some OpenAI executives have discussed making the company’s initial public offering (IPO) filing public as soon as late February and launching the IPO in the spring, The Information reported Wednesday (Dec. 16), citing unnamed sources. The plans have not been …",
       "ipoMarket": "us"
     },
     {
-      "title": "Anthropic Stock Climbs As First IPO Lock-Up Period Expires",
-      "url": "https://www.investors.com/news/technology/anthropic-stock-ipo-lock-up-expiration/",
-      "source": "Investor's Business Daily",
-      "publishedAt": "2026-12-15T15:12:02Z",
-      "description": "Anthropic stock rose amid the expiration of its first lock-up period following its initial public offering in November.",
+      "title": "Funding Channels Are Closing: Banks Balk At Expanding OpenAI's $5.2 Billion Credit Line Ahead Of Its IPO",
+      "url": "https://www.zerohedge.com/markets/funding-channels-are-closing-banks-balk-expanding-openais-52-billion-credit-line-ahead-its",
+      "source": "Zerohedge.com",
+      "publishedAt": "2026-12-16T17:00:00Z",
+      "description": "Funding Channels Are Closing: Banks Balk At Expanding OpenAI's $5.2 Billion Credit Line Ahead Of Its IPO The funding channels are slowly shutting down. After several weeks of revenue (and valuation) turmoil, Reuters reports that OpenAI is running into resi…",
       "ipoMarket": "us"
     },
     {
-      "title": "Veradermics Stock Jumps 12% With No News As Hair-Loss Drug Maker Extends Stunning Rally 750% Above IPO Price",
-      "url": "https://www.ibtimes.com.au/veradermics-shares-jump-hair-loss-drug-rally-1880541",
-      "source": "Ibtimes.com.au",
-      "publishedAt": "2026-12-15T14:55:19Z",
-      "description": "Veradermics shares rose more than 12% in early trading, extending a major rally driven by optimism over its experimental hair-loss treatment and bullish analyst coverage.",
-      "ipoMarket": "us"
-    },
-    {
-      "title": "Yatra Finally Has a Buyer, but at Well Below Its IPO Price",
-      "url": "https://skift.com/2026/12/15/yatra-finally-has-a-buyer-but-at-well-below-its-ipo-price/",
-      "source": "Skift",
-      "publishedAt": "2026-12-15T10:29:17Z",
-      "description": "The deal ends seven years of false starts, from a collapsed Ebix merger to an Ixigo stake report Yatra dismissed as rumor. Ixigo is paying well below Yatra's IPO price for a strong corporate travel business with a weak MICE arm.",
+      "title": "Exclusive-OpenAI faces resistance from banks in bid for additional credit, sources say",
+      "url": "https://www.channelnewsasia.com/business/exclusive-openai-faces-resistance-banks-in-bid-additional-credit-sources-say-6720906",
+      "source": "CNA",
+      "publishedAt": "2026-12-16T15:12:39Z",
+      "description": "NEW YORK, Dec 16 : OpenAI is facing resistance from some banks as it seeks additional credit ahead of a planned initial public offering, two people familiar with the matter said.OpenAI has approached banks in recent weeks about expanding its multibillion-doll…",
       "ipoMarket": "us"
     }
   ],
   "world": [
     {
-      "title": "イスラエルが国連軍誤射 4人死亡",
-      "url": "https://news.yahoo.co.jp/pickup/6606523?source=rss",
+      "title": "中国車販売禁止へ 米議会を通過",
+      "url": "https://news.yahoo.co.jp/pickup/6606650?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-17T00:52:02.000Z",
+      "publishedAt": "2026-12-18T00:19:30.000Z",
       "description": ""
     },
     {
-      "title": "極端な10年 グテレス氏最後の会見",
-      "url": "https://news.yahoo.co.jp/pickup/6606520?source=rss",
+      "title": "米国の人口増加率 過去最低を更新",
+      "url": "https://news.yahoo.co.jp/pickup/6606636?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-16T23:39:55.000Z",
+      "publishedAt": "2026-12-17T22:53:26.000Z",
       "description": ""
     },
     {
-      "title": "バンクシーが新作公開 ウェールズ",
-      "url": "https://news.yahoo.co.jp/pickup/6606508?source=rss",
+      "title": "米議会 圧倒的多数で拒否権を覆す",
+      "url": "https://news.yahoo.co.jp/pickup/6606629?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-16T21:40:41.000Z",
+      "publishedAt": "2026-12-17T22:05:35.000Z",
       "description": ""
     },
     {
-      "title": "G20 米大統領の「G2」演出目立つ",
-      "url": "https://news.yahoo.co.jp/pickup/6606499?source=rss",
+      "title": "非公選制の貴族院廃止 英首相計画",
+      "url": "https://news.yahoo.co.jp/pickup/6606621?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-16T13:44:19.000Z",
+      "publishedAt": "2026-12-17T13:49:15.000Z",
       "description": ""
     },
     {
-      "title": "世界で341人拘束 報道の自由は",
-      "url": "https://news.yahoo.co.jp/pickup/6606497?source=rss",
+      "title": "ECBが0.25%利上げ決定 今年3回目",
+      "url": "https://news.yahoo.co.jp/pickup/6606618?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-16T13:15:19.000Z",
+      "publishedAt": "2026-12-17T13:46:01.000Z",
       "description": ""
     },
     {
-      "title": "G20宣言「気候変動」に言及なし",
-      "url": "https://news.yahoo.co.jp/pickup/6606458?source=rss",
+      "title": "米中の「貿易休戦」延長する方針",
+      "url": "https://news.yahoo.co.jp/pickup/6606601?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-16T07:57:50.000Z",
+      "publishedAt": "2026-12-17T10:18:38.000Z",
       "description": ""
     },
     {
-      "title": "米大統領 台湾巡り習氏に理解示す",
-      "url": "https://news.yahoo.co.jp/pickup/6606439?source=rss",
+      "title": "中国G20外交 人民日報に見る意図",
+      "url": "https://news.yahoo.co.jp/pickup/6606592?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-16T05:12:40.000Z",
+      "publishedAt": "2026-12-17T09:32:47.000Z",
       "description": ""
     },
     {
-      "title": "ウ大統領 戦争終結するなら退任も",
-      "url": "https://news.yahoo.co.jp/pickup/6606427?source=rss",
+      "title": "ハマス襲撃の生存者 7億円当せん",
+      "url": "https://news.yahoo.co.jp/pickup/6606585?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-16T03:06:35.000Z",
+      "publishedAt": "2026-12-17T08:30:13.000Z",
+      "description": ""
+    },
+    {
+      "title": "金正恩氏体制15年 独裁固める",
+      "url": "https://news.yahoo.co.jp/pickup/6606539?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-17T02:46:55.000Z",
       "description": ""
     }
   ]
