@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T01:17:35.844Z",
+  "fetchedAt": "2026-12-19T01:03:55.507Z",
   "maProvider": "https://newsapi.org/",
   "ipoProvider": "https://newsapi.org/",
   "worldProvider": "Yahoo!ニュース RSS（国際＋経済トピックス・見出しフィルタ）",
@@ -9,65 +9,101 @@
   ],
   "ma": [
     {
-      "title": "Minnesota pastor refuses to back down after nearly a year of weekly anti-ICE harassment outside church",
-      "url": "https://www.foxnews.com/culture/minnesota-pastor-refuses-back-down-after-nearly-year-weekly-anti-ice-harassment-outside-church",
-      "source": "Fox News",
-      "publishedAt": "2026-12-17T01:00:09Z",
-      "description": "Cities Church Pastor Jonathan Parnell says weekly anti-ICE protests have forced new security measures and left children fearing another takeover.",
+      "title": "大平洋金属が青森の子会社「太平洋興産」を解散 - 不景気com",
+      "url": "https://www.fukeiki.com/2026/12/taiheiyo-kosan-liquidation.html",
+      "source": "Fukeiki.com",
+      "publishedAt": "2026-12-16T09:38:13Z",
+      "description": "東証プライム上場でフェロニッケル製錬大手の「大平洋金属」は、74%出資子会社の「...",
+      "maMarket": "jp"
+    },
+    {
+      "title": "analystai-extract 0.1.2",
+      "url": "https://pypi.org/project/analystai-extract/0.1.2/",
+      "source": "Pypi.org",
+      "publishedAt": "2026-12-18T00:41:18Z",
+      "description": "Strict, source-grounded financial, PE, M&A, real-asset, and real-estate extraction engine (prose + deterministic tables).",
       "maMarket": "us"
     },
     {
-      "title": "Same number, different operator? Telcos find the switching costs too high.",
-      "url": "https://www.livemint.com/industry/same-number-different-operator-telcos-find-the-switching-costs-too-high-11797412983061.html",
-      "source": "Livemint",
-      "publishedAt": "2026-12-17T00:30:44Z",
-      "description": "Between January and October 2026, 154.1 million mobile number portability requests were filed, including 16.43 million in October alone.",
+      "title": "1996 Daihatsu Hijet 4WD 5-Speed Fire Truck at No Reserve",
+      "url": "https://bringatrailer.com/listing/1996-daihatsu-hijet-1309/",
+      "source": "Bringatrailer.com",
+      "publishedAt": "2026-12-18T00:38:08Z",
+      "description": "This 1996 Daihatsu Hijet is a right-hand-drive pickup that was outfitted for fire service in Japan and was imported to the US following the seller’s acquisition in 2025. Finished in red over gray upholstery, it is powered by a 659cc EF-NS inline-three linked …",
       "maMarket": "us"
     },
     {
-      "title": "Conectiv Expands Licensing and Manufacturing-on-Demand Capabilities Through Acquisition of Allied Vaughn",
-      "url": "https://biztoc.com/x/9a12d0d84f2c0cab",
-      "source": "Biztoc.com",
-      "publishedAt": "2026-12-17T00:08:04Z",
-      "description": "MEMPHIS, Tenn., Dec. 16, 2026 /PRNewswire/ -- Conectiv today announced the acquisition of Allied Vaughn, a leader in content licensing, manufacturing-on-demand (MOD), and content management services. The acquisition is the latest step in Conectiv's strategy t…",
-      "maMarket": "us"
-    },
-    {
-      "title": "Bankers risk irrelevance without digital skills — CIBN",
-      "url": "https://punchng.com/bankers-risk-irrelevance-without-digital-skills-cibn/",
+      "title": "Edo distributes 100 patrol vehicles, mulls helicopter patrol",
+      "url": "https://punchng.com/edo-distributes-100-patrol-vehicles-mulls-helicopter-patrol/",
       "source": "The Punch",
-      "publishedAt": "2026-12-17T00:07:18Z",
-      "description": "Bankers who fail to acquire digital and fintech skills risk irrelevance, Dr Femi Awoyomi told a CIBN Ogun State Branch webinar on automation and AI. Read More: https://punchng.com/bankers-risk-irrelevance-without-digital-skills-cibn/",
+      "publishedAt": "2026-12-17T23:55:33Z",
+      "description": "Governor Monday Okpebholo inaugurates 100 patrol vehicles for Edo security agencies and announces plans to acquire helicopters for aerial monitoring. Read More: https://punchng.com/edo-distributes-100-patrol-vehicles-mulls-helicopter-patrol/",
       "maMarket": "us"
     }
   ],
   "ipo": [
     {
-      "title": "OpenAI Weighs February Filing to Launch Spring IPO",
-      "url": "https://www.pymnts.com/news/investment-tracker/ipo/2026/openai-weighs-february-filing-launch-spring-ipo/",
-      "source": "pymnts.com",
-      "publishedAt": "2026-12-16T21:19:16Z",
-      "description": "Some OpenAI executives have discussed making the company’s initial public offering (IPO) filing public as soon as late February and launching the IPO in the spring, The Information reported Wednesday (Dec. 16), citing unnamed sources. The plans have not been …",
+      "title": "How Do I Research a Pre-IPO Company Before Buying Its Shares?",
+      "url": "https://addicted2success.com/wealth/how-do-i-research-a-pre-ipo-company-before-buying-its-shares/",
+      "source": "Addicted2success.com",
+      "publishedAt": "2026-12-17T17:54:32Z",
+      "description": "Investing in a company before it goes public gives you a chance to capture good opportunities before Wall Street comes in. Since private companies are not required to publish earnings, balance sheets, and risk disclosures, you may worry about investing blindl…",
       "ipoMarket": "us"
     },
     {
-      "title": "Funding Channels Are Closing: Banks Balk At Expanding OpenAI's $5.2 Billion Credit Line Ahead Of Its IPO",
-      "url": "https://www.zerohedge.com/markets/funding-channels-are-closing-banks-balk-expanding-openais-52-billion-credit-line-ahead-its",
-      "source": "Zerohedge.com",
-      "publishedAt": "2026-12-16T17:00:00Z",
-      "description": "Funding Channels Are Closing: Banks Balk At Expanding OpenAI's $5.2 Billion Credit Line Ahead Of Its IPO The funding channels are slowly shutting down. After several weeks of revenue (and valuation) turmoil, Reuters reports that OpenAI is running into resi…",
+      "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+      "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+      "source": "CNBC",
+      "publishedAt": "2026-12-17T17:15:05Z",
+      "description": "The person hired will report to OpenAI's head of investor relations and \"shape how retail investors understand OpenAI's business and long-term strategy.\"",
       "ipoMarket": "us"
     },
     {
-      "title": "Exclusive-OpenAI faces resistance from banks in bid for additional credit, sources say",
-      "url": "https://www.channelnewsasia.com/business/exclusive-openai-faces-resistance-banks-in-bid-additional-credit-sources-say-6720906",
-      "source": "CNA",
-      "publishedAt": "2026-12-16T15:12:39Z",
-      "description": "NEW YORK, Dec 16 : OpenAI is facing resistance from some banks as it seeks additional credit ahead of a planned initial public offering, two people familiar with the matter said.OpenAI has approached banks in recent weeks about expanding its multibillion-doll…",
+      "title": "Wall Street gives Anthropic a vote of confidence, and the AI boom gets a much-needed boost",
+      "url": "https://fortune.com/2026/12/17/wall-street-bullish-anthropic-ai-trade-boost/",
+      "source": "Fortune",
+      "publishedAt": "2026-12-17T15:00:00Z",
+      "description": "Wall Street's first notes on Anthropic since its IPO are bullish, bringing the AI trade relief that it needed and fresh trouble for OpenAI.",
+      "ipoMarket": "us"
+    },
+    {
+      "title": "If Wall Street Is Right, Anthropic Stock Will Be Worth This Much in 2027",
+      "url": "https://biztoc.com/x/caf5bfe09556494b",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-17T11:31:26Z",
+      "description": "Anthropic (NASDAQ:ANT) stock is finally starting to move higher. The initial public offering (IPO) stock got off to a slow start when it went public almost a month ago, and it's now up 40% from its $83 IPO price. The artificial intelligence (AI) company, whic…",
       "ipoMarket": "us"
     }
   ],
   "world": [
+    {
+      "title": "NYで道路大規模陥没 老朽化課題",
+      "url": "https://news.yahoo.co.jp/pickup/6606773?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-19T00:21:57.000Z",
+      "description": ""
+    },
+    {
+      "title": "米当局者 安保3文書巡り「支持」",
+      "url": "https://news.yahoo.co.jp/pickup/6606763?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-18T23:41:40.000Z",
+      "description": ""
+    },
+    {
+      "title": "国連次期事務総長の年内選出断念",
+      "url": "https://news.yahoo.co.jp/pickup/6606755?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-18T22:13:54.000Z",
+      "description": ""
+    },
+    {
+      "title": "中国がけん制 新安保3文書巡り",
+      "url": "https://news.yahoo.co.jp/pickup/6606739?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-18T12:43:40.000Z",
+      "description": ""
+    },
     {
       "title": "中国車販売禁止へ 米議会を通過",
       "url": "https://news.yahoo.co.jp/pickup/6606650?source=rss",
@@ -90,45 +126,10 @@
       "description": ""
     },
     {
-      "title": "非公選制の貴族院廃止 英首相計画",
-      "url": "https://news.yahoo.co.jp/pickup/6606621?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-17T13:49:15.000Z",
-      "description": ""
-    },
-    {
-      "title": "ECBが0.25%利上げ決定 今年3回目",
-      "url": "https://news.yahoo.co.jp/pickup/6606618?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-17T13:46:01.000Z",
-      "description": ""
-    },
-    {
       "title": "米中の「貿易休戦」延長する方針",
       "url": "https://news.yahoo.co.jp/pickup/6606601?source=rss",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-17T10:18:38.000Z",
-      "description": ""
-    },
-    {
-      "title": "中国G20外交 人民日報に見る意図",
-      "url": "https://news.yahoo.co.jp/pickup/6606592?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-17T09:32:47.000Z",
-      "description": ""
-    },
-    {
-      "title": "ハマス襲撃の生存者 7億円当せん",
-      "url": "https://news.yahoo.co.jp/pickup/6606585?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-17T08:30:13.000Z",
-      "description": ""
-    },
-    {
-      "title": "金正恩氏体制15年 独裁固める",
-      "url": "https://news.yahoo.co.jp/pickup/6606539?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-17T02:46:55.000Z",
       "description": ""
     }
   ]
