@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T01:03:55.507Z",
+  "fetchedAt": "2026-12-20T00:35:24.092Z",
   "maProvider": "https://newsapi.org/",
   "ipoProvider": "https://newsapi.org/",
   "worldProvider": "Yahoo!ニュース RSS（国際＋経済トピックス・見出しフィルタ）",
@@ -17,31 +17,47 @@
       "maMarket": "jp"
     },
     {
-      "title": "analystai-extract 0.1.2",
-      "url": "https://pypi.org/project/analystai-extract/0.1.2/",
-      "source": "Pypi.org",
-      "publishedAt": "2026-12-18T00:41:18Z",
-      "description": "Strict, source-grounded financial, PE, M&A, real-asset, and real-estate extraction engine (prose + deterministic tables).",
-      "maMarket": "us"
-    },
-    {
-      "title": "1996 Daihatsu Hijet 4WD 5-Speed Fire Truck at No Reserve",
-      "url": "https://bringatrailer.com/listing/1996-daihatsu-hijet-1309/",
+      "title": "1981 Mercedes-Benz 380SL at No Reserve",
+      "url": "https://bringatrailer.com/listing/1981-mercedes-benz-380sl-131/",
       "source": "Bringatrailer.com",
-      "publishedAt": "2026-12-18T00:38:08Z",
-      "description": "This 1996 Daihatsu Hijet is a right-hand-drive pickup that was outfitted for fire service in Japan and was imported to the US following the seller’s acquisition in 2025. Finished in red over gray upholstery, it is powered by a 659cc EF-NS inline-three linked …",
+      "publishedAt": "2026-12-18T23:20:12Z",
+      "description": "This 1981 Mercedes-Benz 380SL was registered in Idaho and Oregon before its 2026 acquisition by the selling dealer. Finished in Astral Silver Metallic over a black interior, the car is powered by a 3.8-liter V8 paired with a replacement four-speed automatic t…",
       "maMarket": "us"
     },
     {
-      "title": "Edo distributes 100 patrol vehicles, mulls helicopter patrol",
-      "url": "https://punchng.com/edo-distributes-100-patrol-vehicles-mulls-helicopter-patrol/",
-      "source": "The Punch",
-      "publishedAt": "2026-12-17T23:55:33Z",
-      "description": "Governor Monday Okpebholo inaugurates 100 patrol vehicles for Edo security agencies and announces plans to acquire helicopters for aerial monitoring. Read More: https://punchng.com/edo-distributes-100-patrol-vehicles-mulls-helicopter-patrol/",
+      "title": "Schumer Dodges on Medicare for All, Says Democrats 'Certainly Are Focusing on Healthcare'",
+      "url": "https://www.commondreams.org/news/medicare-for-all-senate",
+      "source": "Common Dreams",
+      "publishedAt": "2026-12-18T21:55:59Z",
+      "description": "As private health insurers make life harder for Americans and polling shows the popularity of Medicare for All, even among Republican voters, Democrats could use their looming takeover of Congress to pass single-payer legislation—but incoming US Senate Majori…",
+      "maMarket": "us"
+    },
+    {
+      "title": "Brian Kelly had millions coming from LSU but reveals why he chose an $850K Western Michigan job instead",
+      "url": "https://timesofindia.indiatimes.com/sports/international-sports/brian-kelly-had-millions-coming-from-lsu-but-reveals-why-he-chose-an-850k-western-michigan-job-instead/articleshow/136863686.cms",
+      "source": "The Times of India",
+      "publishedAt": "2026-12-18T21:54:23Z",
+      "description": "Brian Kelly says he returned to coaching because he missed working with players, building relationships and being part of the daily grind. His Western Michigan deal pays $850,000 per year, while LSU still owes him a large buyout. Despite having the option to …",
       "maMarket": "us"
     }
   ],
   "ipo": [
+    {
+      "title": "Quantinuum Shares Jump 12% as Quantum Stocks Rebound, but the Recent IPO Still Trades Far Below Its Peak",
+      "url": "https://www.ibtimes.com.au/quantinuum-shares-quantum-computing-stocks-rally-1880964",
+      "source": "Ibtimes.com.au",
+      "publishedAt": "2026-12-18T17:01:48Z",
+      "description": "Quantinuum shares rose more than 12% as quantum computing stocks rallied alongside semiconductor companies, extending a recovery despite the sector's limited revenue and ongoing losses.",
+      "ipoMarket": "us"
+    },
+    {
+      "title": "How and Why Record IPO Year Shows Congress, SEC, and PCAOB Should Act",
+      "url": "https://clsbluesky.law.columbia.edu/2026/12/18/foley-lardner-discusses-how-and-why-record-ipo-year-shows-congress-sec-and-pcaob-should-act/",
+      "source": "Columbia.edu",
+      "publishedAt": "2026-12-18T05:01:56Z",
+      "description": "By the headline numbers, the market for initial public offerings is back. U.S. companies raised about $230 billion through December 8, 2026, up about 533 percent from a year earlier and well above the full-year record set in 2021.[1]…",
+      "ipoMarket": "us"
+    },
     {
       "title": "How Do I Research a Pre-IPO Company Before Buying Its Shares?",
       "url": "https://addicted2success.com/wealth/how-do-i-research-a-pre-ipo-company-before-buying-its-shares/",
@@ -57,79 +73,70 @@
       "publishedAt": "2026-12-17T17:15:05Z",
       "description": "The person hired will report to OpenAI's head of investor relations and \"shape how retail investors understand OpenAI's business and long-term strategy.\"",
       "ipoMarket": "us"
-    },
-    {
-      "title": "Wall Street gives Anthropic a vote of confidence, and the AI boom gets a much-needed boost",
-      "url": "https://fortune.com/2026/12/17/wall-street-bullish-anthropic-ai-trade-boost/",
-      "source": "Fortune",
-      "publishedAt": "2026-12-17T15:00:00Z",
-      "description": "Wall Street's first notes on Anthropic since its IPO are bullish, bringing the AI trade relief that it needed and fresh trouble for OpenAI.",
-      "ipoMarket": "us"
-    },
-    {
-      "title": "If Wall Street Is Right, Anthropic Stock Will Be Worth This Much in 2027",
-      "url": "https://biztoc.com/x/caf5bfe09556494b",
-      "source": "Biztoc.com",
-      "publishedAt": "2026-12-17T11:31:26Z",
-      "description": "Anthropic (NASDAQ:ANT) stock is finally starting to move higher. The initial public offering (IPO) stock got off to a slow start when it went public almost a month ago, and it's now up 40% from its $83 IPO price. The artificial intelligence (AI) company, whic…",
-      "ipoMarket": "us"
     }
   ],
   "world": [
+    {
+      "title": "米 セルビア爆発に露関与と分析か",
+      "url": "https://news.yahoo.co.jp/pickup/6606898?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-20T00:26:47.000Z",
+      "description": ""
+    },
+    {
+      "title": "ウ大統領 一時停戦は「良い機会」",
+      "url": "https://news.yahoo.co.jp/pickup/6606855?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-19T11:13:13.000Z",
+      "description": ""
+    },
+    {
+      "title": "利上げ決定 住宅購入者「想定外」",
+      "url": "https://news.yahoo.co.jp/pickup/6606851?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-19T10:41:59.000Z",
+      "description": ""
+    },
+    {
+      "title": "日本の3社 米商務省が輸出規制",
+      "url": "https://news.yahoo.co.jp/pickup/6606849?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-19T10:19:16.000Z",
+      "description": ""
+    },
+    {
+      "title": "新作「デューン」中国で試写中止",
+      "url": "https://news.yahoo.co.jp/pickup/6606836?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-19T09:04:08.000Z",
+      "description": ""
+    },
+    {
+      "title": "安保3文書改定 米露など各国反応",
+      "url": "https://news.yahoo.co.jp/pickup/6606811?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-19T06:37:15.000Z",
+      "description": ""
+    },
+    {
+      "title": "来年に米朝首脳会談 米大統領意欲",
+      "url": "https://news.yahoo.co.jp/pickup/6606783?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-19T01:38:56.000Z",
+      "description": ""
+    },
+    {
+      "title": "ウ元総司令官 大統領選出馬意欲か",
+      "url": "https://news.yahoo.co.jp/pickup/6606779?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-19T01:35:13.000Z",
+      "description": ""
+    },
     {
       "title": "NYで道路大規模陥没 老朽化課題",
       "url": "https://news.yahoo.co.jp/pickup/6606773?source=rss",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-19T00:21:57.000Z",
-      "description": ""
-    },
-    {
-      "title": "米当局者 安保3文書巡り「支持」",
-      "url": "https://news.yahoo.co.jp/pickup/6606763?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-18T23:41:40.000Z",
-      "description": ""
-    },
-    {
-      "title": "国連次期事務総長の年内選出断念",
-      "url": "https://news.yahoo.co.jp/pickup/6606755?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-18T22:13:54.000Z",
-      "description": ""
-    },
-    {
-      "title": "中国がけん制 新安保3文書巡り",
-      "url": "https://news.yahoo.co.jp/pickup/6606739?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-18T12:43:40.000Z",
-      "description": ""
-    },
-    {
-      "title": "中国車販売禁止へ 米議会を通過",
-      "url": "https://news.yahoo.co.jp/pickup/6606650?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-18T00:19:30.000Z",
-      "description": ""
-    },
-    {
-      "title": "米国の人口増加率 過去最低を更新",
-      "url": "https://news.yahoo.co.jp/pickup/6606636?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-17T22:53:26.000Z",
-      "description": ""
-    },
-    {
-      "title": "米議会 圧倒的多数で拒否権を覆す",
-      "url": "https://news.yahoo.co.jp/pickup/6606629?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-17T22:05:35.000Z",
-      "description": ""
-    },
-    {
-      "title": "米中の「貿易休戦」延長する方針",
-      "url": "https://news.yahoo.co.jp/pickup/6606601?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-17T10:18:38.000Z",
       "description": ""
     }
   ]
