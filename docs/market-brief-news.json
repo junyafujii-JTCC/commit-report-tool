@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T00:35:24.092Z",
+  "fetchedAt": "2026-12-21T00:58:48.152Z",
   "maProvider": "https://newsapi.org/",
   "ipoProvider": "https://newsapi.org/",
   "worldProvider": "Yahoo!ニュース RSS（国際＋経済トピックス・見出しフィルタ）",
@@ -17,27 +17,27 @@
       "maMarket": "jp"
     },
     {
-      "title": "1981 Mercedes-Benz 380SL at No Reserve",
-      "url": "https://bringatrailer.com/listing/1981-mercedes-benz-380sl-131/",
+      "title": "Bought Tesla Stock for the SpaceX Merger? Here Are Your 3 Options Now",
+      "url": "https://biztoc.com/x/f6faba65949c7640",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-20T00:51:36Z",
+      "description": "Talks of a potential merger between Tesla (NASDAQ:TSLA) and Space Exploration Technologies Corp. (NASDAQ:SPCX), aka SpaceX, may have given Tesla shares a boost recently, but those talks are now off the table. On Dec. 7, the two companies announced they had te…",
+      "maMarket": "us"
+    },
+    {
+      "title": "acquisition-gov-mcp 1.0.27",
+      "url": "https://pypi.org/project/acquisition-gov-mcp/1.0.27/",
+      "source": "Pypi.org",
+      "publishedAt": "2026-12-20T00:45:38Z",
+      "description": "Deterministic MCP access to Acquisition.gov FAR Overhaul model text, guidance, and posted agency deviations.",
+      "maMarket": "us"
+    },
+    {
+      "title": "1995 Ford Taurus SHO 5-Speed",
+      "url": "https://bringatrailer.com/listing/1995-ford-taurus-sho-23-2/",
       "source": "Bringatrailer.com",
-      "publishedAt": "2026-12-18T23:20:12Z",
-      "description": "This 1981 Mercedes-Benz 380SL was registered in Idaho and Oregon before its 2026 acquisition by the selling dealer. Finished in Astral Silver Metallic over a black interior, the car is powered by a 3.8-liter V8 paired with a replacement four-speed automatic t…",
-      "maMarket": "us"
-    },
-    {
-      "title": "Schumer Dodges on Medicare for All, Says Democrats 'Certainly Are Focusing on Healthcare'",
-      "url": "https://www.commondreams.org/news/medicare-for-all-senate",
-      "source": "Common Dreams",
-      "publishedAt": "2026-12-18T21:55:59Z",
-      "description": "As private health insurers make life harder for Americans and polling shows the popularity of Medicare for All, even among Republican voters, Democrats could use their looming takeover of Congress to pass single-payer legislation—but incoming US Senate Majori…",
-      "maMarket": "us"
-    },
-    {
-      "title": "Brian Kelly had millions coming from LSU but reveals why he chose an $850K Western Michigan job instead",
-      "url": "https://timesofindia.indiatimes.com/sports/international-sports/brian-kelly-had-millions-coming-from-lsu-but-reveals-why-he-chose-an-850k-western-michigan-job-instead/articleshow/136863686.cms",
-      "source": "The Times of India",
-      "publishedAt": "2026-12-18T21:54:23Z",
-      "description": "Brian Kelly says he returned to coaching because he missed working with players, building relationships and being part of the daily grind. His Western Michigan deal pays $850,000 per year, while LSU still owes him a large buyout. Despite having the option to …",
+      "publishedAt": "2026-12-19T20:00:12Z",
+      "description": "This 1995 Ford Taurus SHO is a Silver Frost Clearcoat Metallic example that is noted to have remained registered with the original owner in Connecticut until its 2016 acquisition by the seller, and it was subsequently modified with a Quaife limited-slip diffe…",
       "maMarket": "us"
     }
   ],
@@ -57,86 +57,70 @@
       "publishedAt": "2026-12-18T05:01:56Z",
       "description": "By the headline numbers, the market for initial public offerings is back. U.S. companies raised about $230 billion through December 8, 2026, up about 533 percent from a year earlier and well above the full-year record set in 2021.[1]…",
       "ipoMarket": "us"
-    },
-    {
-      "title": "How Do I Research a Pre-IPO Company Before Buying Its Shares?",
-      "url": "https://addicted2success.com/wealth/how-do-i-research-a-pre-ipo-company-before-buying-its-shares/",
-      "source": "Addicted2success.com",
-      "publishedAt": "2026-12-17T17:54:32Z",
-      "description": "Investing in a company before it goes public gives you a chance to capture good opportunities before Wall Street comes in. Since private companies are not required to publish earnings, balance sheets, and risk disclosures, you may worry about investing blindl…",
-      "ipoMarket": "us"
-    },
-    {
-      "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
-      "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
-      "source": "CNBC",
-      "publishedAt": "2026-12-17T17:15:05Z",
-      "description": "The person hired will report to OpenAI's head of investor relations and \"shape how retail investors understand OpenAI's business and long-term strategy.\"",
-      "ipoMarket": "us"
     }
   ],
   "world": [
     {
-      "title": "米 セルビア爆発に露関与と分析か",
-      "url": "https://news.yahoo.co.jp/pickup/6606898?source=rss",
+      "title": "ガザ7割テント生活 16万張り水没",
+      "url": "https://news.yahoo.co.jp/pickup/6607034?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-20T00:26:47.000Z",
+      "publishedAt": "2026-12-21T00:52:37.000Z",
       "description": ""
     },
     {
-      "title": "ウ大統領 一時停戦は「良い機会」",
-      "url": "https://news.yahoo.co.jp/pickup/6606855?source=rss",
+      "title": "中国のゴルフ場 急な閉鎖が相次ぐ",
+      "url": "https://news.yahoo.co.jp/pickup/6607020?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-19T11:13:13.000Z",
+      "publishedAt": "2026-12-20T23:26:00.000Z",
       "description": ""
     },
     {
-      "title": "利上げ決定 住宅購入者「想定外」",
-      "url": "https://news.yahoo.co.jp/pickup/6606851?source=rss",
+      "title": "米の移民「流出超過」懸念の声",
+      "url": "https://news.yahoo.co.jp/pickup/6607016?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-19T10:41:59.000Z",
+      "publishedAt": "2026-12-20T22:57:25.000Z",
       "description": ""
     },
     {
-      "title": "日本の3社 米商務省が輸出規制",
-      "url": "https://news.yahoo.co.jp/pickup/6606849?source=rss",
+      "title": "バンス氏にやじ 保守層支持揺らぎ",
+      "url": "https://news.yahoo.co.jp/pickup/6606992?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-19T10:19:16.000Z",
+      "publishedAt": "2026-12-20T13:21:08.000Z",
       "description": ""
     },
     {
-      "title": "新作「デューン」中国で試写中止",
-      "url": "https://news.yahoo.co.jp/pickup/6606836?source=rss",
+      "title": "安保3文書改定 米が「補足声明」",
+      "url": "https://news.yahoo.co.jp/pickup/6606980?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-19T09:04:08.000Z",
+      "publishedAt": "2026-12-20T11:23:41.000Z",
       "description": ""
     },
     {
-      "title": "安保3文書改定 米露など各国反応",
-      "url": "https://news.yahoo.co.jp/pickup/6606811?source=rss",
+      "title": "中国主導のAI協力機構 運用を開始",
+      "url": "https://news.yahoo.co.jp/pickup/6606962?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-19T06:37:15.000Z",
+      "publishedAt": "2026-12-20T08:49:11.000Z",
       "description": ""
     },
     {
-      "title": "来年に米朝首脳会談 米大統領意欲",
-      "url": "https://news.yahoo.co.jp/pickup/6606783?source=rss",
+      "title": "安倍元首相の銅像建立 台湾・台南",
+      "url": "https://news.yahoo.co.jp/pickup/6606945?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-19T01:38:56.000Z",
+      "publishedAt": "2026-12-20T06:58:51.000Z",
       "description": ""
     },
     {
-      "title": "ウ元総司令官 大統領選出馬意欲か",
-      "url": "https://news.yahoo.co.jp/pickup/6606779?source=rss",
+      "title": "イスラエル反政府デモ 警察と衝突",
+      "url": "https://news.yahoo.co.jp/pickup/6606918?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-19T01:35:13.000Z",
+      "publishedAt": "2026-12-20T03:02:25.000Z",
       "description": ""
     },
     {
-      "title": "NYで道路大規模陥没 老朽化課題",
-      "url": "https://news.yahoo.co.jp/pickup/6606773?source=rss",
+      "title": "日銀利上げ 奨学金負担増にがく然",
+      "url": "https://news.yahoo.co.jp/pickup/6606910?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-19T00:21:57.000Z",
+      "publishedAt": "2026-12-20T01:57:18.000Z",
       "description": ""
     }
   ]
