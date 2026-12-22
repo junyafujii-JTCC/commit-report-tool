@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T00:58:48.152Z",
+  "fetchedAt": "2026-12-22T03:08:26.838Z",
   "maProvider": "https://newsapi.org/",
   "ipoProvider": "https://newsapi.org/",
   "worldProvider": "Yahoo!ニュース RSS（国際＋経済トピックス・見出しフィルタ）",
@@ -17,31 +17,55 @@
       "maMarket": "jp"
     },
     {
-      "title": "Bought Tesla Stock for the SpaceX Merger? Here Are Your 3 Options Now",
-      "url": "https://biztoc.com/x/f6faba65949c7640",
+      "title": "Major M&A in 2026: The billion-dollar deals that made headlines worldwide",
+      "url": "https://www.business-standard.com/world-news/major-m-a-in-2026-the-billion-dollar-deals-that-made-headlines-worldwide-126122100080_1.html",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-21T03:04:19Z",
+      "description": "From SpaceX's expansion into artificial intelligence to major media and pharmaceutical acquisitions, 2026 saw companies pursue scale, technology and strategic control through billion-dollar deals",
+      "maMarket": "us"
+    },
+    {
+      "title": "Qualcomm expects global job cuts to affect 5% of ex-Alphawave staff in data center unit",
+      "url": "https://www.digitimes.com/news/a20261221VL206/qualcomm-data-center-business-staff-acquisition.html",
+      "source": "Digitimes",
+      "publishedAt": "2026-12-21T01:55:00Z",
+      "description": "Qualcomm expects to cut about 5% of the employees who joined through its acquisition of Alphawave and now work in its data center business, a year after buying the UK chip designer to accelerate its expansion into that market.",
+      "maMarket": "us"
+    },
+    {
+      "title": "Protect College Sports act gives NCAA sweeping new powers. What's in the bill?",
+      "url": "https://www.detroitnews.com/story/sports/college/2026/12/20/what-is-protect-college-sports-act-summary-ncaa-transfer-rules-pcsa/93326896007/",
+      "source": "The Detroit News",
+      "publishedAt": "2026-12-21T01:52:00Z",
+      "description": "The Protect College Sports Act could change college athletics forever. From NIL to coaching buyouts, here's what the landmark legislation means.",
+      "maMarket": "us"
+    },
+    {
+      "title": "A $4 Billion Buyout Collapsed in a Wrangle Over Tougher Scrutiny of Life Insurers",
+      "url": "https://biztoc.com/x/fdcae8e79d9944a9",
       "source": "Biztoc.com",
-      "publishedAt": "2026-12-20T00:51:36Z",
-      "description": "Talks of a potential merger between Tesla (NASDAQ:TSLA) and Space Exploration Technologies Corp. (NASDAQ:SPCX), aka SpaceX, may have given Tesla shares a boost recently, but those talks are now off the table. On Dec. 7, the two companies announced they had te…",
-      "maMarket": "us"
-    },
-    {
-      "title": "acquisition-gov-mcp 1.0.27",
-      "url": "https://pypi.org/project/acquisition-gov-mcp/1.0.27/",
-      "source": "Pypi.org",
-      "publishedAt": "2026-12-20T00:45:38Z",
-      "description": "Deterministic MCP access to Acquisition.gov FAR Overhaul model text, guidance, and posted agency deviations.",
-      "maMarket": "us"
-    },
-    {
-      "title": "1995 Ford Taurus SHO 5-Speed",
-      "url": "https://bringatrailer.com/listing/1995-ford-taurus-sho-23-2/",
-      "source": "Bringatrailer.com",
-      "publishedAt": "2026-12-19T20:00:12Z",
-      "description": "This 1995 Ford Taurus SHO is a Silver Frost Clearcoat Metallic example that is noted to have remained registered with the original owner in Connecticut until its 2016 acquisition by the seller, and it was subsequently modified with a Quaife limited-slip diffe…",
+      "publishedAt": "2026-12-21T01:14:53Z",
+      "description": "Life insurance firms are bracing for tougher oversight in the wake of the Mark Walter probes: “The tone is definitely changing.”",
       "maMarket": "us"
     }
   ],
   "ipo": [
+    {
+      "title": "OpenAI delayed its IPO while Anthropic went public during a selloff. Now lenders are getting squeamish. ‘There’s been a divergence between the two’",
+      "url": "https://fortune.com/2026/12/20/openai-lending-fundraising-private-capital-equity-issuance-anthropic-ipo/",
+      "source": "Fortune",
+      "publishedAt": "2026-12-20T22:06:01Z",
+      "description": "Sources told the Financial Times that lenders are imposing stricter terms on OpenAI amid growing concerns about the company’s creditworthiness.",
+      "ipoMarket": "us"
+    },
+    {
+      "title": "Here's What a $6,500 Investment in Anthropic Stock Could Be Worth Over the Next 18 Months, According to Wall Street",
+      "url": "https://biztoc.com/x/784e7a3b3190b4ea",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-20T12:40:23Z",
+      "description": "Anthropic (ANT +12.78%), the maker of the Claude artificial intelligence models, went public on Nov. 19, pricing its shares at $83, above the range it had marketed, and raising about $93.5 billion, the largest IPO on record, after exercising its greenshoe ove…",
+      "ipoMarket": "us"
+    },
     {
       "title": "Quantinuum Shares Jump 12% as Quantum Stocks Rebound, but the Recent IPO Still Trades Far Below Its Peak",
       "url": "https://www.ibtimes.com.au/quantinuum-shares-quantum-computing-stocks-rally-1880964",
@@ -49,17 +73,44 @@
       "publishedAt": "2026-12-18T17:01:48Z",
       "description": "Quantinuum shares rose more than 12% as quantum computing stocks rallied alongside semiconductor companies, extending a recovery despite the sector's limited revenue and ongoing losses.",
       "ipoMarket": "us"
-    },
-    {
-      "title": "How and Why Record IPO Year Shows Congress, SEC, and PCAOB Should Act",
-      "url": "https://clsbluesky.law.columbia.edu/2026/12/18/foley-lardner-discusses-how-and-why-record-ipo-year-shows-congress-sec-and-pcaob-should-act/",
-      "source": "Columbia.edu",
-      "publishedAt": "2026-12-18T05:01:56Z",
-      "description": "By the headline numbers, the market for initial public offerings is back. U.S. companies raised about $230 billion through December 8, 2026, up about 533 percent from a year earlier and well above the full-year record set in 2021.[1]…",
-      "ipoMarket": "us"
     }
   ],
   "world": [
+    {
+      "title": "安保理 暫定総長に事務次長推薦",
+      "url": "https://news.yahoo.co.jp/pickup/6607132?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-21T23:10:47.000Z",
+      "description": ""
+    },
+    {
+      "title": "ゼレンスキー大統領に政治的脅威",
+      "url": "https://news.yahoo.co.jp/pickup/6607129?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-21T23:02:27.000Z",
+      "description": ""
+    },
+    {
+      "title": "ガザに仏のバロ外相 制限解除要求",
+      "url": "https://news.yahoo.co.jp/pickup/6607117?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-21T14:08:36.000Z",
+      "description": ""
+    },
+    {
+      "title": "ウが東部で領土100平方キロを奪還",
+      "url": "https://news.yahoo.co.jp/pickup/6607106?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-21T12:45:16.000Z",
+      "description": ""
+    },
+    {
+      "title": "イランでもGTA6禁止 規制の動き",
+      "url": "https://news.yahoo.co.jp/pickup/6607039?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-21T01:47:04.000Z",
+      "description": ""
+    },
     {
       "title": "ガザ7割テント生活 16万張り水没",
       "url": "https://news.yahoo.co.jp/pickup/6607034?source=rss",
@@ -79,48 +130,6 @@
       "url": "https://news.yahoo.co.jp/pickup/6607016?source=rss",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-20T22:57:25.000Z",
-      "description": ""
-    },
-    {
-      "title": "バンス氏にやじ 保守層支持揺らぎ",
-      "url": "https://news.yahoo.co.jp/pickup/6606992?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-20T13:21:08.000Z",
-      "description": ""
-    },
-    {
-      "title": "安保3文書改定 米が「補足声明」",
-      "url": "https://news.yahoo.co.jp/pickup/6606980?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-20T11:23:41.000Z",
-      "description": ""
-    },
-    {
-      "title": "中国主導のAI協力機構 運用を開始",
-      "url": "https://news.yahoo.co.jp/pickup/6606962?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-20T08:49:11.000Z",
-      "description": ""
-    },
-    {
-      "title": "安倍元首相の銅像建立 台湾・台南",
-      "url": "https://news.yahoo.co.jp/pickup/6606945?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-20T06:58:51.000Z",
-      "description": ""
-    },
-    {
-      "title": "イスラエル反政府デモ 警察と衝突",
-      "url": "https://news.yahoo.co.jp/pickup/6606918?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-20T03:02:25.000Z",
-      "description": ""
-    },
-    {
-      "title": "日銀利上げ 奨学金負担増にがく然",
-      "url": "https://news.yahoo.co.jp/pickup/6606910?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-20T01:57:18.000Z",
       "description": ""
     }
   ]
