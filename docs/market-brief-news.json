@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T03:08:26.838Z",
+  "fetchedAt": "2026-12-23T01:59:46.270Z",
   "maProvider": "https://newsapi.org/",
   "ipoProvider": "https://newsapi.org/",
   "worldProvider": "Yahoo!ニュース RSS（国際＋経済トピックス・見出しフィルタ）",
@@ -17,65 +17,70 @@
       "maMarket": "jp"
     },
     {
-      "title": "Major M&A in 2026: The billion-dollar deals that made headlines worldwide",
-      "url": "https://www.business-standard.com/world-news/major-m-a-in-2026-the-billion-dollar-deals-that-made-headlines-worldwide-126122100080_1.html",
-      "source": "Business Standard",
-      "publishedAt": "2026-12-21T03:04:19Z",
-      "description": "From SpaceX's expansion into artificial intelligence to major media and pharmaceutical acquisitions, 2026 saw companies pursue scale, technology and strategic control through billion-dollar deals",
-      "maMarket": "us"
-    },
-    {
-      "title": "Qualcomm expects global job cuts to affect 5% of ex-Alphawave staff in data center unit",
-      "url": "https://www.digitimes.com/news/a20261221VL206/qualcomm-data-center-business-staff-acquisition.html",
-      "source": "Digitimes",
-      "publishedAt": "2026-12-21T01:55:00Z",
-      "description": "Qualcomm expects to cut about 5% of the employees who joined through its acquisition of Alphawave and now work in its data center business, a year after buying the UK chip designer to accelerate its expansion into that market.",
-      "maMarket": "us"
-    },
-    {
-      "title": "Protect College Sports act gives NCAA sweeping new powers. What's in the bill?",
-      "url": "https://www.detroitnews.com/story/sports/college/2026/12/20/what-is-protect-college-sports-act-summary-ncaa-transfer-rules-pcsa/93326896007/",
-      "source": "The Detroit News",
-      "publishedAt": "2026-12-21T01:52:00Z",
-      "description": "The Protect College Sports Act could change college athletics forever. From NIL to coaching buyouts, here's what the landmark legislation means.",
-      "maMarket": "us"
-    },
-    {
-      "title": "A $4 Billion Buyout Collapsed in a Wrangle Over Tougher Scrutiny of Life Insurers",
-      "url": "https://biztoc.com/x/fdcae8e79d9944a9",
+      "title": "EIG’s MidOcean Energy Completes Acquisition of Additional Gorgon LNG Interest from JERA",
+      "url": "https://biztoc.com/x/7862abd876819a93",
       "source": "Biztoc.com",
-      "publishedAt": "2026-12-21T01:14:53Z",
-      "description": "Life insurance firms are bracing for tougher oversight in the wake of the Mark Walter probes: “The tone is definitely changing.”",
+      "publishedAt": "2026-12-22T01:57:34Z",
+      "description": "LONDON & WASHINGTON -- MidOcean Energy (“MidOcean”), a liquefied natural gas (LNG) company formed and managed by EIG, today confirmed that it has",
+      "maMarket": "us"
+    },
+    {
+      "title": "Stocks to watch, Dec 22: BEML, Lupin, Strides Pharma, Welspun Corp, Shree Renuka Sugars, GRSE, BCPL Railway, Zaggle, WeWork",
+      "url": "https://www.thehindubusinessline.com/markets/stocks-to-watch-dec-22-beml-lupin-strides-pharma-welspun-corp-shree-renuka-sugars-grse-bcpl-railway-zaggle-wework/article71843640.ece",
+      "source": "BusinessLine",
+      "publishedAt": "2026-12-22T01:50:50Z",
+      "description": "Defence, pharma, and infrastructure names eye notable orders, acquisitions, cyber alerts, and capacity expansions across BEML, Lupin, GrSE, Welspun, Zaggle, and WeWork, with strategic moves shaping the macro backdrop.",
+      "maMarket": "us"
+    },
+    {
+      "title": "What Warren Buffett Got Wrong About Kraft Heinz",
+      "url": "https://brandingstrategyinsider.com/2026/12/what-warren-buffett-got-wrong-about-kraft-heinz/",
+      "source": "Brandingstrategyinsider.com",
+      "publishedAt": "2026-12-22T01:42:24Z",
+      "description": "The problems that followed the 2015 Kraft Heinz merger still appear in the business press as the epitome of bad brand strategy judgment. It is encouraging that Kraft Heinz’s storied brands are showing signs of revitalization. Kudos to the new CEO. But busines…",
+      "maMarket": "us"
+    },
+    {
+      "title": "Trump Foundation Agrees to Buy Red Cross Headquarters",
+      "url": "https://www.newser.com/story/402066/trump-foundation-agrees-to-buy-red-cross-headquarters.html",
+      "source": "Newser",
+      "publishedAt": "2026-12-22T00:32:00Z",
+      "description": "President Trump's library foundation is on the verge of gaining a prime block near the White House—home to the American Red Cross—for $25 million, a fraction of the site's assessed value of more than $111 million. In reaching the deal, the General Services Ad…",
       "maMarket": "us"
     }
   ],
   "ipo": [
     {
-      "title": "OpenAI delayed its IPO while Anthropic went public during a selloff. Now lenders are getting squeamish. ‘There’s been a divergence between the two’",
-      "url": "https://fortune.com/2026/12/20/openai-lending-fundraising-private-capital-equity-issuance-anthropic-ipo/",
-      "source": "Fortune",
-      "publishedAt": "2026-12-20T22:06:01Z",
-      "description": "Sources told the Financial Times that lenders are imposing stricter terms on OpenAI amid growing concerns about the company’s creditworthiness.",
-      "ipoMarket": "us"
-    },
-    {
-      "title": "Here's What a $6,500 Investment in Anthropic Stock Could Be Worth Over the Next 18 Months, According to Wall Street",
-      "url": "https://biztoc.com/x/784e7a3b3190b4ea",
+      "title": "Anthropic Stock Has Worst Day Since IPO On First Day In Nasdaq 100",
+      "url": "https://biztoc.com/x/8e03e6e6b1ad3c5d",
       "source": "Biztoc.com",
-      "publishedAt": "2026-12-20T12:40:23Z",
-      "description": "Anthropic (ANT +12.78%), the maker of the Claude artificial intelligence models, went public on Nov. 19, pricing its shares at $83, above the range it had marketed, and raising about $93.5 billion, the largest IPO on record, after exercising its greenshoe ove…",
-      "ipoMarket": "us"
-    },
-    {
-      "title": "Quantinuum Shares Jump 12% as Quantum Stocks Rebound, but the Recent IPO Still Trades Far Below Its Peak",
-      "url": "https://www.ibtimes.com.au/quantinuum-shares-quantum-computing-stocks-rally-1880964",
-      "source": "Ibtimes.com.au",
-      "publishedAt": "2026-12-18T17:01:48Z",
-      "description": "Quantinuum shares rose more than 12% as quantum computing stocks rallied alongside semiconductor companies, extending a recovery despite the sector's limited revenue and ongoing losses.",
+      "publishedAt": "2026-12-21T17:10:01Z",
+      "description": "falls more than 10% on its first Nasdaq-100 day after QQQ funds bought at a record, as AI research limits and lawsuits weigh.",
       "ipoMarket": "us"
     }
   ],
   "world": [
+    {
+      "title": "米大統領 イスラエル新首相と会談",
+      "url": "https://news.yahoo.co.jp/pickup/6607273?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-22T23:53:28.000Z",
+      "description": ""
+    },
+    {
+      "title": "マラドーナ氏死亡 主治医らに有罪",
+      "url": "https://news.yahoo.co.jp/pickup/6607259?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-22T21:43:00.000Z",
+      "description": ""
+    },
+    {
+      "title": "米が米赤十字本部ビル売却へ 報道",
+      "url": "https://news.yahoo.co.jp/pickup/6607198?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-22T07:32:20.000Z",
+      "description": ""
+    },
     {
       "title": "安保理 暫定総長に事務次長推薦",
       "url": "https://news.yahoo.co.jp/pickup/6607132?source=rss",
@@ -109,27 +114,6 @@
       "url": "https://news.yahoo.co.jp/pickup/6607039?source=rss",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-21T01:47:04.000Z",
-      "description": ""
-    },
-    {
-      "title": "ガザ7割テント生活 16万張り水没",
-      "url": "https://news.yahoo.co.jp/pickup/6607034?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-21T00:52:37.000Z",
-      "description": ""
-    },
-    {
-      "title": "中国のゴルフ場 急な閉鎖が相次ぐ",
-      "url": "https://news.yahoo.co.jp/pickup/6607020?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-20T23:26:00.000Z",
-      "description": ""
-    },
-    {
-      "title": "米の移民「流出超過」懸念の声",
-      "url": "https://news.yahoo.co.jp/pickup/6607016?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-20T22:57:25.000Z",
       "description": ""
     }
   ]
