@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T02:18:21.499Z",
+  "fetchedAt": "2026-12-25T02:15:39.458Z",
   "maProvider": "https://newsapi.org/",
   "ipoProvider": "https://newsapi.org/",
   "worldProvider": "Yahoo!ニュース RSS（国際＋経済トピックス・見出しフィルタ）",
@@ -17,35 +17,35 @@
       "maMarket": "jp"
     },
     {
-      "title": "msw-core 1.1.3",
-      "url": "https://pypi.org/project/msw-core/1.1.3/",
-      "source": "Pypi.org",
-      "publishedAt": "2026-12-23T02:11:18Z",
-      "description": "Murine Shift Work acquisition stack: CLI, hardware, hooks, and logic.",
+      "title": "Trump and Jeffries discuss bipartisan priorities ahead of Dems’ takeover of Congress",
+      "url": "https://nypost.com/2026/12/23/us-news/trump-and-jeffries-discuss-bipartisan-priorities-ahead-of-dems-takeover-of-congress/",
+      "source": "New York Post",
+      "publishedAt": "2026-12-24T02:11:36Z",
+      "description": "“We’re going to work together with the Democrats,” Trump said. “We’re going to get a lot of things done.”",
       "maMarket": "us"
     },
     {
-      "title": "Zach LaVine Picks Miami Heat If Buyout Happens",
-      "url": "https://sportswiremiami.com/zach-lavine-picks-miami-heat-if-buyout-happens/",
-      "source": "Sportswiremiami.com",
-      "publishedAt": "2026-12-23T01:25:00Z",
-      "description": "Zach LaVine reportedly wants to join the Miami Heat if he leaves the Kings. Chris Mannix and Ethan Skolnick share the latest on his preferred destination.",
+      "title": "Palo Alto Networks to buy cybersecurity testing startup Terra for reported $550M",
+      "url": "https://siliconangle.com/2026/12/23/palo-alto-networks-to-buy-cybersecurity-testing-startup-terra-for-reported-550m/",
+      "source": "SiliconANGLE News",
+      "publishedAt": "2026-12-24T01:27:59Z",
+      "description": "Palo Alto Networks Inc. today announced plans to acquire Terra Security Inc., a startup that uses simulated cyberattacks to find software vulnerabilities. The companies didn’t disclose the acquisition price. CTech cited sources as saying that the transaction …",
       "maMarket": "us"
     },
     {
-      "title": "Marines Evaluate Shooter’s Belt to Inform Future Load-Bearing Requirements",
-      "url": "https://soldiersystems.net/2026/12/23/marines-evaluate-shooters-belt-to-inform-future-load-bearing-requirements/",
-      "source": "Soldiersystems.net",
-      "publishedAt": "2026-12-23T01:00:00Z",
-      "description": "MARINE CORPS AIR GROUND COMBAT CENTER TWENTYNINE PALMS, CALIFORNIA, UNITED STATES — Guided by Force Design’s blueprint for modernization, Portfolio Acquisition Executive (PAE) Marine Corps, through its Program Manager Combat Support Systems (PM CSS), is evalu…",
-      "maMarket": "us"
-    },
-    {
-      "title": "1973 Porsche 914 2.0",
-      "url": "https://bringatrailer.com/listing/1973-porsche-914-192/",
+      "title": "1998 Toyota Tacoma XtraCab V6 4×4 5-Speed at No Reserve",
+      "url": "https://bringatrailer.com/listing/1998-toyota-tacoma-63/",
       "source": "Bringatrailer.com",
-      "publishedAt": "2026-12-23T00:40:14Z",
-      "description": "This 1973 Porsche 914 was registered in Florida before its February 2022 acquisition by the selling dealer. Repainted in black with silver side stripes over black vinyl upholstery, the car is powered by an air-cooled 2.0L flat-four paired with a five-speed ma…",
+      "publishedAt": "2026-12-24T00:35:35Z",
+      "description": "This 1998 Toyota Tacoma XtraCab 4×4 was registered in Arizona and California before its 2022 acquisition by the seller, who has since added 100k of its 303k miles. Finished in black over gray cloth, the truck is powered by a 3.4-liter V6 linked with a five-sp…",
+      "maMarket": "us"
+    },
+    {
+      "title": "Manitoba drivers see 3% spike in insurance rates after regulator denies MPI's request for less",
+      "url": "https://www.cbc.ca/news/canada/manitoba/mpi-auto-insurance-rates-increase-2027-9.7473933",
+      "source": "CBC News",
+      "publishedAt": "2026-12-24T00:28:22Z",
+      "description": "Manitoba drivers will pay three per cent more in auto insurance rates next year. The Public Utilities Board ordered the hike to basic premiums in a decision that also chastised MPI for seeking too little in its rate request.",
       "maMarket": "us"
     }
   ],
@@ -57,17 +57,51 @@
       "publishedAt": "2026-12-22T16:07:34Z",
       "description": "A 118-Year-Old Carmaker Beat the Hottest AI IPO on Their First Day in the Nasdaq-100 General Motors (NASDAQ:GM | GM Price Prediction) and Anthropic (NASDAQ:ANT) began trading as Nasdaq-100 members on Monday, and the two stocks moved in opposite directions. Th…",
       "ipoMarket": "us"
-    },
-    {
-      "title": "Why Anthropic has crushed the broader AI trade since its November IPO",
-      "url": "https://www.businessinsider.com/anthropic-stock-crushed-ai-trade-nadsaq-100-inclusion-2026-12",
-      "source": "Business Insider",
-      "publishedAt": "2026-12-22T13:46:20Z",
-      "description": "It's been a brutal end of the year for the AI trade — for just about everyone except Anthropic, that is.",
-      "ipoMarket": "us"
     }
   ],
   "world": [
+    {
+      "title": "露 日本企業社長ら16人入国禁止に",
+      "url": "https://news.yahoo.co.jp/pickup/6607519?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-25T00:37:26.000Z",
+      "description": ""
+    },
+    {
+      "title": "ローマ教皇 聖夜のミサで祈り",
+      "url": "https://news.yahoo.co.jp/pickup/6607520?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-25T00:31:56.000Z",
+      "description": ""
+    },
+    {
+      "title": "コンゴ首都で洪水 100人超が死亡",
+      "url": "https://news.yahoo.co.jp/pickup/6607516?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-25T00:04:56.000Z",
+      "description": ""
+    },
+    {
+      "title": "半導体輸出規制 トランプ氏署名へ",
+      "url": "https://news.yahoo.co.jp/pickup/6607507?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-24T23:28:15.000Z",
+      "description": ""
+    },
+    {
+      "title": "紹興酒 本場の中国で復権の兆し",
+      "url": "https://news.yahoo.co.jp/pickup/6607498?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-24T21:56:38.000Z",
+      "description": ""
+    },
+    {
+      "title": "拘束記者と日本大使館3回目の面会",
+      "url": "https://news.yahoo.co.jp/pickup/6607422?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-24T04:17:54.000Z",
+      "description": ""
+    },
     {
       "title": "トランプ氏 イーストウッド氏追悼",
       "url": "https://news.yahoo.co.jp/pickup/6607402?source=rss",
@@ -80,48 +114,6 @@
       "url": "https://news.yahoo.co.jp/pickup/6607401?source=rss",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-24T00:18:53.000Z",
-      "description": ""
-    },
-    {
-      "title": "露とウでXマス一時停戦が始まる",
-      "url": "https://news.yahoo.co.jp/pickup/6607394?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-23T23:24:24.000Z",
-      "description": ""
-    },
-    {
-      "title": "露軍への偽装勧誘 タイ人救出要請",
-      "url": "https://news.yahoo.co.jp/pickup/6607391?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-23T22:59:49.000Z",
-      "description": ""
-    },
-    {
-      "title": "国連総会 暫定事務総長を任命",
-      "url": "https://news.yahoo.co.jp/pickup/6607389?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-23T22:35:33.000Z",
-      "description": ""
-    },
-    {
-      "title": "米中 貿易休戦6カ月延長で合意",
-      "url": "https://news.yahoo.co.jp/pickup/6607385?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-23T22:19:33.000Z",
-      "description": ""
-    },
-    {
-      "title": "中国の日本人学校 一部で存続危機",
-      "url": "https://news.yahoo.co.jp/pickup/6607346?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-23T09:13:58.000Z",
-      "description": ""
-    },
-    {
-      "title": "印 満員電車に客押し込む係採用へ",
-      "url": "https://news.yahoo.co.jp/pickup/6607326?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-23T07:22:35.000Z",
       "description": ""
     }
   ]
