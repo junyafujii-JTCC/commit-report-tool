@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T02:15:39.458Z",
+  "fetchedAt": "2026-12-26T02:05:39.152Z",
   "maProvider": "https://newsapi.org/",
   "ipoProvider": "https://newsapi.org/",
   "worldProvider": "Yahoo!ニュース RSS（国際＋経済トピックス・見出しフィルタ）",
@@ -17,49 +17,92 @@
       "maMarket": "jp"
     },
     {
-      "title": "Trump and Jeffries discuss bipartisan priorities ahead of Dems’ takeover of Congress",
-      "url": "https://nypost.com/2026/12/23/us-news/trump-and-jeffries-discuss-bipartisan-priorities-ahead-of-dems-takeover-of-congress/",
-      "source": "New York Post",
-      "publishedAt": "2026-12-24T02:11:36Z",
-      "description": "“We’re going to work together with the Democrats,” Trump said. “We’re going to get a lot of things done.”",
-      "maMarket": "us"
-    },
-    {
-      "title": "Palo Alto Networks to buy cybersecurity testing startup Terra for reported $550M",
-      "url": "https://siliconangle.com/2026/12/23/palo-alto-networks-to-buy-cybersecurity-testing-startup-terra-for-reported-550m/",
-      "source": "SiliconANGLE News",
-      "publishedAt": "2026-12-24T01:27:59Z",
-      "description": "Palo Alto Networks Inc. today announced plans to acquire Terra Security Inc., a startup that uses simulated cyberattacks to find software vulnerabilities. The companies didn’t disclose the acquisition price. CTech cited sources as saying that the transaction …",
-      "maMarket": "us"
-    },
-    {
-      "title": "1998 Toyota Tacoma XtraCab V6 4×4 5-Speed at No Reserve",
-      "url": "https://bringatrailer.com/listing/1998-toyota-tacoma-63/",
+      "title": "1991 Land Rover Defender 110 200Tdi 5-Speed",
+      "url": "https://bringatrailer.com/listing/1991-land-rover-defender-110-175/",
       "source": "Bringatrailer.com",
-      "publishedAt": "2026-12-24T00:35:35Z",
-      "description": "This 1998 Toyota Tacoma XtraCab 4×4 was registered in Arizona and California before its 2022 acquisition by the seller, who has since added 100k of its 303k miles. Finished in black over gray cloth, the truck is powered by a 3.4-liter V6 linked with a five-sp…",
+      "publishedAt": "2026-12-25T00:45:14Z",
+      "description": "This 1991 Land Rover Defender 110 is a left-hand-drive three-door wagon that was initially delivered to Spain and was imported to the United States at some point prior to the current owner's 2021 acquisition of the vehicle. Finished in orange over black vinyl…",
       "maMarket": "us"
     },
     {
-      "title": "Manitoba drivers see 3% spike in insurance rates after regulator denies MPI's request for less",
-      "url": "https://www.cbc.ca/news/canada/manitoba/mpi-auto-insurance-rates-increase-2027-9.7473933",
-      "source": "CBC News",
-      "publishedAt": "2026-12-24T00:28:22Z",
-      "description": "Manitoba drivers will pay three per cent more in auto insurance rates next year. The Public Utilities Board ordered the hike to basic premiums in a decision that also chastised MPI for seeking too little in its rate request.",
+      "title": "Spotted lanternfly honey stirs up strong reactions",
+      "url": "https://biztoc.com/x/b8e7b8935aebebff",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-25T00:19:14Z",
+      "description": "Many people on the East Coast might have noticed the colorful spotted lanternflies invading trees and buildings. One sweet side effect of this otherwise unpleasant takeover is the creation of spotted lanternfly honey. Digital producer Tim McPhillips explores …",
+      "maMarket": "us"
+    },
+    {
+      "title": "Spotted lanternfly honey stirs up strong reactions",
+      "url": "https://www.pbs.org/newshour/show/spotted-lanternfly-honey-stirs-up-strong-reactions",
+      "source": "PBS",
+      "publishedAt": "2026-12-24T23:30:03Z",
+      "description": "Many people on the East Coast might have noticed the colorful spotted lanternflies invading trees and buildings. One sweet side effect of this otherwise unpleasant takeover is the creation of spotted lanternfly honey. Digital producer Tim McPhillips explores …",
       "maMarket": "us"
     }
   ],
   "ipo": [
     {
-      "title": "A 118-Year-Old Carmaker Beat the Hottest AI IPO on Their First Day in the Nasdaq-100",
-      "url": "https://biztoc.com/x/9101b0c42578afd5",
+      "title": "What AlphaSense CEO Jack Kokko Can Do With $500 Million Before an IPO",
+      "url": "https://biztoc.com/x/4f1e6dc7afa2632a",
       "source": "Biztoc.com",
-      "publishedAt": "2026-12-22T16:07:34Z",
-      "description": "A 118-Year-Old Carmaker Beat the Hottest AI IPO on Their First Day in the Nasdaq-100 General Motors (NASDAQ:GM | GM Price Prediction) and Anthropic (NASDAQ:ANT) began trading as Nasdaq-100 members on Monday, and the two stocks moved in opposite directions. Th…",
+      "publishedAt": "2026-12-24T18:37:51Z",
+      "description": "Jack Kokko has spent much of his career building technology to change how Wall Street works. Now the founder and CEO of AlphaSense has lined up as much as $500 million in credit from some of Wall Street’s biggest institutions while the company is still privat…",
+      "ipoMarket": "us"
+    },
+    {
+      "title": "What AlphaSense CEO Jack Kokko Can Do With $500 Million Before an IPO",
+      "url": "https://observer.com/2026/12/alphasense-jack-kokko-500-million-credit-ipo/",
+      "source": "Observer",
+      "publishedAt": "2026-12-24T18:27:32Z",
+      "description": "The industry financing Kokko’s expansion is the one he needs to persuade to pay more for his software.",
+      "ipoMarket": "us"
+    },
+    {
+      "title": "SEC Asked Anthropic to Use Trump's 'Super Intelligence' Term in IPO Filing, and It Added the Phrase 27 Times",
+      "url": "https://www.ibtimes.com.au/sec-anthropic-super-intelligence-ipo-prospectus-1881789",
+      "source": "Ibtimes.com.au",
+      "publishedAt": "2026-12-24T15:40:26Z",
+      "description": "Newly released SEC correspondence shows Anthropic revised its IPO prospectus to use \"super intelligence\" after regulators cited its government ties and requested stronger AI risk disclosures.",
       "ipoMarket": "us"
     }
   ],
   "world": [
+    {
+      "title": "一時停戦終了直後に爆発音 キーウ",
+      "url": "https://news.yahoo.co.jp/pickup/6607648?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-26T01:55:44.000Z",
+      "description": ""
+    },
+    {
+      "title": "フィンランド 露のミサイル撃墜か",
+      "url": "https://news.yahoo.co.jp/pickup/6607639?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-26T00:12:00.000Z",
+      "description": ""
+    },
+    {
+      "title": "「大国復活」程遠く ロシアの現状",
+      "url": "https://news.yahoo.co.jp/pickup/6607631?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-25T23:05:25.000Z",
+      "description": ""
+    },
+    {
+      "title": "Xマス停戦 露とウ互いに違反主張",
+      "url": "https://news.yahoo.co.jp/pickup/6607614?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-25T13:35:22.000Z",
+      "description": ""
+    },
+    {
+      "title": "欧州27年は選挙イヤー 焦点は",
+      "url": "https://news.yahoo.co.jp/pickup/6607533?source=rss",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-25T02:33:39.000Z",
+      "description": ""
+    },
     {
       "title": "露 日本企業社長ら16人入国禁止に",
       "url": "https://news.yahoo.co.jp/pickup/6607519?source=rss",
@@ -79,41 +122,6 @@
       "url": "https://news.yahoo.co.jp/pickup/6607516?source=rss",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-25T00:04:56.000Z",
-      "description": ""
-    },
-    {
-      "title": "半導体輸出規制 トランプ氏署名へ",
-      "url": "https://news.yahoo.co.jp/pickup/6607507?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-24T23:28:15.000Z",
-      "description": ""
-    },
-    {
-      "title": "紹興酒 本場の中国で復権の兆し",
-      "url": "https://news.yahoo.co.jp/pickup/6607498?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-24T21:56:38.000Z",
-      "description": ""
-    },
-    {
-      "title": "拘束記者と日本大使館3回目の面会",
-      "url": "https://news.yahoo.co.jp/pickup/6607422?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-24T04:17:54.000Z",
-      "description": ""
-    },
-    {
-      "title": "トランプ氏 イーストウッド氏追悼",
-      "url": "https://news.yahoo.co.jp/pickup/6607402?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-24T00:36:33.000Z",
-      "description": ""
-    },
-    {
-      "title": "サンタクロース 北欧から出発",
-      "url": "https://news.yahoo.co.jp/pickup/6607401?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-24T00:18:53.000Z",
       "description": ""
     }
   ]
