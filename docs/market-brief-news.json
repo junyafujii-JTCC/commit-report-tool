@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T01:16:42.304Z",
+  "fetchedAt": "2026-12-28T01:58:24.862Z",
   "maProvider": "https://newsapi.org/",
   "ipoProvider": "https://newsapi.org/",
   "worldProvider": "Yahoo!ニュース RSS（国際＋経済トピックス・見出しフィルタ）",
@@ -17,53 +17,45 @@
       "maMarket": "jp"
     },
     {
-      "title": "Mike Tomlin’s latest Minecraft city tour includes nightclub called ‘Concussion’",
-      "url": "https://awfulannouncing.com/nfl/mike-tomlins-latest-minecraft-city-tour-includes-nightclub-called-concussion.html",
-      "source": "Awful Announcing",
-      "publishedAt": "2026-12-25T23:30:02Z",
-      "description": "Mike Tomlin’s Minecraft city is the gift that keeps on giving. We had a good feeling that Tomlin, the 2026 Awfulies winner for Best Talent Acquisition, would thrive as studio analyst for NBC’s Football Night in America. But we couldn’t have known how delightf…",
+      "title": "Zach LaVine Reluctant to Take Buyout From Kings",
+      "url": "https://heavy.com/sports/nba/sacramento-kings/zach-lavine-reluctant-to-take-buyout/",
+      "source": "Heavy.com",
+      "publishedAt": "2026-12-27T00:31:26Z",
+      "description": "Sacramento Kings veteran shooting guard Zach LaVine is reluctant to accept a buyout where he would be asked to give back money. The post Zach LaVine Reluctant to Take Buyout From Kings appeared first on HEAVY.",
       "maMarket": "us"
     },
     {
-      "title": "2Sdxrt3all – 2s Takeover (2026)",
-      "url": "https://post.rlsbb.cc/2sdxrt3all-2s-takeover-2026/",
-      "source": "Rlsbb.cc",
-      "publishedAt": "2026-12-25T22:26:48Z",
-      "description": "Tracklist: 2Sdxrt3all - 2s Takeover (2026):01 - We can02 - Me or u03 - Huny bun04 - Got my sucks05 - Fire drill roccet (feat. Bxbyj2S)06 - Maybach sound (feat. iam3hard)07 - Devin08 - U want09 - 2S2D (feat. Bxbyj2S, 2sroccet)10 - Mad spot11 - Go getter12 - Tr…",
+      "title": "pydaq 0.0.9",
+      "url": "https://pypi.org/project/pydaq/0.0.9/",
+      "source": "Pypi.org",
+      "publishedAt": "2026-12-26T22:23:19Z",
+      "description": "Experimental data acquisition, signal generation, system identification and control with Python, Arduino and NI-DAQ.",
       "maMarket": "us"
     },
     {
-      "title": "He Takes a Buyout at 64 and Claims Social Security With Alimony Still Due. His Ex Calls It a Dodge, and the Court Calls It Retirement",
-      "url": "https://biztoc.com/x/9790d20eae498955",
+      "title": "Why Capital One Financial (COF) Is Getting Attention Today",
+      "url": "https://biztoc.com/x/fab92a7e13c39195",
       "source": "Biztoc.com",
-      "publishedAt": "2026-12-25T22:11:53Z",
-      "description": "He Takes a Buyout at 64 and Claims Social Security With Alimony Still Due. His Ex Calls It a Dodge, and the Court Calls It Retirement Take a hypothetical man earning $120,000 a year who takes a voluntary early retirement package at 64. The package pays about …",
-      "maMarket": "us"
-    },
-    {
-      "title": "New AirDrop Attack Shows Why You Should Update Your iPhone",
-      "url": "https://www.iphoneincanada.ca/2026/12/25/iphone-airdrop-security-flaw-ios-27-3-1/",
-      "source": "iPhone in Canada",
-      "publishedAt": "2026-12-25T21:23:05Z",
-      "description": "Security researchers demonstrated an iPhone takeover using AirDrop without a single tap. Apple patched the underlying flaw in iOS 27.3.1.",
+      "publishedAt": "2026-12-26T22:00:43Z",
+      "description": "Capital One Financial (COF) has moved firmly into post-deal mode after closing its acquisition of Discover and Brex, folding in 24 million new cardholders and a broader payments network. Recent trading tells a mixed story for Capital One Financial. The 1 day …",
       "maMarket": "us"
     }
   ],
   "ipo": [
+    {
+      "title": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027",
+      "url": "https://biztoc.com/x/855a5bc943fa2aa9",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-26T11:16:03Z",
+      "description": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027. If you bought shares of Anthropic (NASDAQ:ANT) at its $83 IPO price in November, you're sitting on a big gain. The AI stock closed at almost $…",
+      "ipoMarket": "us"
+    },
     {
       "title": "After 'doubts' hit Oracle’s $300 billion deal with Sam Altman’s OpenAI, one of Japan’s richest man’s SoftBank stalls IPO for $500 billion Ohio data centre amid rising borrowing costs and…",
       "url": "https://timesofindia.indiatimes.com/technology/tech-news/after-doubts-hit-oracles-300-billion-deal-with-sam-altmans-openai-one-of-japans-richest-mans-softbank-stalls-ipo-for-500-billion-ohio-data-centre-amid-rising-borrowing-costs-and/articleshow/137038424.cms",
       "source": "The Times of India",
       "publishedAt": "2026-12-25T10:40:13Z",
       "description": "SoftBank paused SB Energy's IPO plans amid financing concerns around an Ohio AI data centre project. The delay could complicate funding, while higher borrowing costs spur backup capacity plans in Malaysia. Oracle's $300 billion computing agreement depends hea…",
-      "ipoMarket": "us"
-    },
-    {
-      "title": "What AlphaSense CEO Jack Kokko Can Do With $500 Million Before an IPO",
-      "url": "https://biztoc.com/x/4f1e6dc7afa2632a",
-      "source": "Biztoc.com",
-      "publishedAt": "2026-12-24T18:37:51Z",
-      "description": "Jack Kokko has spent much of his career building technology to change how Wall Street works. Now the founder and CEO of AlphaSense has lined up as much as $500 million in credit from some of Wall Street’s biggest institutions while the company is still privat…",
       "ipoMarket": "us"
     },
     {
@@ -85,59 +77,59 @@
   ],
   "world": [
     {
-      "title": "露が大規模攻撃準備か ウ側が警告",
-      "url": "https://news.yahoo.co.jp/pickup/6607753?source=rss",
+      "title": "半導体輸出規制 米大統領が容認へ",
+      "url": "https://news.yahoo.co.jp/pickup/6607876?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-27T00:05:57.000Z",
+      "publishedAt": "2026-12-28T00:08:17.000Z",
       "description": ""
     },
     {
-      "title": "米5割「中国国力は対等以上」調査",
-      "url": "https://news.yahoo.co.jp/pickup/6607708?source=rss",
+      "title": "パリ百貨店BHV 170年の歴史に幕",
+      "url": "https://news.yahoo.co.jp/pickup/6607870?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-26T10:56:46.000Z",
+      "publishedAt": "2026-12-27T23:25:05.000Z",
       "description": ""
     },
     {
-      "title": "イラン国会議長 中国との結束強調",
-      "url": "https://news.yahoo.co.jp/pickup/6607687?source=rss",
+      "title": "大法院長弾劾で中高生らデモ 韓国",
+      "url": "https://news.yahoo.co.jp/pickup/6607839?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-26T08:32:07.000Z",
+      "publishedAt": "2026-12-27T12:49:19.000Z",
       "description": ""
     },
     {
-      "title": "米の半導体規制案 中国が報復表明",
-      "url": "https://news.yahoo.co.jp/pickup/6607684?source=rss",
+      "title": "イスラエルでデモ 暴徒100人逮捕",
+      "url": "https://news.yahoo.co.jp/pickup/6607829?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-26T08:12:43.000Z",
+      "publishedAt": "2026-12-27T11:37:32.000Z",
       "description": ""
     },
     {
-      "title": "夜の踊り子で話題の少年 日常一変",
-      "url": "https://news.yahoo.co.jp/pickup/6607678?source=rss",
+      "title": "米で麻雀ブーム 独自ルールも",
+      "url": "https://news.yahoo.co.jp/pickup/6607800?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-26T06:47:07.000Z",
+      "publishedAt": "2026-12-27T07:52:10.000Z",
       "description": ""
     },
     {
-      "title": "一時停戦終了直後に爆発音 キーウ",
-      "url": "https://news.yahoo.co.jp/pickup/6607648?source=rss",
+      "title": "露が「挑発」 防衛強化を急ぐ欧州",
+      "url": "https://news.yahoo.co.jp/pickup/6607792?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-26T01:55:44.000Z",
+      "publishedAt": "2026-12-27T06:33:10.000Z",
       "description": ""
     },
     {
-      "title": "フィンランド 露のミサイル撃墜か",
-      "url": "https://news.yahoo.co.jp/pickup/6607639?source=rss",
+      "title": "コンゴ エボラ死者‌7000人超える",
+      "url": "https://news.yahoo.co.jp/pickup/6607764?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-26T00:12:00.000Z",
+      "publishedAt": "2026-12-27T01:43:22.000Z",
       "description": ""
     },
     {
-      "title": "「大国復活」程遠く ロシアの現状",
-      "url": "https://news.yahoo.co.jp/pickup/6607631?source=rss",
+      "title": "中国で焼却場乱立 ごみ奪い合いも",
+      "url": "https://news.yahoo.co.jp/pickup/6607762?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-25T23:05:25.000Z",
+      "publishedAt": "2026-12-27T01:27:43.000Z",
       "description": ""
     }
   ]
