@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T01:58:24.862Z",
+  "fetchedAt": "2026-12-29T04:09:16.195Z",
   "maProvider": "https://newsapi.org/",
   "ipoProvider": "https://newsapi.org/",
   "worldProvider": "Yahoo!ニュース RSS（国際＋経済トピックス・見出しフィルタ）",
@@ -17,37 +17,53 @@
       "maMarket": "jp"
     },
     {
-      "title": "Zach LaVine Reluctant to Take Buyout From Kings",
-      "url": "https://heavy.com/sports/nba/sacramento-kings/zach-lavine-reluctant-to-take-buyout/",
-      "source": "Heavy.com",
-      "publishedAt": "2026-12-27T00:31:26Z",
-      "description": "Sacramento Kings veteran shooting guard Zach LaVine is reluctant to accept a buyout where he would be asked to give back money. The post Zach LaVine Reluctant to Take Buyout From Kings appeared first on HEAVY.",
+      "title": "SMBC to raise Yes Bank stake above 51% — why Japan’s biggest banks are eyeing Indian lenders",
+      "url": "https://www.livemint.com/companies/news/smbc-to-raise-yes-bank-stake-above-51-why-japan-s-biggest-banks-are-eyeing-indian-lenders-11798427881498.html",
+      "source": "Livemint",
+      "publishedAt": "2026-12-28T03:38:11Z",
+      "description": "Sumitomo Mitsui Banking Corporation plans to raise its stake in Yes Bank from 24.99% to 51% through a deal valued at more than 1.3 trillion yen, including an open offer for minority shareholders. The acquisition would make Yes Bank a subsidiary, with an offic…",
       "maMarket": "us"
     },
     {
-      "title": "pydaq 0.0.9",
-      "url": "https://pypi.org/project/pydaq/0.0.9/",
-      "source": "Pypi.org",
-      "publishedAt": "2026-12-26T22:23:19Z",
-      "description": "Experimental data acquisition, signal generation, system identification and control with Python, Arduino and NI-DAQ.",
+      "title": "HDFC Bank down 13% YTD, set to snap 12-yr winning run; what does 2027 hold?",
+      "url": "https://www.business-standard.com/markets/news/hdfc-bank-share-price-down-13-ytd-set-to-snap-12-year-winning-run-what-does-2027-hold-126122800063_1.html",
+      "source": "Business Standard",
+      "publishedAt": "2026-12-28T02:03:01Z",
+      "description": "Analysts are cautiously optimistic about HDFC Bank for 2027, with the focus gradually shifting from post-merger consolidation to sustainable earnings growth and profitability expansion.",
       "maMarket": "us"
     },
     {
-      "title": "Why Capital One Financial (COF) Is Getting Attention Today",
-      "url": "https://biztoc.com/x/fab92a7e13c39195",
+      "title": "Investors promise to pay utility fines in $160,000 ad push for Thames Water takeover",
+      "url": "https://biztoc.com/x/3b07d8754ec86525",
       "source": "Biztoc.com",
-      "publishedAt": "2026-12-26T22:00:43Z",
-      "description": "Capital One Financial (COF) has moved firmly into post-deal mode after closing its acquisition of Discover and Brex, folding in 24 million new cardholders and a broader payments network. Recent trading tells a mixed story for Capital One Financial. The 1 day …",
+      "publishedAt": "2026-12-28T01:08:34Z",
+      "description": "Investment firms seeking to take over the water company serving London, England, have spent £126,000 (about $160,000) on social media ads promising to pay the utility's fines, even as customers face rising bills and the company's finances unravel. The campaig…",
+      "maMarket": "us"
+    },
+    {
+      "title": "Credit card devaluations: More benefit cuts expected in 2027; should you reassess your card?",
+      "url": "https://m.economictimes.com/wealth/spend/credit-card-devaluations-more-benefit-cuts-expected-in-2027-should-you-reassess-your-card/articleshow/137041781.cms",
+      "source": "Economictimes.com",
+      "publishedAt": "2026-12-28T01:00:00Z",
+      "description": "Credit card changes in 2026: Choose credit cards for their utility, not their perceived prestige. Banks will keep introducing attractive benefits to acquire customers, but they will also keep withdrawing or modifying them when the economics stop working.",
       "maMarket": "us"
     }
   ],
   "ipo": [
     {
-      "title": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027",
-      "url": "https://biztoc.com/x/855a5bc943fa2aa9",
+      "title": "Weeks Before Apple Bought NeXT for $429 Million, Steve Jobs Was Prepping a Dot-Com IPO",
+      "url": "https://lockergnome.com/steve-jobs-next-dot-com-ipo-before-apple-acquisition/",
+      "source": "Lockergnome.com",
+      "publishedAt": "2026-12-28T03:59:46Z",
+      "description": "After burning through $273 million in losses, Steve Jobs tried to turn his struggling software company into a Wall Street web darling right as Apple's own operating system collapsed.",
+      "ipoMarket": "us"
+    },
+    {
+      "title": "TORM (CPSE:TRMD A) Stock May Look Stretched After Nasdaq IPO Pricing Update",
+      "url": "https://biztoc.com/x/d2e5e444d1d88bee",
       "source": "Biztoc.com",
-      "publishedAt": "2026-12-26T11:16:03Z",
-      "description": "Bought Anthropic at Its $83 IPO Price? Here's What Wall Street Thinks the AI Stock Will Be Worth by the End of 2027. If you bought shares of Anthropic (NASDAQ:ANT) at its $83 IPO price in November, you're sitting on a big gain. The AI stock closed at almost $…",
+      "publishedAt": "2026-12-27T03:54:10Z",
+      "description": "TORM has been on a remarkable run in recent years, which naturally raises a blunt question for anyone looking at the ticker today. Is the current share price in line with the cash flows that the business is expected to produce, or has sentiment moved ahead of…",
       "ipoMarket": "us"
     },
     {
@@ -57,79 +73,63 @@
       "publishedAt": "2026-12-25T10:40:13Z",
       "description": "SoftBank paused SB Energy's IPO plans amid financing concerns around an Ohio AI data centre project. The delay could complicate funding, while higher borrowing costs spur backup capacity plans in Malaysia. Oracle's $300 billion computing agreement depends hea…",
       "ipoMarket": "us"
-    },
-    {
-      "title": "What AlphaSense CEO Jack Kokko Can Do With $500 Million Before an IPO",
-      "url": "https://observer.com/2026/12/alphasense-jack-kokko-500-million-credit-ipo/",
-      "source": "Observer",
-      "publishedAt": "2026-12-24T18:27:32Z",
-      "description": "The industry financing Kokko’s expansion is the one he needs to persuade to pay more for his software.",
-      "ipoMarket": "us"
-    },
-    {
-      "title": "SEC Asked Anthropic to Use Trump's 'Super Intelligence' Term in IPO Filing, and It Added the Phrase 27 Times",
-      "url": "https://www.ibtimes.com.au/sec-anthropic-super-intelligence-ipo-prospectus-1881789",
-      "source": "Ibtimes.com.au",
-      "publishedAt": "2026-12-24T15:40:26Z",
-      "description": "Newly released SEC correspondence shows Anthropic revised its IPO prospectus to use \"super intelligence\" after regulators cited its government ties and requested stronger AI risk disclosures.",
-      "ipoMarket": "us"
     }
   ],
   "world": [
     {
-      "title": "半導体輸出規制 米大統領が容認へ",
-      "url": "https://news.yahoo.co.jp/pickup/6607876?source=rss",
+      "title": "米のキューバ攻撃 夜間の奇襲作戦",
+      "url": "https://news.yahoo.co.jp/pickup/6608028?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-28T00:08:17.000Z",
+      "publishedAt": "2026-12-29T03:24:49.000Z",
       "description": ""
     },
     {
-      "title": "パリ百貨店BHV 170年の歴史に幕",
-      "url": "https://news.yahoo.co.jp/pickup/6607870?source=rss",
+      "title": "韓国機事故2年 政府と遺族に溝",
+      "url": "https://news.yahoo.co.jp/pickup/6608027?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-27T23:25:05.000Z",
+      "publishedAt": "2026-12-29T03:23:03.000Z",
       "description": ""
     },
     {
-      "title": "大法院長弾劾で中高生らデモ 韓国",
-      "url": "https://news.yahoo.co.jp/pickup/6607839?source=rss",
+      "title": "国際法違反との批判 米大統領反発",
+      "url": "https://news.yahoo.co.jp/pickup/6608017?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-27T12:49:19.000Z",
+      "publishedAt": "2026-12-29T01:47:18.000Z",
       "description": ""
     },
     {
-      "title": "イスラエルでデモ 暴徒100人逮捕",
-      "url": "https://news.yahoo.co.jp/pickup/6607829?source=rss",
+      "title": "爆発音 現地邦人語るキューバ攻撃",
+      "url": "https://news.yahoo.co.jp/pickup/6608009?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-27T11:37:32.000Z",
+      "publishedAt": "2026-12-29T00:06:15.000Z",
       "description": ""
     },
     {
-      "title": "米で麻雀ブーム 独自ルールも",
-      "url": "https://news.yahoo.co.jp/pickup/6607800?source=rss",
+      "title": "中国飲食店 ダンスで集客過熱気味",
+      "url": "https://news.yahoo.co.jp/pickup/6608006?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-27T07:52:10.000Z",
+      "publishedAt": "2026-12-28T23:31:36.000Z",
       "description": ""
     },
     {
-      "title": "露が「挑発」 防衛強化を急ぐ欧州",
-      "url": "https://news.yahoo.co.jp/pickup/6607792?source=rss",
+      "title": "キューバ大統領 威圧下の対話拒否",
+      "url": "https://news.yahoo.co.jp/pickup/6607998?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-27T06:33:10.000Z",
+      "publishedAt": "2026-12-28T22:49:25.000Z",
       "description": ""
     },
     {
-      "title": "コンゴ エボラ死者‌7000人超える",
-      "url": "https://news.yahoo.co.jp/pickup/6607764?source=rss",
+      "title": "米大統領 キューバ攻撃の成功強調",
+      "url": "https://news.yahoo.co.jp/pickup/6607992?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-27T01:43:22.000Z",
+      "publishedAt": "2026-12-28T22:09:51.000Z",
       "description": ""
     },
     {
-      "title": "中国で焼却場乱立 ごみ奪い合いも",
-      "url": "https://news.yahoo.co.jp/pickup/6607762?source=rss",
+      "title": "中国・ロシア キューバ攻撃を非難",
+      "url": "https://news.yahoo.co.jp/pickup/6607981?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-27T01:27:43.000Z",
+      "publishedAt": "2026-12-28T13:25:24.000Z",
       "description": ""
     }
   ]
