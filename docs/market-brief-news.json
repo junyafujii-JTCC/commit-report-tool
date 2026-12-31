@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T02:31:10.483Z",
+  "fetchedAt": "2026-12-31T02:18:28.887Z",
   "maProvider": "https://newsapi.org/",
   "ipoProvider": "https://newsapi.org/",
   "worldProvider": "Yahoo!ニュース RSS（国際＋経済トピックス・見出しフィルタ）",
@@ -9,39 +9,63 @@
   ],
   "ma": [
     {
-      "title": "Jeff Deutchman Exits Neon After 9 Years",
-      "url": "https://www.thewrap.com/industry-news/business/neon-jeff-deutchman-exit/",
-      "source": "TheWrap",
-      "publishedAt": "2026-12-29T01:57:21Z",
-      "description": "The longtime president of acquisition, production and development was a founding member of the studio when it launched in 2017 The post Jeff Deutchman Exits Neon After 9 Years appeared first on TheWrap.",
+      "title": "Yes, Boston can acquire a player on a vet minimum deal after a buyout and stay under the tax. The Celtics can't exceed their first-apron har",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/29/boston-celtics-yes-acquire-player-vet-minimum-deal-after-buyout-stay-under-tax/93417880007/",
+      "source": "Hoops Hype",
+      "publishedAt": "2026-12-30T01:50:16Z",
+      "description": "Keith Smith: Yes, Boston can acquire a player on a vet minimum deal after a buyout and stay under the tax. The Celtics can't exceed their first-apron",
       "maMarket": "us"
     },
     {
-      "title": "Celtics Put on Notice as ESPN Reveals 76ers’ Projected Anthony Davis Trade Package",
-      "url": "https://heavy.com/sports/nba/boston-celtics/celtics-76ers-anthony-davis-trade-package/",
-      "source": "Heavy.com",
-      "publishedAt": "2026-12-29T01:43:00Z",
-      "description": "ESPN's projected Anthony Davis trade package gives the 76ers a possible path to acquire the star, putting the Celtics' plans in focus. The post Celtics Put on Notice as ESPN Reveals 76ers’ Projected Anthony Davis Trade Package appeared first on HEAVY.",
+      "title": "Kentucky QB Kenny Minchey drops transfer portal bombshell before bowl game, sets up potential contract fight",
+      "url": "https://www.foxnews.com/outkick-sports/kentucky-qb-kenny-minchey-drops-transfer-portal-bombshell-bowl-game-sets-up-potential-contract-fight",
+      "source": "Fox News",
+      "publishedAt": "2026-12-30T01:36:45Z",
+      "description": "USC's Luke Wafle skipped the bowl game and faces a buyout, mirroring Kenny Minchey's transfer portal exit from Kentucky before the Music City Bowl.",
       "maMarket": "us"
     },
     {
-      "title": "MTN acquires Mafab spectrum in N754bn deal",
-      "url": "https://punchng.com/mtn-acquires-mafab-spectrum-in-n754bn-deal/",
-      "source": "The Punch",
-      "publishedAt": "2026-12-29T01:25:39Z",
-      "description": "NCC clears MTN Nigeria’s N754bn acquisition of Mafab’s 2.1GHz and 3.5GHz spectrum, boosting capacity for its 4G and 5G networks and home broadband. Read More: https://punchng.com/mtn-acquires-mafab-spectrum-in-n754bn-deal/",
+      "title": "Stephen Curry, Anthony Davis and the 65-game trap Golden State must avoid",
+      "url": "https://clutchpoints.com/nba/golden-state-warriors/stephen-curry-anthony-davis-and-the-65-game-trap-golden-state-must-avoid",
+      "source": "ClutchPoints",
+      "publishedAt": "2026-12-30T01:32:54Z",
+      "description": "Golden State just made the boldest win-now move of Stephen Curry’s late prime, and the timing could hardly feel crueler. The Warriors agreed Tuesday to acquire Anthony Davis from Washington for Draymond Green, Kristaps Porzingis, Moses Moody and an unprotecte…",
       "maMarket": "us"
     },
     {
-      "title": "Neon’s Jeff Deutchman to Exit Studio After Nearly a Decade",
-      "url": "https://variety.com/2026/film/news/neons-jeff-deutchman-exit-president-acquisition-development-1236985393/",
-      "source": "Variety",
-      "publishedAt": "2026-12-29T01:18:31Z",
-      "description": "Jeff Deutchman, president of acquisition, production and development at Neon, is set to step down from his role at the end of the year after almost a decade at the studio, Variety has confirmed. “After ten remarkable years, I’ve decided to leave Neon,” Deutch…",
+      "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+      "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro",
+      "source": "Al Jazeera English",
+      "publishedAt": "2026-12-30T01:13:25Z",
+      "description": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro's tenure.",
       "maMarket": "us"
     }
   ],
   "ipo": [
+    {
+      "title": "Wall Street banks shrug off IPO trading weakness with fee bonanza",
+      "url": "https://biztoc.com/x/f19ed9a624b6e136",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-29T15:38:50Z",
+      "description": "Investment banks’ revenues from listings soar 55% from the previous year to $3.7bn",
+      "ipoMarket": "us"
+    },
+    {
+      "title": "Is Anthropic Stock a Buy Now? ANT Is Up 86% From Its IPO Price, but a Big Share Unlock Hits on Jan. 5",
+      "url": "https://www.ibtimes.com.au/anthropic-stock-rally-valuation-investor-risks-1882261",
+      "source": "Ibtimes.com.au",
+      "publishedAt": "2026-12-29T13:25:08Z",
+      "description": "Anthropic's shares have surged since their IPO, but investors are weighing the company's rapid growth against its high valuation, losses, competition and upcoming share releases.",
+      "ipoMarket": "us"
+    },
+    {
+      "title": "Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan",
+      "url": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/",
+      "source": "SiliconANGLE News",
+      "publishedAt": "2026-12-29T03:32:20Z",
+      "description": "Prospective investors in OpenAI Group PBC’s initial public offering are reportedly having second thoughts about the idea amid concerns that its revenue simply doesn’t justify its proposed valuation, according to a report by the Financial Times today. The repo…",
+      "ipoMarket": "us"
+    },
     {
       "title": "AI Wars: OpenAI Faces 2027 Crunch to Outpace Anthropic and Justify Trillion-Dollar IPO",
       "url": "https://www.breitbart.com/tech/2026/12/28/ai-wars-openai-faces-2027-crunch-to-outpace-anthropic-and-justify-trillion-dollar-ipo/",
@@ -49,93 +73,70 @@
       "publishedAt": "2026-12-28T17:00:11Z",
       "description": "Investors say OpenAI must cut costs and prove it can turn its enormous user base into revenue if it wants to pull off an IPO of $1 trillion or more in 2027, according to the Financial Times. The post AI Wars: OpenAI Faces 2027 Crunch to Outpace Anthropic and …",
       "ipoMarket": "us"
-    },
-    {
-      "title": "Elon Musk, Jensen Huang, Hollywood and big pharma — these were 2026’s surprise winners and losers in business",
-      "url": "https://biztoc.com/x/fdc4f5686a1096f0",
-      "source": "Biztoc.com",
-      "publishedAt": "2026-12-28T11:39:25Z",
-      "description": "It was a year of big numbers and even bigger surprises in business — and it wasn't just artificial intelligence that was wowing Wall Street. Elon Musk pulled off an $86 billion initial public offering — only to be outdone five months later by Dario and Daniel…",
-      "ipoMarket": "us"
-    },
-    {
-      "title": "Weeks Before Apple Bought NeXT for $429 Million, Steve Jobs Was Prepping a Dot-Com IPO",
-      "url": "https://lockergnome.com/steve-jobs-next-dot-com-ipo-before-apple-acquisition/",
-      "source": "Lockergnome.com",
-      "publishedAt": "2026-12-28T03:59:46Z",
-      "description": "After burning through $273 million in losses, Steve Jobs tried to turn his struggling software company into a Wall Street web darling right as Apple's own operating system collapsed.",
-      "ipoMarket": "us"
     }
   ],
   "world": [
     {
-      "title": "米国民58%キューバ攻撃反対 米紙",
-      "url": "https://news.yahoo.co.jp/pickup/6608134?source=rss",
+      "title": "キューバ大統領 米国に降伏しない",
+      "url": "https://news.yahoo.co.jp/pickup/6608276?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-30T00:53:50.000Z",
+      "publishedAt": "2026-12-31T02:07:25.000Z",
       "description": ""
     },
     {
-      "title": "中国海警船 一部を南シナ海に融通",
-      "url": "https://news.yahoo.co.jp/pickup/6608130?source=rss",
+      "title": "キューバ攻撃 バンス副大統領沈黙",
+      "url": "https://news.yahoo.co.jp/pickup/6608270?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-30T00:08:57.000Z",
+      "publishedAt": "2026-12-31T01:12:10.000Z",
       "description": ""
     },
     {
-      "title": "正恩氏 トランプ氏に今も良い感情",
-      "url": "https://news.yahoo.co.jp/pickup/6608127?source=rss",
+      "title": "米露首脳 ウ和平交渉の再開へ調整",
+      "url": "https://news.yahoo.co.jp/pickup/6608266?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-30T00:02:24.000Z",
+      "publishedAt": "2026-12-31T00:21:27.000Z",
       "description": ""
     },
     {
-      "title": "安保理で米孤立 キューバ攻撃巡り",
-      "url": "https://news.yahoo.co.jp/pickup/6608112?source=rss",
+      "title": "香港の駅構内に不審物 邦人を逮捕",
+      "url": "https://news.yahoo.co.jp/pickup/6608261?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-29T22:31:07.000Z",
+      "publishedAt": "2026-12-30T23:57:47.000Z",
       "description": ""
     },
     {
-      "title": "ロシア クマによる死者前年比6倍",
-      "url": "https://news.yahoo.co.jp/pickup/6608103?source=rss",
+      "title": "米キューバ系住民 期待と不安の声",
+      "url": "https://news.yahoo.co.jp/pickup/6608222?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-29T14:01:44.000Z",
+      "publishedAt": "2026-12-30T11:46:57.000Z",
       "description": ""
     },
     {
-      "title": "露大統領 軍のミス認める異例対応",
-      "url": "https://news.yahoo.co.jp/pickup/6608087?source=rss",
+      "title": "キューバ攻撃制限 米下院採決調整",
+      "url": "https://news.yahoo.co.jp/pickup/6608215?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-29T11:58:44.000Z",
+      "publishedAt": "2026-12-30T10:52:03.000Z",
       "description": ""
     },
     {
-      "title": "ヨーカ堂 中国法人株式9割を譲渡",
-      "url": "https://news.yahoo.co.jp/pickup/6608085?source=rss",
+      "title": "住宅ローン10年固定 3行金利下げ",
+      "url": "https://news.yahoo.co.jp/pickup/6608203?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-29T11:40:44.000Z",
+      "publishedAt": "2026-12-30T09:21:30.000Z",
       "description": ""
     },
     {
-      "title": "なぜ円安は続く 日本経済の現状",
-      "url": "https://news.yahoo.co.jp/pickup/6608074?source=rss",
+      "title": "米がキューバに追加攻撃警告 報道",
+      "url": "https://news.yahoo.co.jp/pickup/6608180?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-29T09:52:35.000Z",
+      "publishedAt": "2026-12-30T07:07:17.000Z",
       "description": ""
     },
     {
-      "title": "米のキューバ攻撃 夜間の奇襲作戦",
-      "url": "https://news.yahoo.co.jp/pickup/6608028?source=rss",
+      "title": "スパイ同義に指定 故郷露に帰れず",
+      "url": "https://news.yahoo.co.jp/pickup/6608155?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-29T03:24:49.000Z",
-      "description": ""
-    },
-    {
-      "title": "韓国機事故2年 政府と遺族に溝",
-      "url": "https://news.yahoo.co.jp/pickup/6608027?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-29T03:23:03.000Z",
+      "publishedAt": "2026-12-30T03:47:55.000Z",
       "description": ""
     }
   ]
