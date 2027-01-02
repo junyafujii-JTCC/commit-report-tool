@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T02:31:29.666Z",
+  "fetchedAt": "2027-01-02T02:29:40.209Z",
   "maProvider": "https://newsapi.org/",
   "ipoProvider": "https://newsapi.org/",
   "worldProvider": "Yahoo!ニュース RSS（国際＋経済トピックス・見出しフィルタ）",
@@ -9,39 +9,47 @@
   ],
   "ma": [
     {
-      "title": "National Grid proposes rate hike; NY, US lawmakers push back",
-      "url": "https://www.dailygazette.com/news/business/national-grid-rate-increase-utility-lawmakers-push/article_b5daf1d2-9bfd-4dc7-bbe6-002837629257.html",
-      "source": "The Daily Gazette",
-      "publishedAt": "2026-12-31T02:00:21Z",
-      "description": "National Grid seeks a 7.8% gas and 5.1% electric rate hike for April 2028. Assemblymember Santabarbara is now pushing for a state takeover of the utility.",
+      "title": "The FAA secures the option to buy potential 10% stake in AI startup Air Space Intelligence",
+      "url": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/",
+      "source": "SiliconANGLE News",
+      "publishedAt": "2027-01-01T02:04:34Z",
+      "description": "The U.S. government is lining up one more potential startup deal, with the Federal Aviation Administration acquiring a warrant that gives it the option to acquire stock in the artificial intelligence firm Air Space Intelligence Inc. According to the FAA, the …",
       "maMarket": "us"
     },
     {
-      "title": "‘They Would Run Away From This Deal in a Second,’ Mark Cuban Just Wrote of UnitedHealth’s Latest Takeover Bid. Here’s the Math for a 71-Year-Old Retiree on One of Its Medicare Plans Who Needs Both Cataracts Removed",
-      "url": "https://biztoc.com/x/8a39479d09f26e66",
-      "source": "Biztoc.com",
-      "publishedAt": "2026-12-31T01:47:34Z",
-      "description": "‘They Would Run Away From This Deal in a Second,’ Mark Cuban Just Wrote of UnitedHealth’s Latest Takeover Bid. Here’s the Math for a 71-Year-Old Retiree on One of Its Medicare Plans Who Needs Both Cataracts Removed “They would run away from this deal in a sec…",
+      "title": "‘(Stephen) Curry Has a 6’10+ Teammate!!!’ ‘Its Ring Season’ – Warriors Fans Hyped as Anthony Davis Trade Becomes Official",
+      "url": "https://www.profootballnetwork.com/nba/warriors-fans-hyped-anthony-davis-trade-official/",
+      "source": "Pro Football Network",
+      "publishedAt": "2027-01-01T00:30:28Z",
+      "description": "The Golden State Warriors’ blockbuster trade is finally done. Two days after the team agreed to acquire Anthony Davis, the deal cleared on New Year’s Eve.",
       "maMarket": "us"
     },
     {
-      "title": "“Y’all tryna make Steph the villain so bad”: Fans React as Steph Curry’s Private Feelings on Draymond Green – Anthony Davis Trade Emerge",
-      "url": "https://collegefootballnetwork.com/nba/yall-tryna-make-steph-the-villain-so-bad-fans-react-as-steph-currys-private-feelings-on-draymond-green-anthony-davis-trade-emerge/",
-      "source": "Collegefootballnetwork.com",
-      "publishedAt": "2026-12-31T01:35:56Z",
-      "description": "The Golden State Warriors parted ways with longtime forward Draymond Green in a package deal to acquire Anthony Davis from the Washington Wizards on Tuesday. Leading up to the trade, Green had been at the forefront of trade rumors for much of the offseason, a…",
+      "title": "After Shoffr, can debt-backed mobility fleets make the math work?",
+      "url": "https://www.livemint.com/companies/after-shoffr-can-debt-backed-mobility-fleets-make-the-math-work-11798617556996.html",
+      "source": "Livemint",
+      "publishedAt": "2027-01-01T00:10:13Z",
+      "description": "Shoffr’s shutdown highlights the challenges facing India’s asset-heavy mobility startups: high vehicle costs, expensive debt, and difficulty keeping fleets busy. Premium electric cars cost far more to acquire than their fares can recover, while thin utilizati…",
       "maMarket": "us"
     },
     {
-      "title": "Trump vetoes infrastructure amendment ahead of Democratic takeover of Congress",
-      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/31/trump-vetoes-infrastructure-amendment-ahead-of-democratic-takeover-of-congress",
-      "source": "Free Malaysia Today",
-      "publishedAt": "2026-12-31T01:21:00Z",
-      "description": "The Bipartisan American Affordability and Jobs Act was initially signed into law by US president Donald Trump on Dec 3, but was later amended following criticism over its perceived shortcomings.",
+      "title": "Anthony Davis trade official, Warriors send Draymond Green to Wizards",
+      "url": "https://www.usatoday.com/story/sports/nba/warriors/2026/12/31/anthony-davis-trade-official-draymond-green-warriors-wizards/93442779007/",
+      "source": "USA Today",
+      "publishedAt": "2026-12-31T23:42:35Z",
+      "description": "The Warriors officially announced their acquisition of 10-time NBA All-Star Anthony Davis in a press release on Thursday.",
       "maMarket": "us"
     }
   ],
   "ipo": [
+    {
+      "title": "Anthropic Jumped 13% Before Joining the Nasdaq-100, Then Fell 4.2% on Day One",
+      "url": "https://biztoc.com/x/3faa2518985d4f68",
+      "source": "Biztoc.com",
+      "publishedAt": "2026-12-31T07:27:07Z",
+      "description": "Anthropic (NASDAQ:ANT) has only been a public company since November, and it hasn't had many quiet days. The developer of the Claude artificial intelligence (AI) models raised $81.3 billion in its initial public offering, the largest in history. Shares were p…",
+      "ipoMarket": "us"
+    },
     {
       "title": "The Art World Wants Tech Dollars but Hasn’t Settled on the Terms",
       "url": "https://observer.com/2026/12/culture-opinion-anthropic-ai-wealth-art-world-philanthropy-silicon-valley/",
@@ -51,92 +59,69 @@
       "ipoMarket": "us"
     },
     {
-      "title": "The 2026 IPO market was top-heavy",
-      "url": "https://biztoc.com/x/78c17f1b59584f8b",
-      "source": "Biztoc.com",
-      "publishedAt": "2026-12-30T10:23:12Z",
-      "description": "Data: Renaissance Capital. Note: Excludes SPAC IPOs. Chart: Noah Bressner/Axios The U.S. IPO market shattered records in 2026, almost entirely thanks to mega-offerings from Anthropic and SpaceX. The big picture: This is a double-edged sword for Wall Street. T…",
-      "ipoMarket": "us"
-    },
-    {
       "title": "Is Anthropic Stock a Buy Now? ANT Is Up 86% From Its IPO Price, but a Big Share Unlock Hits on Jan. 5",
       "url": "https://www.ibtimes.com.au/anthropic-stock-rally-valuation-investor-risks-1882261",
       "source": "Ibtimes.com.au",
       "publishedAt": "2026-12-29T13:25:08Z",
       "description": "Anthropic's shares have surged since their IPO, but investors are weighing the company's rapid growth against its high valuation, losses, competition and upcoming share releases.",
       "ipoMarket": "us"
-    },
-    {
-      "title": "Stalled growth and soaring costs reportedly threaten OpenAI’s $1T IPO plan",
-      "url": "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/",
-      "source": "SiliconANGLE News",
-      "publishedAt": "2026-12-29T03:32:20Z",
-      "description": "Prospective investors in OpenAI Group PBC’s initial public offering are reportedly having second thoughts about the idea amid concerns that its revenue simply doesn’t justify its proposed valuation, according to a report by the Financial Times today. The repo…",
-      "ipoMarket": "us"
     }
   ],
   "world": [
     {
-      "title": "習氏 新年演説で台湾側に呼びかけ",
-      "url": "https://news.yahoo.co.jp/pickup/6608420?source=rss",
+      "title": "イラン攻撃 数日継続する見通し",
+      "url": "https://news.yahoo.co.jp/pickup/6608531?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2027-01-01T01:31:16.000Z",
+      "publishedAt": "2027-01-02T02:19:22.000Z",
       "description": ""
     },
     {
-      "title": "フーシ派 紅海南部に機雷敷設か",
-      "url": "https://news.yahoo.co.jp/pickup/6608411?source=rss",
+      "title": "イラン 米イスラエルに報復を表明",
+      "url": "https://news.yahoo.co.jp/pickup/6608522?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2027-01-01T00:28:36.000Z",
+      "publishedAt": "2027-01-02T00:53:33.000Z",
       "description": ""
     },
     {
-      "title": "米のキューバ攻撃 展開は不透明",
-      "url": "https://news.yahoo.co.jp/pickup/6608405?source=rss",
+      "title": "米大統領 イランに大規模攻撃表明",
+      "url": "https://news.yahoo.co.jp/pickup/6608515?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-31T23:40:31.000Z",
+      "publishedAt": "2027-01-02T00:09:06.000Z",
       "description": ""
     },
     {
-      "title": "人の漢字は支え合う形 習氏が演説",
-      "url": "https://news.yahoo.co.jp/pickup/6608379?source=rss",
+      "title": "米イスラエル イラン再攻撃を開始",
+      "url": "https://news.yahoo.co.jp/pickup/6608513?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-31T14:17:00.000Z",
+      "publishedAt": "2027-01-01T23:39:13.000Z",
       "description": ""
     },
     {
-      "title": "キューバ攻撃の根拠 証拠は乏しく",
-      "url": "https://news.yahoo.co.jp/pickup/6608377?source=rss",
+      "title": "露とウ 年末年始の一時停戦が終了",
+      "url": "https://news.yahoo.co.jp/pickup/6608508?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-31T14:07:03.000Z",
+      "publishedAt": "2027-01-01T22:50:05.000Z",
       "description": ""
     },
     {
-      "title": "カシミールで大規模雪崩 65人死亡",
-      "url": "https://news.yahoo.co.jp/pickup/6608378?source=rss",
+      "title": "韓国26年輸出額 初の日本超えか",
+      "url": "https://news.yahoo.co.jp/pickup/6608496?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-31T13:58:06.000Z",
+      "publishedAt": "2027-01-01T13:44:30.000Z",
       "description": ""
     },
     {
-      "title": "09年以降生まれにたばこ売らず 英",
-      "url": "https://news.yahoo.co.jp/pickup/6608332?source=rss",
+      "title": "カシミール大規模雪崩 男児を救出",
+      "url": "https://news.yahoo.co.jp/pickup/6608487?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-31T09:47:55.000Z",
+      "publishedAt": "2027-01-01T12:21:26.000Z",
       "description": ""
     },
     {
-      "title": "中国車を2042年まで販売禁止 米国",
-      "url": "https://news.yahoo.co.jp/pickup/6608291?source=rss",
+      "title": "中国恒大の中核子会社が破産 報道",
+      "url": "https://news.yahoo.co.jp/pickup/6608472?source=rss",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-31T04:53:48.000Z",
-      "description": ""
-    },
-    {
-      "title": "キューバ大統領 米国に降伏しない",
-      "url": "https://news.yahoo.co.jp/pickup/6608276?source=rss",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-31T02:07:25.000Z",
+      "publishedAt": "2027-01-01T09:37:34.000Z",
       "description": ""
     }
   ]
